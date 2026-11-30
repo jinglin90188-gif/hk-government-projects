@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "last_run_at": "2026-11-30T08:32:38+08:00",
+  "last_run_at": "2026-11-30T14:09:00+08:00",
   "new": [
     {
       "department": "康乐及文化事务署",
@@ -67,6 +67,102 @@
         "rule_version": "2026-10-26-v2",
         "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
       }
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "Commercial Letting Tender to Shop G03 on G/F, Building 11 in Hong Kong-Shenzhen Innovation and Technology Park Tender Number: LO-26-01-02",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "2026-12-14",
+      "closing_text": "By 5:00 pm on 14 December 2026 (Monday)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices",
+      "document_url": "https://api.hsitp.org/media/5f2f1mht/invitation-letter-of-tender-lo-26-01-02-shop-g03-b11-legal-16112026.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-11-30T14:09:00+08:00",
+      "closing_at": "2026-12-14T05:00:00+08:00",
+      "status": "正在招标",
+      "id": "73cd56083f126066d4",
+      "last_seen_at": "2026-11-30T14:09:00+08:00",
+      "first_seen_at": "2026-11-30T14:09:00+08:00",
+      "change": "new",
+      "last_changed_at": "2026-11-30T14:09:00+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "港深创新及科技园11号大楼G层G03号铺商业租赁招标文件招标编号: LO-26-01-02",
+      "kind": "tender",
+      "reference_no": "港深创新及科技园11号大楼G层G03号铺商业租赁招标文件招标编号: LO-26-01-02",
+      "closing_date": "2026-12-14",
+      "closing_text": "2026年12月14日 (星期一) 下午5:00前",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/tc/tender-notices",
+      "document_url": "https://api.hsitp.org/media/5f2f1mht/invitation-letter-of-tender-lo-26-01-02-shop-g03-b11-legal-16112026.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-11-30T14:09:00+08:00",
+      "closing_at": "2026-12-14T05:00:00+08:00",
+      "status": "正在招标",
+      "id": "93e4a19c89ab713f69",
+      "last_seen_at": "2026-11-30T14:09:00+08:00",
+      "first_seen_at": "2026-11-30T14:09:00+08:00",
+      "change": "new",
+      "last_changed_at": "2026-11-30T14:09:00+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "社会福利署",
+      "title": "于新界沙田水泉澳邨明泉楼地下低层电梯大堂及地面一层1号（「水泉澳邨处所」）提供安老服务（「服务」）",
+      "kind": "tender",
+      "reference_no": "SWD1/5Y/872/2026(2)",
+      "closing_date": "2026-12-17",
+      "closing_text": "2026年12月17日正午12时（香港时间）",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.swd.gov.hk/tc/whatsnew/tenderinfo/tendernotice/",
+      "document_url": "",
+      "source_ids": [
+        "directory_33"
+      ],
+      "review_note": "",
+      "verified_at": "2026-11-30T14:09:00+08:00",
+      "closing_at": "2026-12-17T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "fc95f44395759fef52",
+      "last_seen_at": "2026-11-30T14:09:00+08:00",
+      "first_seen_at": "2026-11-30T14:09:00+08:00",
+      "change": "new",
+      "last_changed_at": "2026-11-30T14:09:00+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
     }
   ],
   "updated": [
@@ -84,16 +180,15 @@
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
-      "verified_at": "2026-11-29T13:36:14+08:00",
+      "review_note": "",
+      "verified_at": "2026-11-30T14:09:00+08:00",
       "closing_at": "2026-12-02T12:00:00+08:00",
-      "status": "状态待核实",
+      "status": "正在招标",
       "id": "3fb841135656a6101d",
-      "stale": true,
-      "last_success_at": "2026-11-29T13:36:14+08:00",
+      "last_seen_at": "2026-11-30T14:09:00+08:00",
       "first_seen_at": "2026-11-27T18:03:48+08:00",
       "change": "updated",
-      "last_changed_at": "2026-11-30T08:32:38+08:00",
+      "last_changed_at": "2026-11-30T14:09:00+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
@@ -117,16 +212,15 @@
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
-      "verified_at": "2026-11-29T13:36:14+08:00",
+      "review_note": "",
+      "verified_at": "2026-11-30T14:09:00+08:00",
       "closing_at": "2026-12-07T12:00:00+08:00",
-      "status": "状态待核实",
+      "status": "正在招标",
       "id": "bae39baa2ea8571a7c",
-      "stale": true,
-      "last_success_at": "2026-11-29T13:36:14+08:00",
+      "last_seen_at": "2026-11-30T14:09:00+08:00",
       "first_seen_at": "2026-11-27T18:03:48+08:00",
       "change": "updated",
-      "last_changed_at": "2026-11-30T08:32:38+08:00",
+      "last_changed_at": "2026-11-30T14:09:00+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
@@ -150,15 +244,14 @@
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
-      "verified_at": "2026-11-29T13:36:14+08:00",
-      "status": "状态待核实",
+      "review_note": "",
+      "verified_at": "2026-11-30T14:09:00+08:00",
+      "status": "正在招标",
       "id": "422e2b2715f46109a6",
-      "stale": true,
-      "last_success_at": "2026-11-29T13:36:14+08:00",
+      "last_seen_at": "2026-11-30T14:09:00+08:00",
       "first_seen_at": "2026-11-27T18:03:48+08:00",
       "change": "updated",
-      "last_changed_at": "2026-11-30T08:32:38+08:00",
+      "last_changed_at": "2026-11-30T14:09:00+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
@@ -182,16 +275,15 @@
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
-      "verified_at": "2026-11-29T13:36:14+08:00",
+      "review_note": "",
+      "verified_at": "2026-11-30T14:09:00+08:00",
       "closing_at": "2026-12-17T12:00:00+08:00",
-      "status": "状态待核实",
+      "status": "正在招标",
       "id": "6c2cca699dbbf68eb8",
-      "stale": true,
-      "last_success_at": "2026-11-29T13:36:14+08:00",
+      "last_seen_at": "2026-11-30T14:09:00+08:00",
       "first_seen_at": "2026-11-27T18:03:48+08:00",
       "change": "updated",
-      "last_changed_at": "2026-11-30T08:32:38+08:00",
+      "last_changed_at": "2026-11-30T14:09:00+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
@@ -215,16 +307,15 @@
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
-      "verified_at": "2026-11-29T13:36:14+08:00",
+      "review_note": "",
+      "verified_at": "2026-11-30T14:09:00+08:00",
       "closing_at": "2026-12-07T12:00:00+08:00",
-      "status": "状态待核实",
+      "status": "正在招标",
       "id": "fb4a242c6990f22a36",
-      "stale": true,
-      "last_success_at": "2026-11-29T13:36:14+08:00",
+      "last_seen_at": "2026-11-30T14:09:00+08:00",
       "first_seen_at": "2026-11-27T18:03:48+08:00",
       "change": "updated",
-      "last_changed_at": "2026-11-30T08:32:38+08:00",
+      "last_changed_at": "2026-11-30T14:09:00+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
@@ -248,16 +339,15 @@
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
-      "verified_at": "2026-11-29T13:36:14+08:00",
+      "review_note": "",
+      "verified_at": "2026-11-30T14:09:00+08:00",
       "closing_at": "2026-12-17T12:00:00+08:00",
-      "status": "状态待核实",
+      "status": "正在招标",
       "id": "bd96296420ba98159e",
-      "stale": true,
-      "last_success_at": "2026-11-29T13:36:14+08:00",
+      "last_seen_at": "2026-11-30T14:09:00+08:00",
       "first_seen_at": "2026-11-27T18:03:48+08:00",
       "change": "updated",
-      "last_changed_at": "2026-11-30T08:32:38+08:00",
+      "last_changed_at": "2026-11-30T14:09:00+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
@@ -281,16 +371,15 @@
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
-      "verified_at": "2026-11-29T13:36:14+08:00",
+      "review_note": "",
+      "verified_at": "2026-11-30T14:09:00+08:00",
       "closing_at": "2026-12-02T12:00:00+08:00",
-      "status": "状态待核实",
+      "status": "正在招标",
       "id": "a06089a91bf011cf0d",
-      "stale": true,
-      "last_success_at": "2026-11-29T13:36:14+08:00",
+      "last_seen_at": "2026-11-30T14:09:00+08:00",
       "first_seen_at": "2026-11-27T18:03:48+08:00",
       "change": "updated",
-      "last_changed_at": "2026-11-30T08:32:38+08:00",
+      "last_changed_at": "2026-11-30T14:09:00+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
@@ -314,16 +403,15 @@
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
-      "verified_at": "2026-11-29T13:36:14+08:00",
+      "review_note": "",
+      "verified_at": "2026-11-30T14:09:00+08:00",
       "closing_at": "2026-12-01T05:00:00+08:00",
-      "status": "状态待核实",
+      "status": "正在招标",
       "id": "19cfb04de13295a360",
-      "stale": true,
-      "last_success_at": "2026-11-29T13:36:14+08:00",
+      "last_seen_at": "2026-11-30T14:09:00+08:00",
       "first_seen_at": "2026-11-27T18:03:48+08:00",
       "change": "updated",
-      "last_changed_at": "2026-11-30T08:32:38+08:00",
+      "last_changed_at": "2026-11-30T14:09:00+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
@@ -332,6 +420,161 @@
         "rule_version": "2026-10-26-v2",
         "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
       }
+    },
+    {
+      "department": "卫生署",
+      "title": "为卫生署胸肺服务辖下胸肺科诊所提供X光诊断报告服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2026年12月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-11-30T14:09:00+08:00",
+      "notes": "2027年3月至2029年2月",
+      "status": "招标预报",
+      "id": "3d86747a9c24339413",
+      "last_seen_at": "2026-11-30T14:09:00+08:00",
+      "first_seen_at": "2026-10-26T13:00:02+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-11-30T14:09:00+08:00",
+      "company_fit": {
+        "decision": "exclude",
+        "categories": [],
+        "evidence": [],
+        "reason": "预报未明确涉及核心业务，不进入相关清单",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "康乐及文化事务署",
+      "title": "招标承投于湖山游乐场单车及三轮车租赁业务许可证",
+      "kind": "tender",
+      "reference_no": "LC/LS/T/BK/TM/WSRP/2026",
+      "closing_date": "2026-11-30",
+      "closing_text": "2026-11-30 12:00:00",
+      "forecast_date": "",
+      "publish_date": "2026-11-02",
+      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=LC/LS/T/BK/TM/WSRP/2026",
+      "document_url": "",
+      "source_ids": [
+        "directory_32",
+        "etb_xml"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-11-30T08:32:38+08:00",
+      "notes": "请参阅招标文件",
+      "closing_at": "2026-11-30T12:00:00+08:00",
+      "status": "已截标",
+      "id": "39621ceec040dfb46c",
+      "title_aliases": [
+        "招标承投于湖山游乐场单车及三轮车租赁业务许可证"
+      ],
+      "title_zh": "招标承投于湖山游乐场单车及三轮车租赁业务许可证",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "last_seen_at": "2026-11-30T08:32:38+08:00",
+      "first_seen_at": "2026-11-02T08:37:11+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-11-30T14:09:00+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      },
+      "stale": true,
+      "retained_missing": true,
+      "missing_since": "2026-11-30T14:09:00+08:00"
+    },
+    {
+      "department": "民政事务总署",
+      "title": "承投青衣青屿干线观景台店铺经营许可证",
+      "kind": "tender",
+      "reference_no": "K&TDO Q3/2026",
+      "closing_date": "2026-11-30",
+      "closing_text": "2026年11月30日中午12时（香港时间）",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.had.gov.hk/tc/other_information/tender_notices/general.htm",
+      "document_url": "",
+      "source_ids": [
+        "directory_30"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-11-30T08:32:38+08:00",
+      "closing_at": "2026-11-30T12:00:00+08:00",
+      "status": "已截标",
+      "id": "9318959d355b092c54",
+      "last_seen_at": "2026-11-30T08:32:38+08:00",
+      "first_seen_at": "2026-11-07T12:38:22+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-11-30T14:09:00+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      },
+      "stale": true,
+      "retained_missing": true,
+      "missing_since": "2026-11-30T14:09:00+08:00"
+    },
+    {
+      "department": "社会福利署",
+      "title": "为社会福利署屯门儿童及青少年院提供中央控制室支援及保安护卫服务",
+      "kind": "tender",
+      "reference_no": "SWDT092026",
+      "closing_date": "2026-11-30",
+      "closing_text": "2026-11-30 12:00:00",
+      "forecast_date": "",
+      "publish_date": "2026-10-30",
+      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=SWDT092026",
+      "document_url": "",
+      "source_ids": [
+        "directory_33",
+        "etb_xml"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-11-30T08:32:38+08:00",
+      "notes": "请参阅招标文件",
+      "closing_at": "2026-11-30T12:00:00+08:00",
+      "status": "已截标",
+      "id": "5a1e79e427ed8a9c61",
+      "title_aliases": [
+        "为社会福利署屯门儿童及青少年院提供中央控制室支援及保安护卫服务"
+      ],
+      "title_zh": "为社会福利署屯门儿童及青少年院提供中央控制室支援及保安护卫服务",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "last_seen_at": "2026-11-30T08:32:38+08:00",
+      "first_seen_at": "2026-10-30T12:21:51+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-11-30T14:09:00+08:00",
+      "company_fit": {
+        "decision": "exclude",
+        "categories": [],
+        "evidence": [],
+        "reason": "采购内容属于非技术服务及一般建设、清洁、保安人手及后勤，未见相关数字化范围",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      },
+      "stale": true,
+      "retained_missing": true,
+      "missing_since": "2026-11-30T14:09:00+08:00"
     }
   ],
   "no_longer_seen_ids": [],
