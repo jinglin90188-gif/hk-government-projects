@@ -1,12 +1,15 @@
 {
-  "updated_at": "2026-11-29T13:36:14+08:00",
+  "updated_at": "2026-11-30T08:32:38+08:00",
   "baseline": false,
-  "compared_with": "2026-11-28T14:16:29+08:00",
-  "new_count": 0,
+  "compared_with": "2026-11-29T13:36:14+08:00",
+  "new_count": 2,
   "updated_count": 8,
   "unchanged_count": 538,
   "no_longer_seen_count": 0,
-  "new_ids": [],
+  "new_ids": [
+    "dc6456e5fcf8d2b2d1",
+    "4b13f66979598c0964"
+  ],
   "updated_ids": [
     "3fb841135656a6101d",
     "bae39baa2ea8571a7c",
@@ -18,7 +21,74 @@
     "19cfb04de13295a360"
   ],
   "no_longer_seen_ids": [],
-  "new": [],
+  "new": [
+    {
+      "department": "康乐及文化事务署",
+      "title": "招标承投在康乐及文化事务署斧山道游泳池、斧山道运动场、牛池湾公园及蒲岗村道公园经营停车场的特许证",
+      "kind": "tender",
+      "reference_no": "LC/LS/T/CP/WTS/HHRSP-HHRSG-NCWP-PKVRP/2026",
+      "closing_date": "2026-12-29",
+      "closing_text": "2026-12-29 12:00:00",
+      "forecast_date": "",
+      "publish_date": "2026-11-30",
+      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=LC/LS/T/CP/WTS/HHRSP-HHRSG-NCWP-PKVRP/2026",
+      "document_url": "",
+      "source_ids": [
+        "etb_xml"
+      ],
+      "review_note": "",
+      "verified_at": "2026-11-30T08:32:38+08:00",
+      "notes": "请参阅招标文件",
+      "closing_at": "2026-12-29T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "dc6456e5fcf8d2b2d1",
+      "last_seen_at": "2026-11-30T08:32:38+08:00",
+      "first_seen_at": "2026-11-30T08:32:38+08:00",
+      "change": "new",
+      "last_changed_at": "2026-11-30T08:32:38+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "香港机场管理局",
+      "title": "Packaged Food Concession",
+      "kind": "tender",
+      "reference_no": "RAD/ 26-040",
+      "closing_date": "2026-12-29",
+      "closing_text": "",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/rad-26-040",
+      "document_url": "",
+      "source_ids": [
+        "institution_airport"
+      ],
+      "review_note": "",
+      "verified_at": "2026-11-30T08:32:38+08:00",
+      "procurement_type": "tender",
+      "notes": "",
+      "status": "正在招标",
+      "id": "4b13f66979598c0964",
+      "last_seen_at": "2026-11-30T08:32:38+08:00",
+      "first_seen_at": "2026-11-30T08:32:38+08:00",
+      "change": "new",
+      "last_changed_at": "2026-11-30T08:32:38+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    }
+  ],
   "updated": [
     {
       "department": "港深创新及科技园",
@@ -34,15 +104,16 @@
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "",
+      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
       "verified_at": "2026-11-29T13:36:14+08:00",
       "closing_at": "2026-12-02T12:00:00+08:00",
-      "status": "正在招标",
+      "status": "状态待核实",
       "id": "3fb841135656a6101d",
-      "last_seen_at": "2026-11-29T13:36:14+08:00",
+      "stale": true,
+      "last_success_at": "2026-11-29T13:36:14+08:00",
       "first_seen_at": "2026-11-27T18:03:48+08:00",
       "change": "updated",
-      "last_changed_at": "2026-11-29T13:36:14+08:00",
+      "last_changed_at": "2026-11-30T08:32:38+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
@@ -66,15 +137,16 @@
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "",
+      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
       "verified_at": "2026-11-29T13:36:14+08:00",
       "closing_at": "2026-12-07T12:00:00+08:00",
-      "status": "正在招标",
+      "status": "状态待核实",
       "id": "bae39baa2ea8571a7c",
-      "last_seen_at": "2026-11-29T13:36:14+08:00",
+      "stale": true,
+      "last_success_at": "2026-11-29T13:36:14+08:00",
       "first_seen_at": "2026-11-27T18:03:48+08:00",
       "change": "updated",
-      "last_changed_at": "2026-11-29T13:36:14+08:00",
+      "last_changed_at": "2026-11-30T08:32:38+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
@@ -98,14 +170,15 @@
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "",
+      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
       "verified_at": "2026-11-29T13:36:14+08:00",
-      "status": "正在招标",
+      "status": "状态待核实",
       "id": "422e2b2715f46109a6",
-      "last_seen_at": "2026-11-29T13:36:14+08:00",
+      "stale": true,
+      "last_success_at": "2026-11-29T13:36:14+08:00",
       "first_seen_at": "2026-11-27T18:03:48+08:00",
       "change": "updated",
-      "last_changed_at": "2026-11-29T13:36:14+08:00",
+      "last_changed_at": "2026-11-30T08:32:38+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
@@ -129,15 +202,16 @@
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "",
+      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
       "verified_at": "2026-11-29T13:36:14+08:00",
       "closing_at": "2026-12-17T12:00:00+08:00",
-      "status": "正在招标",
+      "status": "状态待核实",
       "id": "6c2cca699dbbf68eb8",
-      "last_seen_at": "2026-11-29T13:36:14+08:00",
+      "stale": true,
+      "last_success_at": "2026-11-29T13:36:14+08:00",
       "first_seen_at": "2026-11-27T18:03:48+08:00",
       "change": "updated",
-      "last_changed_at": "2026-11-29T13:36:14+08:00",
+      "last_changed_at": "2026-11-30T08:32:38+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
@@ -161,15 +235,16 @@
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "",
+      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
       "verified_at": "2026-11-29T13:36:14+08:00",
       "closing_at": "2026-12-07T12:00:00+08:00",
-      "status": "正在招标",
+      "status": "状态待核实",
       "id": "fb4a242c6990f22a36",
-      "last_seen_at": "2026-11-29T13:36:14+08:00",
+      "stale": true,
+      "last_success_at": "2026-11-29T13:36:14+08:00",
       "first_seen_at": "2026-11-27T18:03:48+08:00",
       "change": "updated",
-      "last_changed_at": "2026-11-29T13:36:14+08:00",
+      "last_changed_at": "2026-11-30T08:32:38+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
@@ -193,15 +268,16 @@
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "",
+      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
       "verified_at": "2026-11-29T13:36:14+08:00",
       "closing_at": "2026-12-17T12:00:00+08:00",
-      "status": "正在招标",
+      "status": "状态待核实",
       "id": "bd96296420ba98159e",
-      "last_seen_at": "2026-11-29T13:36:14+08:00",
+      "stale": true,
+      "last_success_at": "2026-11-29T13:36:14+08:00",
       "first_seen_at": "2026-11-27T18:03:48+08:00",
       "change": "updated",
-      "last_changed_at": "2026-11-29T13:36:14+08:00",
+      "last_changed_at": "2026-11-30T08:32:38+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
@@ -225,15 +301,16 @@
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "",
+      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
       "verified_at": "2026-11-29T13:36:14+08:00",
       "closing_at": "2026-12-02T12:00:00+08:00",
-      "status": "正在招标",
+      "status": "状态待核实",
       "id": "a06089a91bf011cf0d",
-      "last_seen_at": "2026-11-29T13:36:14+08:00",
+      "stale": true,
+      "last_success_at": "2026-11-29T13:36:14+08:00",
       "first_seen_at": "2026-11-27T18:03:48+08:00",
       "change": "updated",
-      "last_changed_at": "2026-11-29T13:36:14+08:00",
+      "last_changed_at": "2026-11-30T08:32:38+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
@@ -257,15 +334,16 @@
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "",
+      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
       "verified_at": "2026-11-29T13:36:14+08:00",
       "closing_at": "2026-12-01T05:00:00+08:00",
-      "status": "正在招标",
+      "status": "状态待核实",
       "id": "19cfb04de13295a360",
-      "last_seen_at": "2026-11-29T13:36:14+08:00",
+      "stale": true,
+      "last_success_at": "2026-11-29T13:36:14+08:00",
       "first_seen_at": "2026-11-27T18:03:48+08:00",
       "change": "updated",
-      "last_changed_at": "2026-11-29T13:36:14+08:00",
+      "last_changed_at": "2026-11-30T08:32:38+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],

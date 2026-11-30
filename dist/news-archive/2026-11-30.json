@@ -1,0 +1,73 @@
+{
+  "updated_at": "2026-11-30T08:34:15.852431+08:00",
+  "last_attempt_at": "2026-11-30T08:34:15.852431+08:00",
+  "date": "2026-11-30",
+  "status": "ok",
+  "sources": [
+    {
+      "id": "gov",
+      "name": "香港政府新闻公报",
+      "type": "rss",
+      "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
+      "checked_at": "2026-11-30T08:34:15.852431+08:00",
+      "status": "parsed",
+      "count": 100
+    },
+    {
+      "id": "news_gov",
+      "name": "香港政府新闻网",
+      "type": "rss",
+      "url": "https://www.news.gov.hk/tc/common/html/topstories.rss.xml",
+      "checked_at": "2026-11-30T08:34:15.852431+08:00",
+      "status": "parsed",
+      "count": 15
+    },
+    {
+      "id": "rthk",
+      "name": "香港电台",
+      "type": "rss",
+      "url": "https://rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
+      "checked_at": "2026-11-30T08:34:15.852431+08:00",
+      "status": "parsed",
+      "count": 20
+    },
+    {
+      "id": "airport",
+      "name": "香港机场管理局",
+      "type": "airport",
+      "url": "https://www.hongkongairport.com/tc/media-centre/press-release/",
+      "checked_at": "2026-11-30T08:34:15.852431+08:00",
+      "status": "parsed",
+      "count": 321
+    },
+    {
+      "id": "mtr",
+      "name": "港铁公司",
+      "type": "mtr",
+      "url": "https://www.mtr.com.hk/ch/corporate/news/corporate.php",
+      "checked_at": "2026-11-30T08:34:15.852431+08:00",
+      "status": "parsed",
+      "count": 30
+    }
+  ],
+  "items": [
+    {
+      "id": "d44a150db9205ab420e6",
+      "title": "富卫香港：部分网上平台功能有未经授权活动 涉若干个人资料",
+      "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1879681-20261129.htm",
+      "publisher": "香港电台",
+      "source_id": "rthk",
+      "published_at": "2026-11-29T21:36:55+08:00",
+      "excerpt": "保险公司富卫香港表示，上周二侦测到部分网上平台功能出现未经授权活动，涉及若干个人资料。公司已关闭或隔离受影响功能，终止有关未经授权的存取，并已加强监察措施及展开数码鉴证调查。 富卫香港在网页表示，将会通知受影响的客户及销售人员，至于公司业务、保单及服务均维持正常运作。又提醒受影响人士要对可疑电话、电邮、网站、应用程式等",
+      "category": "网络与数据安全",
+      "first_seen": "2026-11-29T23:57:48.116783+08:00",
+      "new": false,
+      "summary": "保险公司富卫香港表示，上周二侦测到部分网上平台功能出现未经授权活动，涉及若干个人资料。 公司已关闭或隔离受影响功能，终止有关未经授权的存取，并已加强监察措施及展开数码鉴证调查。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    }
+  ],
+  "new_count": 0,
+  "ai_configured": true,
+  "message": ""
+}
