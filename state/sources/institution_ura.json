@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T14:09:00+08:00",
+  "checked_at": "2026-12-01T22:15:41+08:00",
   "items": [
     {
       "department": "市区重建局",
@@ -16,7 +16,7 @@
         "institution_ura"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "status": "状态待核实",
       "title_aliases": [
         "Invitation for Expression of Interest (Others)"
@@ -44,7 +44,7 @@
         "institution_ura"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "status": "状态待核实",
       "title_aliases": [
         "Invitation for Expression of Interest (Property Development)"
@@ -72,7 +72,7 @@
         "institution_ura"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "status": "状态待核实",
       "title_aliases": [
         "供应商/承包商/顾问/服务提供者的行为守则"
@@ -87,7 +87,7 @@
     },
     {
       "department": "市区重建局",
-      "title": "邀请递交为市区重建局系统提供资讯安全及私隐评估服务报价书(「服务」） 截止日期: 2026年12月4日中午12时正",
+      "title": "邀请递交Gemini License的提供报价(「服务」) 截止日期: 2026年12月7日中午12时正",
       "kind": "tender",
       "reference_no": "",
       "closing_date": "",
@@ -100,13 +100,13 @@
         "institution_ura"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "status": "状态待核实",
-      "id": "082d7b8bed6124cd4a"
+      "id": "4af1652c8f2b064c59"
     },
     {
       "department": "市区重建局",
-      "title": "邀请递交深信服虚拟系统平台的提供标书(「服务」） 截止日期: 2026年12月4日中午12时正",
+      "title": "邀请递交外判安全监控及运作服务的提供标书(「服务」) 截止日期: 2026年12月17日中午12时正",
       "kind": "tender",
       "reference_no": "",
       "closing_date": "",
@@ -119,9 +119,9 @@
         "institution_ura"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "status": "状态待核实",
-      "id": "62dd0b7d547e785ec2"
+      "id": "fc76babfdb5f17b599"
     }
   ]
 }

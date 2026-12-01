@@ -1,6 +1,26 @@
 {
-  "checked_at": "2026-11-30T14:09:00+08:00",
+  "checked_at": "2026-12-01T22:15:41+08:00",
   "items": [
+    {
+      "department": "创新科技署",
+      "title": "为创科产业引导基金提供法律服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2027年1月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2027年4月至2031年3月",
+      "status": "招标预报",
+      "id": "d54a1b81a685fa9e86"
+    },
     {
       "department": "劳工处",
       "title": "为劳工处办公室提供清洁服务",
@@ -16,7 +36,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年2月至2031年1月",
       "status": "招标预报",
       "id": "1b4d7c6ae228554ada"
@@ -36,7 +56,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "1批",
       "status": "招标预报",
       "id": "66ab0ae1496bd75a74"
@@ -56,7 +76,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "1批",
       "status": "招标预报",
       "id": "215169a27916244260"
@@ -76,7 +96,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "1批",
       "status": "招标预报",
       "id": "d5b4497058adf289f5"
@@ -96,7 +116,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "1批",
       "status": "招标预报",
       "id": "22361faff24f65da2d"
@@ -116,7 +136,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "1批",
       "status": "招标预报",
       "id": "4d83305998568e68ce"
@@ -136,7 +156,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "1批",
       "status": "招标预报",
       "id": "41f3b6aa259bbe754d"
@@ -156,30 +176,10 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "1批",
       "status": "招标预报",
       "id": "272c7ded8a95132db4"
-    },
-    {
-      "department": "卫生署",
-      "title": "23价肺炎球菌疫苗",
-      "kind": "forecast",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "2026年11月",
-      "publish_date": "",
-      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
-      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
-      "source_ids": [
-        "gld_bd_json"
-      ],
-      "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
-      "notes": "20 000个",
-      "status": "招标预报",
-      "id": "07a06f5988b9b168e3"
     },
     {
       "department": "卫生署",
@@ -196,7 +196,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年9月至2031年8月",
       "status": "招标预报",
       "id": "dfea70f2a82912b1c9"
@@ -216,7 +216,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年5月至2031年4月",
       "status": "招标预报",
       "id": "b649a674ed2beca8cb"
@@ -236,7 +236,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年5月至2030年4月",
       "status": "招标预报",
       "id": "00d6c46b0e3513b20a"
@@ -256,7 +256,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年8月至2030年7月",
       "status": "招标预报",
       "id": "f91d035400ba21548c"
@@ -276,7 +276,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年3月至2029年2月",
       "status": "招标预报",
       "id": "3d86747a9c24339413"
@@ -296,7 +296,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "1批",
       "status": "招标预报",
       "id": "4b7747a173b36bb3cf"
@@ -316,7 +316,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "1批",
       "status": "招标预报",
       "id": "e2e3a6c23c1bc1ff41"
@@ -336,7 +336,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "36 000瓶",
       "status": "招标预报",
       "id": "af24639811bbd082cc"
@@ -356,7 +356,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "1批",
       "status": "招标预报",
       "id": "e0e404a54e6936760f"
@@ -376,7 +376,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "1批",
       "status": "招标预报",
       "id": "6ef6299f238ab24958"
@@ -396,30 +396,10 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "1批",
       "status": "招标预报",
       "id": "5548d2b2a0c8117c87"
-    },
-    {
-      "department": "卫生署",
-      "title": "供应黄热病疫苗",
-      "kind": "forecast",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "2026年11月",
-      "publish_date": "",
-      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
-      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
-      "source_ids": [
-        "gld_bd_json"
-      ],
-      "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
-      "notes": "12 500安瓿",
-      "status": "招标预报",
-      "id": "11c78aba4804c05c54"
     },
     {
       "department": "卫生署",
@@ -436,7 +416,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年8月至2030年8月",
       "status": "招标预报",
       "id": "59eefa14862426326f"
@@ -456,10 +436,50 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "47 000支",
       "status": "招标预报",
       "id": "f26fc0e7771bd842ac"
+    },
+    {
+      "department": "司法机构",
+      "title": "为司法机构供应自助缴费服务站系统（包括25台服务站、软件开发服务及3年维修保养服务）",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2026年12月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "1批",
+      "status": "招标预报",
+      "id": "467c4c20a81b05d916"
+    },
+    {
+      "department": "司法机构",
+      "title": "为司法机构区域法院大楼提供物业管理服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2027年1月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2027年10月至2030年9月",
+      "status": "招标预报",
+      "id": "e8aaef913ca2c31a94"
     },
     {
       "department": "司法机构",
@@ -476,10 +496,70 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "1批",
       "status": "招标预报",
       "id": "fe664d17eb12ea42cb"
+    },
+    {
+      "department": "司法机构",
+      "title": "为司法机构提供清洁服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2028年2月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2028年10月至2031年9月",
+      "status": "招标预报",
+      "id": "6cd0ede6bb56364ca2"
+    },
+    {
+      "department": "土木工程拓展署",
+      "title": "为土木工程拓展署大楼(地址: 香港九龙公主道101号)提供清洁、一般工人及保安服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2027年2月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2027年8月至2030年9月",
+      "status": "招标预报",
+      "id": "4a95e402d160605944"
+    },
+    {
+      "department": "土木工程拓展署",
+      "title": "为工务中央试验所(地址: 安达臣道石矿场用地)提供场地管理服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2026年12月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2027年4月至2030年4月",
+      "status": "招标预报",
+      "id": "550acd0e8ac04cd855"
     },
     {
       "department": "土木工程拓展署",
@@ -496,7 +576,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年8月至2031年8月",
       "status": "招标预报",
       "id": "8c5edcdacd953d481a"
@@ -516,7 +596,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年11月至2030年11月",
       "status": "招标预报",
       "id": "ccec8116c7063a38cf"
@@ -536,7 +616,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年9月至2030年9月",
       "status": "招标预报",
       "id": "5c257505bd9fcd9e17"
@@ -556,10 +636,30 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年5月至2031年5月",
       "status": "招标预报",
       "id": "eeda6bb5c5f800bc0b"
+    },
+    {
+      "department": "土木工程拓展署",
+      "title": "提供给工务试验所的钢铁测试服务 - 2028年第2组 (定期合约)",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2028年6月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2028年9月至2031年9月",
+      "status": "招标预报",
+      "id": "d85824bd3b4b96d84f"
     },
     {
       "department": "土木工程拓展署",
@@ -576,7 +676,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年2月至2029年2月",
       "status": "招标预报",
       "id": "595f938b6b433bdb07"
@@ -596,10 +696,30 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年4月至2031年4月",
       "status": "招标预报",
       "id": "e217d89e3bfc18b7f7"
+    },
+    {
+      "department": "在职家庭及学生资助事务处",
+      "title": "为在职家庭及学生资助事务处提供临时人力资源服务（计划行政助理)",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2027年10月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2028年4月至2029年3月",
+      "status": "招标预报",
+      "id": "3b075f4490083fb138"
     },
     {
       "department": "在职家庭及学生资助事务处",
@@ -616,7 +736,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年9月至2031年9月",
       "status": "招标预报",
       "id": "183c893f725847d526"
@@ -636,7 +756,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "1项工作",
       "status": "招标预报",
       "id": "7414a775412478f9b4"
@@ -656,30 +776,10 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "1项工作",
       "status": "招标预报",
       "id": "6212db0d6378e48d7b"
-    },
-    {
-      "department": "库务署",
-      "title": "为政府提供「转数快」和内地电子钱包在缴费柜枱及自助服务机缴付政府费用",
-      "kind": "forecast",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "2026年11月",
-      "publish_date": "",
-      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
-      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
-      "source_ids": [
-        "gld_bd_json"
-      ],
-      "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
-      "notes": "2027年9月至2032年9月",
-      "status": "招标预报",
-      "id": "2e03da9febaed18d1a"
     },
     {
       "department": "库务署",
@@ -688,7 +788,7 @@
       "reference_no": "",
       "closing_date": "",
       "closing_text": "",
-      "forecast_date": "2027年5月",
+      "forecast_date": "2027年4月",
       "publish_date": "",
       "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
       "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
@@ -696,7 +796,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年5月至2033年4月",
       "status": "招标预报",
       "id": "07cb3ed0a184f56f82"
@@ -716,7 +816,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年8月至2030年9月",
       "status": "招标预报",
       "id": "35ee71395cd1c55f17"
@@ -736,7 +836,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年7月至2029年6月",
       "status": "招标预报",
       "id": "15ad67cb57c86d140c"
@@ -756,7 +856,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年7月至2028年6月",
       "status": "招标预报",
       "id": "3afcde6aa65a098ae3"
@@ -776,7 +876,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年3月至2031年3月",
       "status": "招标预报",
       "id": "7e4e94f409a9ca1841"
@@ -796,7 +896,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年12月至2030年11月",
       "status": "招标预报",
       "id": "1b15a790c286b0f775"
@@ -816,7 +916,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年1月至2028年3月",
       "status": "招标预报",
       "id": "1caf3cfbc9eb513cf5"
@@ -836,7 +936,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年8月至2030年7月",
       "status": "招标预报",
       "id": "7702a1c99858ac50d7"
@@ -856,7 +956,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年12月至2030年11月",
       "status": "招标预报",
       "id": "4554855159c1d3f7fe"
@@ -876,7 +976,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年9月至2030年9月",
       "status": "招标预报",
       "id": "a9050765022ae09ab7"
@@ -896,50 +996,10 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年12月至2030年11月",
       "status": "招标预报",
       "id": "4e3358870e1ec58141"
-    },
-    {
-      "department": "渔农自然护理署",
-      "title": "为香港湿地公园提供保安服务",
-      "kind": "forecast",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "2026年11月",
-      "publish_date": "",
-      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
-      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
-      "source_ids": [
-        "gld_bd_json"
-      ],
-      "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
-      "notes": "2027年5月至2030年5月",
-      "status": "招标预报",
-      "id": "024695ec50447711c8"
-    },
-    {
-      "department": "渔农自然护理署",
-      "title": "为香港湿地公园提供清洁及支援服务",
-      "kind": "forecast",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "2026年11月",
-      "publish_date": "",
-      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
-      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
-      "source_ids": [
-        "gld_bd_json"
-      ],
-      "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
-      "notes": "2027年5月至2030年5月",
-      "status": "招标预报",
-      "id": "d50e1a79f6bffc6e48"
     },
     {
       "department": "渔农自然护理署",
@@ -956,7 +1016,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年7月至2030年6月",
       "status": "招标预报",
       "id": "cc2a2949051dc0c3fb"
@@ -976,50 +1036,10 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "4 500 000千克",
       "status": "招标预报",
       "id": "0e2f454d94ea728ac4"
-    },
-    {
-      "department": "渠务署",
-      "title": "供应亚硫酸氢钠溶液",
-      "kind": "forecast",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "2027年11月",
-      "publish_date": "",
-      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
-      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
-      "source_ids": [
-        "gld_bd_json"
-      ],
-      "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
-      "notes": "1 000公吨",
-      "status": "招标预报",
-      "id": "db0e11416b14044b65"
-    },
-    {
-      "department": "环境保护署",
-      "title": "为九龙的厨余回收流动点提供宣传推广服务",
-      "kind": "forecast",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "2026年11月",
-      "publish_date": "",
-      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
-      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
-      "source_ids": [
-        "gld_bd_json"
-      ],
-      "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
-      "notes": "2027年3月至2028年7月",
-      "status": "招标预报",
-      "id": "55813c98fc944e5174"
     },
     {
       "department": "环境保护署",
@@ -1036,7 +1056,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年5月至2029年4月",
       "status": "招标预报",
       "id": "d2c3f94784bb797895"
@@ -1056,7 +1076,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年12月至2032年11月",
       "status": "招标预报",
       "id": "2c93eb964659c17b71"
@@ -1076,7 +1096,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年6月至2033年5月",
       "status": "招标预报",
       "id": "2d4384e911b876c878"
@@ -1096,8 +1116,8 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
-      "notes": "2028年1月至2028年12月",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2028年2月至2029年1月",
       "status": "招标预报",
       "id": "a34d727a6c92b8b0a4"
     },
@@ -1116,7 +1136,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年1月至2030年5月",
       "status": "招标预报",
       "id": "ae76fe1bb7914a4353"
@@ -1136,50 +1156,10 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年9月至2030年8月",
       "status": "招标预报",
       "id": "f1d530c12931468674"
-    },
-    {
-      "department": "食物环境卫生署",
-      "title": "为四个联合办公室购买用于渗水调查的十一种色水",
-      "kind": "forecast",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "2026年11月",
-      "publish_date": "",
-      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
-      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
-      "source_ids": [
-        "gld_bd_json"
-      ],
-      "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
-      "notes": "150 000瓶",
-      "status": "招标预报",
-      "id": "3d58e94e5714a99273"
-    },
-    {
-      "department": "香港天文台",
-      "title": "供应一台小型远程激光雷达",
-      "kind": "forecast",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "2026年11月",
-      "publish_date": "",
-      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
-      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
-      "source_ids": [
-        "gld_bd_json"
-      ],
-      "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
-      "notes": "1套",
-      "status": "招标预报",
-      "id": "6e90d2629e1982f9b7"
     },
     {
       "department": "香港电台",
@@ -1196,7 +1176,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年3月至2031年2月",
       "status": "招标预报",
       "id": "987e62a2cacdd255b7"
@@ -1216,7 +1196,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年4月至2031年3月",
       "status": "招标预报",
       "id": "43564796ae02f6d245"
@@ -1236,7 +1216,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年2月至2030年2月",
       "status": "招标预报",
       "id": "850ef6cdea1a684632"
@@ -1244,26 +1224,6 @@
     {
       "department": "香港警务处",
       "title": "为位于新界元朗八乡粉锦公路123号的少年警讯永久活动中心暨青少年综合训练营提供保安服务",
-      "kind": "forecast",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "2026年11月",
-      "publish_date": "",
-      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
-      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
-      "source_ids": [
-        "gld_bd_json"
-      ],
-      "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
-      "notes": "2027年9月至2030年8月",
-      "status": "招标预报",
-      "id": "6d8376b0e23a330ac7"
-    },
-    {
-      "department": "香港警务处",
-      "title": "为位于新界元朗八乡粉锦公路123号的少年警讯永久活动中心暨青少年综合训练营提供清洁及支援服务",
       "kind": "forecast",
       "reference_no": "",
       "closing_date": "",
@@ -1276,7 +1236,27 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2027年9月至2030年8月",
+      "status": "招标预报",
+      "id": "6d8376b0e23a330ac7"
+    },
+    {
+      "department": "香港警务处",
+      "title": "为位于新界元朗八乡粉锦公路123号的少年警讯永久活动中心暨青少年综合训练营提供清洁及支援服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2027年2月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年10月至2030年9月",
       "status": "招标预报",
       "id": "90dec85c4bf8bb77bc"
@@ -1296,7 +1276,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年7月至2030年6月",
       "status": "招标预报",
       "id": "bffab60bf54a3b556f"
@@ -1316,7 +1296,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年7月至2030年6月",
       "status": "招标预报",
       "id": "ae8e0dcdab1a449350"
@@ -1336,10 +1316,30 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年9月至2030年8月",
       "status": "招标预报",
       "id": "528d8281c702a788bc"
+    },
+    {
+      "department": "香港警务处",
+      "title": "为新界南总区警察总部提供保安服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2028年8月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2029年4月至2032年3月",
+      "status": "招标预报",
+      "id": "5e544ec3b3de1ccc2d"
     },
     {
       "department": "香港警务处",
@@ -1356,10 +1356,90 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年8月至2030年7月",
       "status": "招标预报",
       "id": "51830b1e76336c7188"
+    },
+    {
+      "department": "香港警务处",
+      "title": "为机场警署和位于香港国际机场的T1中场客运廊、海天中转大楼和T1卫星客运廊的警署设施提供清洁及支援服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2028年3月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2028年10月至2031年9月",
+      "status": "招标预报",
+      "id": "83f4db99923cecc676"
+    },
+    {
+      "department": "香港警务处",
+      "title": "为爆炸品处理课基地提供清洁及餐饮服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2028年5月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2028年11月至2031年10月",
+      "status": "招标预报",
+      "id": "269c652ce093f55bea"
+    },
+    {
+      "department": "香港警务处",
+      "title": "为荃湾城门道8号新界南总区警察总部提供清洁及支援服务、为大屿山深丰路2号小蚝湾车辆扣留中心及沙田水厂街马料水秤车站提供清洁服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2028年5月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2029年1月至2031年12月",
+      "status": "招标预报",
+      "id": "5c0cf74bb5d794e056"
+    },
+    {
+      "department": "香港警务处",
+      "title": "为荃湾警署及荃湾警区少年警讯会所提供清洁及支援服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2028年6月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2029年1月至2032年1月",
+      "status": "招标预报",
+      "id": "1933f37f2d9f9ff26f"
     },
     {
       "department": "香港警务处",
@@ -1368,7 +1448,7 @@
       "reference_no": "",
       "closing_date": "",
       "closing_text": "",
-      "forecast_date": "2027年8月",
+      "forecast_date": "2027年9月",
       "publish_date": "",
       "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
       "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
@@ -1376,7 +1456,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年7月至2031年6月",
       "status": "招标预报",
       "id": "85a4271606a30d67b9"
@@ -1388,7 +1468,7 @@
       "reference_no": "",
       "closing_date": "",
       "closing_text": "",
-      "forecast_date": "2027年8月",
+      "forecast_date": "2027年9月",
       "publish_date": "",
       "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
       "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
@@ -1396,7 +1476,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年6月至2031年5月",
       "status": "招标预报",
       "id": "9984bcfab79210c5ff"
@@ -1416,10 +1496,30 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年9月至2031年9月",
       "status": "招标预报",
       "id": "7ce248de92fe4d2769"
+    },
+    {
+      "department": "香港警务处",
+      "title": "为警务处小蚝湾车辆扣留中心提供保安服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2028年9月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2029年4月至2032年3月",
+      "status": "招标预报",
+      "id": "b9447499d9c1cd42a6"
     },
     {
       "department": "香港警务处",
@@ -1436,7 +1536,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年6月至2029年4月",
       "status": "招标预报",
       "id": "35b4346bc36399ca6c"
@@ -1456,10 +1556,70 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年10月至2029年4月",
       "status": "招标预报",
       "id": "d9d1d56916c5d61cf2"
+    },
+    {
+      "department": "香港警务处",
+      "title": "为警察总部提供物业管理服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2028年1月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2028年10月至2031年9月",
+      "status": "招标预报",
+      "id": "eec9f494169f721ba3"
+    },
+    {
+      "department": "香港警务处",
+      "title": "为警察机动部队总部提供保安服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2028年10月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2029年4月至2032年3月",
+      "status": "招标预报",
+      "id": "8a490b7734cef00b93"
+    },
+    {
+      "department": "香港警务处",
+      "title": "为警察机动部队总部提供清洁及支援服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2028年10月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2029年4月至2032年3月",
+      "status": "招标预报",
+      "id": "8ef58039c54ca40fba"
     },
     {
       "department": "香港警务处",
@@ -1476,7 +1636,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年4月至2031年3月",
       "status": "招标预报",
       "id": "48d7fff47b57bc8e7b"
@@ -1496,7 +1656,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年12月至2032年12月",
       "status": "招标预报",
       "id": "2325179df5222f40a1"
@@ -1508,7 +1668,7 @@
       "reference_no": "",
       "closing_date": "",
       "closing_text": "",
-      "forecast_date": "2026年11月",
+      "forecast_date": "2027年1月",
       "publish_date": "",
       "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
       "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
@@ -1516,7 +1676,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2027年8月至2032年7月",
       "status": "招标预报",
       "title_aliases": [
@@ -1528,6 +1688,66 @@
       "eligibility_summary": "",
       "procurement_type": "",
       "id": "95c97e46eec8573e42"
+    },
+    {
+      "department": "香港警务处",
+      "title": "为香港警务处提供水警总区通讯系统E1(256K)数据线服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2028年1月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2028年11月至2031年10月",
+      "status": "招标预报",
+      "id": "6043a4434187f2b108"
+    },
+    {
+      "department": "香港警务处",
+      "title": "为香港警务处水警总区提供膳食服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2027年12月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2028年6月至2030年5月",
+      "status": "招标预报",
+      "id": "a6d6ab0f386c5edc85"
+    },
+    {
+      "department": "香港警务处",
+      "title": "为香港警务处辖下不同处所提供光纤租用服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2026年12月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2027年4月至2030年4月",
+      "status": "招标预报",
+      "id": "92381f4116fcb5cfda"
     },
     {
       "department": "香港警务处",
@@ -1544,10 +1764,70 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年8月至2031年7月",
       "status": "招标预报",
       "id": "c49795e52da06a9edd"
+    },
+    {
+      "department": "香港警务处",
+      "title": "为香港警察学院综合训练中心（缸瓦甫）提供保安服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2028年4月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2028年11月至2031年10月",
+      "status": "招标预报",
+      "id": "8bb48ddd5bbf660ec2"
+    },
+    {
+      "department": "香港警务处",
+      "title": "为香港警察学院综合训练中心（缸瓦甫）提供清洁服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2028年4月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2028年11月至2031年10月",
+      "status": "招标预报",
+      "id": "300146364f60fea658"
+    },
+    {
+      "department": "香港警务处",
+      "title": "为香港辅助警察队总部提供保安服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2027年12月",
+      "publish_date": "",
+      "source_url": "https://www.gld.gov.hk/zh-hk/our-services/procurement/forecast-purchase/",
+      "document_url": "https://www.gld.gov.hk/assets/gld/download-files/forecast-of-major-purchases/Major_Purchases_by_BDs-zh-hk.json",
+      "source_ids": [
+        "gld_bd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-01T22:15:41+08:00",
+      "notes": "2028年7月至2031年7月",
+      "status": "招标预报",
+      "id": "8a5b7c4c57ba184020"
     },
     {
       "department": "香港警务处",
@@ -1564,7 +1844,7 @@
         "gld_bd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-11-30T14:09:00+08:00",
+      "verified_at": "2026-12-01T22:15:41+08:00",
       "notes": "2028年3月至2031年2月",
       "status": "招标预报",
       "id": "1af7b831d83a91fbe4"
