@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T22:15:41+08:00",
+  "checked_at": "2026-12-03T04:03:16+08:00",
   "items": [
     {
       "department": "香港机场管理局",
@@ -16,7 +16,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "procurement_type": "prequalification",
       "notes": "",
       "status": "资格预审中",
@@ -37,7 +37,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "procurement_type": "rfi",
       "notes": "信息征询不构成合约承诺；索取及回覆条件须查详情原文。",
       "status": "信息征询中",
@@ -58,7 +58,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -79,7 +79,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -100,7 +100,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -121,7 +121,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -142,7 +142,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -163,7 +163,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -184,7 +184,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -205,53 +205,11 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
       "id": "105fe5a2fa648fe8e2"
-    },
-    {
-      "department": "香港机场管理局",
-      "title": "Western-Style Quick Service Restaurant Concession",
-      "kind": "tender",
-      "reference_no": "RAD/ 26-029",
-      "closing_date": "2026-12-02",
-      "closing_text": "",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/rad-26-029",
-      "document_url": "",
-      "source_ids": [
-        "institution_airport"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
-      "procurement_type": "tender",
-      "notes": "",
-      "status": "正在招标",
-      "id": "9762acb239817f9560"
-    },
-    {
-      "department": "香港机场管理局",
-      "title": "Food Court Concession",
-      "kind": "tender",
-      "reference_no": "RAD/ 26-030",
-      "closing_date": "2026-12-02",
-      "closing_text": "",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/rad-26-030",
-      "document_url": "",
-      "source_ids": [
-        "institution_airport"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
-      "procurement_type": "tender",
-      "notes": "",
-      "status": "正在招标",
-      "id": "b7ad8f38670044003f"
     },
     {
       "department": "香港机场管理局",
@@ -268,7 +226,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -289,7 +247,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -310,7 +268,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -331,7 +289,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -352,7 +310,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -373,7 +331,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",

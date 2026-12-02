@@ -1,25 +1,25 @@
 {
-  "checked_at": "2026-12-01T22:15:41+08:00",
+  "checked_at": "2026-12-03T04:03:16+08:00",
   "items": [
     {
       "department": "港深创新及科技园",
-      "title": "Batch 1A ICT Warranty and License Renewal 2027 for HSITPL Tender Number: FD-03-06-02(369)",
+      "title": "Batch 1A Smart Application System Maintenance Services Renewal 2027 for HSITPL Tender Number: FD-03-06-02(352)",
       "kind": "tender",
       "reference_no": "",
-      "closing_date": "2026-12-02",
-      "closing_text": "12:00 noon on 2 December 2026 (Wednesday)",
+      "closing_date": "2026-12-07",
+      "closing_text": "12:00 noon on 7 December 2026 (Monday)",
       "forecast_date": "",
       "publish_date": "",
       "source_url": "https://www.hsitp.org/en/tender-notices",
-      "document_url": "https://api.hsitp.org/media/1j0ft0v5/fd-03-06-02-369-invitation-letter-eoi.pdf",
+      "document_url": "https://api.hsitp.org/media/jl1jg3fp/invitation-letter-for-eoi-fd-03-06-02-352.pdf",
       "source_ids": [
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
-      "closing_at": "2026-12-02T12:00:00+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
+      "closing_at": "2026-12-07T12:00:00+08:00",
       "status": "正在招标",
-      "id": "3fb841135656a6101d"
+      "id": "938a399c51275ca0eb"
     },
     {
       "department": "港深创新及科技园",
@@ -36,10 +36,70 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "closing_at": "2026-12-14T05:00:00+08:00",
       "status": "正在招标",
       "id": "73cd56083f126066d4"
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "Design and Build Interior Fitting-Out Works to Shop M05 on M/F, Building 11 in Hong Kong-Shenzhen Innovation and Technology Park Tender Number: FD-03-06-02(368)",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "2026-12-15",
+      "closing_text": "By 5:00 pm on 15 December 2026 (Tuesday)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://api.hsitp.org/media/p5jpyzxk/appendix.zip",
+      "document_url": "https://api.hsitp.org/media/0iomyq14/fd-03-06-02-368-design-and-build-interior-fitting-out-m05-b11-vetted.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-03T04:03:16+08:00",
+      "closing_at": "2026-12-15T05:00:00+08:00",
+      "status": "正在招标",
+      "id": "0a15ce0dae0b881792"
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "Lead Design Consultancy Services for Land Parcel P5 Development for Hong Kong-Shenzhen Innovation and Technology Park at Lok Ma Chau Loop (CA/040)",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "2026-12-21",
+      "closing_text": "12:00 noon (Hong Kong Time) on 21 December 2026 (Mon)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices",
+      "document_url": "https://api.hsitp.org/media/5utpg1la/ca040-tender-notice_r1.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-03T04:03:16+08:00",
+      "closing_at": "2026-12-21T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "9b5e33428bf437f901"
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "Minor Works for Batch 1 Development of Hong Kong-Shenzhen Innovation and Technology Park at Lok Ma Chau Loop (WC/020)",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "2026-12-11",
+      "closing_text": "12:00 noon (Hong Kong Time) on 11 December 2026 (Fri)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices",
+      "document_url": "https://api.hsitp.org/media/h2pbvu41/wc020-tender-notice.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-03T04:03:16+08:00",
+      "closing_at": "2026-12-11T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "354304517d0cda5878"
     },
     {
       "department": "港深创新及科技园",
@@ -56,29 +116,10 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "closing_at": "2026-12-07T12:00:00+08:00",
       "status": "正在招标",
       "id": "bae39baa2ea8571a7c"
-    },
-    {
-      "department": "港深创新及科技园",
-      "title": "Provision of Western Bridge Whitelist Registration System – Application Service Tender Number: FD-03-06-02(377)",
-      "kind": "tender",
-      "reference_no": "",
-      "closing_date": "2026-12-01",
-      "closing_text": "By 5 p.m. on 1 Dec 2026 (Tuesday)",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hsitp.org/en/tender-notices",
-      "document_url": "https://api.hsitp.org/media/yifnalab/fd-03-06-02-377-tender-whitelist-registration-sys-app-service-_final.pdf",
-      "source_ids": [
-        "institution_hsitp"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
-      "status": "正在招标",
-      "id": "422e2b2715f46109a6"
     },
     {
       "department": "港深创新及科技园",
@@ -95,7 +136,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "closing_at": "2026-12-17T12:00:00+08:00",
       "status": "正在招标",
       "id": "6c2cca699dbbf68eb8"
@@ -115,7 +156,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "closing_at": "2026-12-07T12:00:00+08:00",
       "status": "正在招标",
       "id": "fb4a242c6990f22a36"
@@ -135,10 +176,50 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "closing_at": "2026-12-14T05:00:00+08:00",
       "status": "正在招标",
       "id": "93e4a19c89ab713f69"
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "港深创新及科技园11号楼M层M05号铺室内装修设计及施工工程招标编号: FD-03-06-02(368)",
+      "kind": "tender",
+      "reference_no": "港深创新及科技园11号楼M层M05号铺室内装修设计及施工工程招标编号: FD-03-06-02(368)",
+      "closing_date": "2026-12-15",
+      "closing_text": "2026年12月15日(星期二) 下午5:00前",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices/procurement-non-project",
+      "document_url": "",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-03T04:03:16+08:00",
+      "closing_at": "2026-12-15T05:00:00+08:00",
+      "status": "正在招标",
+      "id": "08d8d46bf101f4d43f"
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "港深创新及科技园P5地块发展项目总设计顾问服务 (CA/040)",
+      "kind": "tender",
+      "reference_no": "港深创新及科技园P5地块发展项目总设计顾问服务 (CA/040)",
+      "closing_date": "2026-12-21",
+      "closing_text": "2026年12月21日(星期一) 正午12:00(香港时间)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/tc/tender-notices",
+      "document_url": "https://api.hsitp.org/media/5utpg1la/ca040-tender-notice_r1.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-03T04:03:16+08:00",
+      "closing_at": "2026-12-21T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "ce0afe1dec523d12d5"
     },
     {
       "department": "港深创新及科技园",
@@ -155,38 +236,38 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
       "closing_at": "2026-12-17T12:00:00+08:00",
       "status": "正在招标",
       "id": "bd96296420ba98159e"
     },
     {
       "department": "港深创新及科技园",
-      "title": "港深创新及科技园第一期A 资讯及通讯科技保养及授权续期 2027 招标编号: FD-03-06-02(369)",
+      "title": "港深创新及科技园第一批次发展小型工程 (WC/020)",
       "kind": "tender",
-      "reference_no": "港深创新及科技园第一期A 资讯及通讯科技保养及授权续期 2027 招标编号: FD-03-06-02(369)",
-      "closing_date": "2026-12-02",
-      "closing_text": "2026年12月2日(星期三) 中午12:00",
+      "reference_no": "港深创新及科技园第一批次发展小型工程 (WC/020)",
+      "closing_date": "2026-12-11",
+      "closing_text": "2026年12月11日(星期五) 正午12:00(香港时间)",
       "forecast_date": "",
       "publish_date": "",
-      "source_url": "https://www.hsitp.org/en/tender-notices/procurement-non-project",
-      "document_url": "",
+      "source_url": "https://www.hsitp.org/tc/tender-notices",
+      "document_url": "https://api.hsitp.org/media/h2pbvu41/wc020-tender-notice.pdf",
       "source_ids": [
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
-      "closing_at": "2026-12-02T12:00:00+08:00",
+      "verified_at": "2026-12-03T04:03:16+08:00",
+      "closing_at": "2026-12-11T12:00:00+08:00",
       "status": "正在招标",
-      "id": "a06089a91bf011cf0d"
+      "id": "df7b9620fe2f4ec62c"
     },
     {
       "department": "港深创新及科技园",
-      "title": "西桥白名单登记系统应用服务招标编号: FD-03-06-02(377)",
+      "title": "港深创新及科技园第一期A智能应用系统维护保养服务续期 2027 招标编号: FD-03-06-02(352)",
       "kind": "tender",
-      "reference_no": "西桥白名单登记系统应用服务招标编号: FD-03-06-02(377)",
-      "closing_date": "2026-12-01",
-      "closing_text": "2026年12月1日(星期二) 下午5:00 前",
+      "reference_no": "港深创新及科技园第一期A智能应用系统维护保养服务续期 2027 招标编号: FD-03-06-02(352)",
+      "closing_date": "2026-12-07",
+      "closing_text": "2026年12月7日(星期一) 中午12:00",
       "forecast_date": "",
       "publish_date": "",
       "source_url": "https://www.hsitp.org/en/tender-notices/procurement-non-project",
@@ -195,10 +276,10 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-01T22:15:41+08:00",
-      "closing_at": "2026-12-01T05:00:00+08:00",
-      "status": "已截标",
-      "id": "19cfb04de13295a360"
+      "verified_at": "2026-12-03T04:03:16+08:00",
+      "closing_at": "2026-12-07T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "3930ab52415bf64f46"
     }
   ]
 }
