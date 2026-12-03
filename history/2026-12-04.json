@@ -1,0 +1,401 @@
+{
+  "date": "2026-12-04",
+  "last_run_at": "2026-12-04T07:45:33+08:00",
+  "new": [
+    {
+      "department": "康乐及文化事务署",
+      "title": "为康乐及文化事务署辖下的香港电影资料馆、香港艺术馆、茶具文物馆及罗桂祥茶艺馆提供洁净及辅助服务",
+      "kind": "tender",
+      "reference_no": "LCT 5009/26(S)",
+      "closing_date": "2027-01-15",
+      "closing_text": "2027-01-15 12:00:00",
+      "forecast_date": "",
+      "publish_date": "2026-12-04",
+      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=LCT 5009/26(S)",
+      "document_url": "",
+      "source_ids": [
+        "directory_32",
+        "etb_xml"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-04T07:45:33+08:00",
+      "notes": "为康乐及文化事务署辖下的香港电影资料馆、香港艺术馆、茶具文物馆及罗桂祥茶艺馆提供洁净及辅助服务, 为期36个月, 由2027年6月1日起至2030年5月31日止。",
+      "closing_at": "2027-01-15T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "a9046e049981380994",
+      "title_aliases": [
+        "为康乐及文化事务署辖下的香港电影资料馆、香港艺术馆、茶具文物馆及罗桂祥茶艺馆提供洁净及辅助服务"
+      ],
+      "title_zh": "为康乐及文化事务署辖下的香港电影资料馆、香港艺术馆、茶具文物馆及罗桂祥茶艺馆提供洁净及辅助服务",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "last_seen_at": "2026-12-04T07:45:33+08:00",
+      "first_seen_at": "2026-12-04T07:45:33+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-04T07:45:33+08:00",
+      "company_fit": {
+        "decision": "exclude",
+        "categories": [],
+        "evidence": [],
+        "reason": "采购内容属于一般服务及传统机电工程，未见相关数字化范围",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "海事处",
+      "title": "招标承投船只航行监察中心港务室支援服务",
+      "kind": "tender",
+      "reference_no": "PCTR 2026-06",
+      "closing_date": "2027-01-20",
+      "closing_text": "2027-01-20 12:00:00",
+      "forecast_date": "",
+      "publish_date": "2026-12-04",
+      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=PCTR 2026-06",
+      "document_url": "",
+      "source_ids": [
+        "etb_xml"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-04T07:45:33+08:00",
+      "notes": "请参阅招标文件",
+      "closing_at": "2027-01-20T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "eb518a337a6efa6fed",
+      "last_seen_at": "2026-12-04T07:45:33+08:00",
+      "first_seen_at": "2026-12-04T07:45:33+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-04T07:45:33+08:00",
+      "company_fit": {
+        "decision": "include",
+        "categories": [
+          "交通、口岸及城市感知补充"
+        ],
+        "evidence": [
+          "航行监察"
+        ],
+        "reason": "正在招标，明确涉及交通、口岸及城市感知补充",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "税务局",
+      "title": "为税务局供应办公室自动化软件特许使用权",
+      "kind": "tender",
+      "reference_no": "IRD/T20261201",
+      "closing_date": "2027-01-18",
+      "closing_text": "2027-01-18 12:00:00",
+      "forecast_date": "",
+      "publish_date": "2026-12-04",
+      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=IRD/T20261201",
+      "document_url": "",
+      "source_ids": [
+        "etb_xml"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-04T07:45:33+08:00",
+      "notes": "请参阅招标文件",
+      "closing_at": "2027-01-18T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "f3ce8e000750f58c84",
+      "last_seen_at": "2026-12-04T07:45:33+08:00",
+      "first_seen_at": "2026-12-04T07:45:33+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-04T07:45:33+08:00",
+      "company_fit": {
+        "decision": "include",
+        "categories": [
+          "软件、平台及数字政府"
+        ],
+        "evidence": [
+          "软件"
+        ],
+        "reason": "正在招标，明确涉及软件、平台及数字政府",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "食物环境卫生署",
+      "title": "为食物环境卫生署供应含再造成分的黑色聚乙烯胶袋",
+      "kind": "tender",
+      "reference_no": "FEHQ 1024/26",
+      "closing_date": "2027-01-18",
+      "closing_text": "2027-01-18 12:00:00",
+      "forecast_date": "",
+      "publish_date": "2026-12-04",
+      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=FEHQ 1024/26",
+      "document_url": "",
+      "source_ids": [
+        "directory_31",
+        "etb_xml"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-04T07:45:33+08:00",
+      "notes": "为食物环境卫生署供应含再造成分的黑色聚乙烯胶袋",
+      "closing_at": "2027-01-18T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "395c7dd9c9af666713",
+      "title_aliases": [
+        "为食物环境卫生署供应含再造成分的黑色聚乙烯胶袋"
+      ],
+      "title_zh": "为食物环境卫生署供应含再造成分的黑色聚乙烯胶袋",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "last_seen_at": "2026-12-04T07:45:33+08:00",
+      "first_seen_at": "2026-12-04T07:45:33+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-04T07:45:33+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "香港机场管理局",
+      "title": "Supply and Delivery of Runway Sweepers and Spare Parts at the Hong Kong International Airport",
+      "kind": "tender",
+      "reference_no": "PRO/T522/26/TT",
+      "closing_date": "2026-12-30",
+      "closing_text": "",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/PRO_T522_26_TT",
+      "document_url": "",
+      "source_ids": [
+        "institution_airport"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-04T07:45:33+08:00",
+      "procurement_type": "tender",
+      "notes": "",
+      "status": "正在招标",
+      "id": "2914865a0e9339b8b4",
+      "last_seen_at": "2026-12-04T07:45:33+08:00",
+      "first_seen_at": "2026-12-04T07:45:33+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-04T07:45:33+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    }
+  ],
+  "updated": [
+    {
+      "department": "食物环境卫生署",
+      "title": "为九龙城区提供废物收集服务",
+      "kind": "tender",
+      "reference_no": "FEHQ 1017/26",
+      "closing_date": "2027-01-15",
+      "closing_text": "2027年 1 月 15 日 ( 日期 ) 中午 12:00 ( 香港时间 ) ( 逾期的投标概不受理 )",
+      "forecast_date": "2027年11月1日",
+      "publish_date": "",
+      "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/details/FEHQ%201017_26.html",
+      "document_url": "",
+      "source_ids": [
+        "directory_31",
+        "fehd_forecast"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-04T07:45:33+08:00",
+      "closing_at": "2027-01-15T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "9fc06805f17918d5a3",
+      "title_aliases": [
+        "为九龙城区提供废物收集服务"
+      ],
+      "previous_forecast_date": "2027年11月1日",
+      "stage_note": "已找到正式邀请公告，旧预报合并至此，不再作为独立预报展示",
+      "title_zh": "为九龙城区提供废物收集服务",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "notes": "",
+      "last_seen_at": "2026-12-04T07:45:33+08:00",
+      "first_seen_at": "2026-10-26T13:00:02+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-04T07:45:33+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "康乐及文化事务署",
+      "title": "为屯门兆麟政府综合大楼提供大厦管理及保安服务",
+      "kind": "tender",
+      "reference_no": "LCT 5007/26(S)",
+      "closing_date": "2026-12-03",
+      "closing_text": "2026-12-03 12:00:00",
+      "forecast_date": "",
+      "publish_date": "2026-11-06",
+      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=LCT 5007/26(S)",
+      "document_url": "",
+      "source_ids": [
+        "directory_32",
+        "etb_xml"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-12-03T04:03:16+08:00",
+      "notes": "为屯门兆麟政府综合大楼提供大厦管理及保安服务, 为期36个月, 由2027年5月1日起至2030年4月30日止。",
+      "closing_at": "2026-12-03T12:00:00+08:00",
+      "status": "已截标",
+      "id": "269d76512b770342bd",
+      "title_aliases": [
+        "为屯门兆麟政府综合大楼提供大厦管理及保安服务"
+      ],
+      "title_zh": "为屯门兆麟政府综合大楼提供大厦管理及保安服务",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "last_seen_at": "2026-12-03T04:03:16+08:00",
+      "first_seen_at": "2026-11-06T13:04:49+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-04T07:45:33+08:00",
+      "company_fit": {
+        "decision": "exclude",
+        "categories": [],
+        "evidence": [],
+        "reason": "采购内容属于一般服务及传统机电工程，未见相关数字化范围",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      },
+      "stale": true,
+      "retained_missing": true,
+      "missing_since": "2026-12-04T07:45:33+08:00"
+    },
+    {
+      "department": "康乐及文化事务署",
+      "title": "为康乐及文化事务署辖下的香港文化中心大剧院供应聚光灯",
+      "kind": "tender",
+      "reference_no": "LCT 9004/26(G)",
+      "closing_date": "2026-12-03",
+      "closing_text": "2026-12-03 12:00:00",
+      "forecast_date": "",
+      "publish_date": "2026-10-23",
+      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=LCT 9004/26(G)",
+      "document_url": "",
+      "source_ids": [
+        "directory_32",
+        "etb_xml"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-12-03T04:03:16+08:00",
+      "notes": "为康乐及文化事务署辖下的香港文化中心大剧院供应聚光灯",
+      "closing_at": "2026-12-03T12:00:00+08:00",
+      "status": "已截标",
+      "id": "49dff7adfea812a517",
+      "title_aliases": [
+        "为康乐及文化事务署辖下的香港文化中心大剧院供应聚光灯"
+      ],
+      "title_zh": "为康乐及文化事务署辖下的香港文化中心大剧院供应聚光灯",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "last_seen_at": "2026-12-03T04:03:16+08:00",
+      "first_seen_at": "2026-10-26T13:00:02+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-04T07:45:33+08:00",
+      "company_fit": {
+        "decision": "exclude",
+        "categories": [],
+        "evidence": [],
+        "reason": "采购内容属于非技术服务及一般建设，未见相关数字化范围",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      },
+      "stale": true,
+      "retained_missing": true,
+      "missing_since": "2026-12-04T07:45:33+08:00"
+    },
+    {
+      "department": "政府物流服务署",
+      "title": "为政府物流服务署车辆管理科训练及驾驶考试小组提供保安服务，合约为期36个月",
+      "kind": "tender",
+      "reference_no": "A0600042026",
+      "closing_date": "2026-12-03",
+      "closing_text": "2026-12-03 12:00:00",
+      "forecast_date": "",
+      "publish_date": "2026-10-23",
+      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=A0600042026",
+      "document_url": "",
+      "source_ids": [
+        "etb_xml"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-12-03T04:03:16+08:00",
+      "notes": "*",
+      "closing_at": "2026-12-03T12:00:00+08:00",
+      "status": "已截标",
+      "id": "c97f0624467ab97ed7",
+      "last_seen_at": "2026-12-03T04:03:16+08:00",
+      "first_seen_at": "2026-10-26T13:00:02+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-04T07:45:33+08:00",
+      "company_fit": {
+        "decision": "exclude",
+        "categories": [],
+        "evidence": [],
+        "reason": "采购内容属于一般服务及传统机电工程，未见相关数字化范围",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      },
+      "stale": true,
+      "retained_missing": true,
+      "missing_since": "2026-12-04T07:45:33+08:00"
+    },
+    {
+      "department": "食物环境卫生署",
+      "title": "为南区、油尖区、深水埗区及北区的指定废物收集站以流动垃圾压缩机、太阳能流动垃圾压缩机、垃圾收集箱及环保斗提供废物收集服务",
+      "kind": "tender",
+      "reference_no": "FEHQ 1013/26",
+      "closing_date": "2026-12-11",
+      "closing_text": "2026年12月11日 (日期) 中午12:00 (香港时间) (逾期的投标概不受理)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/details/FEHQ%201013_26.html",
+      "document_url": "",
+      "source_ids": [
+        "directory_31"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-12-03T04:03:16+08:00",
+      "closing_at": "2026-12-11T12:00:00+08:00",
+      "status": "状态待核实",
+      "id": "befaaa9c2e006b9c79",
+      "last_seen_at": "2026-12-03T04:03:16+08:00",
+      "first_seen_at": "2026-10-30T12:21:51+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-04T07:45:33+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      },
+      "stale": true,
+      "retained_missing": true,
+      "missing_since": "2026-12-04T07:45:33+08:00"
+    }
+  ],
+  "no_longer_seen_ids": [],
+  "note": "未再见到不等于取消或批出；需核实官方公告。"
+}

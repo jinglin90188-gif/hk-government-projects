@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T04:03:16+08:00",
+  "checked_at": "2026-12-04T07:45:33+08:00",
   "items": [
     {
       "department": "市区重建局",
@@ -16,7 +16,7 @@
         "institution_ura"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-03T04:03:16+08:00",
+      "verified_at": "2026-12-04T07:45:33+08:00",
       "status": "状态待核实",
       "title_aliases": [
         "Invitation for Expression of Interest (Others)"
@@ -44,7 +44,7 @@
         "institution_ura"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-03T04:03:16+08:00",
+      "verified_at": "2026-12-04T07:45:33+08:00",
       "status": "状态待核实",
       "title_aliases": [
         "Invitation for Expression of Interest (Property Development)"
@@ -72,7 +72,7 @@
         "institution_ura"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-03T04:03:16+08:00",
+      "verified_at": "2026-12-04T07:45:33+08:00",
       "status": "状态待核实",
       "title_aliases": [
         "供应商/承包商/顾问/服务提供者的行为守则"
@@ -100,9 +100,28 @@
         "institution_ura"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-03T04:03:16+08:00",
+      "verified_at": "2026-12-04T07:45:33+08:00",
       "status": "状态待核实",
       "id": "4af1652c8f2b064c59"
+    },
+    {
+      "department": "市区重建局",
+      "title": "邀请递交为市区重建局系统提供资讯安全及私隐评估服务报价书(「服务」） 截止日期: 2026年12月4日中午12时正",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.ura.org.hk/tc/announcement/other-tender-invitation-notice",
+      "document_url": "",
+      "source_ids": [
+        "institution_ura"
+      ],
+      "review_note": "需从原公告核实截标日期",
+      "verified_at": "2026-12-04T07:45:33+08:00",
+      "status": "状态待核实",
+      "id": "082d7b8bed6124cd4a"
     },
     {
       "department": "市区重建局",
@@ -119,7 +138,7 @@
         "institution_ura"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-03T04:03:16+08:00",
+      "verified_at": "2026-12-04T07:45:33+08:00",
       "status": "状态待核实",
       "id": "fc76babfdb5f17b599"
     }

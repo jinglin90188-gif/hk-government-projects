@@ -1,26 +1,6 @@
 {
-  "checked_at": "2026-12-03T04:03:16+08:00",
+  "checked_at": "2026-12-04T07:45:33+08:00",
   "items": [
-    {
-      "department": "食物环境卫生署",
-      "title": "为南区、油尖区、深水埗区及北区的指定废物收集站以流动垃圾压缩机、太阳能流动垃圾压缩机、垃圾收集箱及环保斗提供废物收集服务",
-      "kind": "tender",
-      "reference_no": "FEHQ 1013/26",
-      "closing_date": "2026-12-11",
-      "closing_text": "2026年12月11日 (日期) 中午12:00 (香港时间) (逾期的投标概不受理)",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/details/FEHQ%201013_26.html",
-      "document_url": "",
-      "source_ids": [
-        "directory_31"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-03T04:03:16+08:00",
-      "closing_at": "2026-12-11T12:00:00+08:00",
-      "status": "正在招标",
-      "id": "befaaa9c2e006b9c79"
-    },
     {
       "department": "食物环境卫生署",
       "title": "为湾仔区骆克道市政大厦及皇后大道东258号部分提供保安员服务",
@@ -36,10 +16,50 @@
         "directory_31"
       ],
       "review_note": "",
-      "verified_at": "2026-12-03T04:03:16+08:00",
+      "verified_at": "2026-12-04T07:45:33+08:00",
       "closing_at": "2026-12-30T12:00:00+08:00",
       "status": "正在招标",
       "id": "ff976073ba780ef6db"
+    },
+    {
+      "department": "食物环境卫生署",
+      "title": "为九龙城区提供废物收集服务",
+      "kind": "tender",
+      "reference_no": "FEHQ 1017/26",
+      "closing_date": "2027-01-15",
+      "closing_text": "2027年 1 月 15 日 ( 日期 ) 中午 12:00 ( 香港时间 ) ( 逾期的投标概不受理 )",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/details/FEHQ%201017_26.html",
+      "document_url": "",
+      "source_ids": [
+        "directory_31"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-04T07:45:33+08:00",
+      "closing_at": "2027-01-15T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "9fc06805f17918d5a3"
+    },
+    {
+      "department": "食物环境卫生署",
+      "title": "为食物环境卫生署供应含再造成分的黑色聚乙烯胶袋",
+      "kind": "tender",
+      "reference_no": "FEHQ 1024/26",
+      "closing_date": "2027-01-18",
+      "closing_text": "2027年 1 月 18 日 ( 日期 ) 中午 12:00 ( 香港时间 ) ( 逾期的投标概不受理 )",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/details/FEHQ%201024_26.html",
+      "document_url": "",
+      "source_ids": [
+        "directory_31"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-04T07:45:33+08:00",
+      "closing_at": "2027-01-18T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "395c7dd9c9af666713"
     },
     {
       "department": "食物环境卫生署",
@@ -56,7 +76,7 @@
         "directory_31"
       ],
       "review_note": "",
-      "verified_at": "2026-12-03T04:03:16+08:00",
+      "verified_at": "2026-12-04T07:45:33+08:00",
       "closing_at": "2026-12-18T12:00:00+08:00",
       "status": "正在招标",
       "id": "832ceda992d3d7f71c"

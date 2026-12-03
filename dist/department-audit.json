@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T04:03:16+08:00",
+  "updated_at": "2026-12-04T07:45:33+08:00",
   "departments": [
     {
       "department": "亚洲国际博览馆",
@@ -543,12 +543,12 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 10,
+      "open": 9,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
         "review": 3,
-        "exclude": 9
+        "exclude": 10
       },
       "unresolved_sources": []
     },
@@ -824,7 +824,7 @@
       "source_status": {
         "unparsed": 1
       },
-      "open": 4,
+      "open": 3,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -1109,11 +1109,12 @@
       "source_status": {
         "unparsed": 1
       },
-      "open": 1,
-      "related_open": 0,
+      "open": 2,
+      "related_open": 1,
       "related_forecast": 0,
       "scope_counts": {
-        "review": 1
+        "review": 1,
+        "include": 1
       },
       "unresolved_sources": [
         {
@@ -1340,11 +1341,12 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 0,
-      "related_open": 0,
+      "open": 1,
+      "related_open": 1,
       "related_forecast": 0,
       "scope_counts": {
-        "exclude": 1
+        "exclude": 1,
+        "include": 1
       },
       "unresolved_sources": []
     },
@@ -1514,18 +1516,20 @@
     },
     {
       "department": "食物环境卫生署",
-      "issues": [],
+      "issues": [
+        "1项尚未核实截标日期或当前状态"
+      ],
       "tender_sources": 1,
       "forecast_sources": 1,
       "source_status": {
         "parsed": 2
       },
-      "open": 3,
+      "open": 4,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
-        "exclude": 13,
-        "review": 1
+        "exclude": 12,
+        "review": 3
       },
       "unresolved_sources": []
     },
@@ -1564,11 +1568,11 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 14,
+      "open": 15,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
-        "review": 20
+        "review": 21
       },
       "unresolved_sources": []
     },
@@ -1599,7 +1603,7 @@
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
-        "failed": 1
+        "documents": 1
       },
       "open": 0,
       "related_open": 0,
@@ -1611,7 +1615,7 @@
         {
           "id": "directory_49",
           "url": "https://app4.rthk.hk/tender/",
-          "status": "failed"
+          "status": "documents"
         }
       ]
     },
@@ -1662,13 +1666,12 @@
     {
       "department": "香港邮政",
       "issues": [
-        "未登记独立预报入口，仅能依赖中央采购预报覆盖",
-        "存在连接失败、待解析或部分解析来源"
+        "未登记独立预报入口，仅能依赖中央采购预报覆盖"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
-        "failed": 1
+        "parsed": 1
       },
       "open": 1,
       "related_open": 0,
@@ -1676,13 +1679,7 @@
       "scope_counts": {
         "review": 1
       },
-      "unresolved_sources": [
-        {
-          "id": "directory_48",
-          "url": "https://www.hongkongpost.hk/tc/about_us/tender/notice/index.html",
-          "status": "failed"
-        }
-      ]
+      "unresolved_sources": []
     },
     {
       "department": "香港金融管理局",
