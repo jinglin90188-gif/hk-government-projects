@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T07:45:33+08:00",
+  "checked_at": "2026-12-04T20:56:07+08:00",
   "items": [
     {
       "department": "香港金融管理局",
@@ -16,7 +16,7 @@
         "directory_86"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-04T07:45:33+08:00",
+      "verified_at": "2026-12-04T20:56:07+08:00",
       "status": "状态待核实",
       "title_aliases": [
         "承投保安资讯及事件管理 (SIEM) 系统的软件订阅续期及维护支援服务"
@@ -28,90 +28,6 @@
       "procurement_type": "",
       "notes": "",
       "id": "f1e6ba29427635dea1"
-    },
-    {
-      "department": "香港金融管理局",
-      "title": "承投提供ManageEngine Patch Manager Plus许可证及支援服务",
-      "kind": "tender",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://egazette.gld.gov.hk/pdf?type=cgn&year=2026&volume=30&gno=43&notice_no=6812&extra=0",
-      "document_url": "",
-      "source_ids": [
-        "directory_86"
-      ],
-      "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-04T07:45:33+08:00",
-      "status": "状态待核实",
-      "title_aliases": [
-        "承投提供ManageEngine Patch Manager Plus许可证及支援服务"
-      ],
-      "closing_at": "",
-      "title_zh": "承投提供ManageEngine Patch Manager Plus许可证及支援服务",
-      "eligibility_note": "",
-      "eligibility_summary": "",
-      "procurement_type": "",
-      "notes": "",
-      "id": "d23830860615538483"
-    },
-    {
-      "department": "香港金融管理局",
-      "title": "承投提供Oracle硬件设备保养及修补程式管理服务",
-      "kind": "tender",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://egazette.gld.gov.hk/pdf?type=cgn&year=2026&volume=30&gno=43&notice_no=6814&extra=0",
-      "document_url": "",
-      "source_ids": [
-        "directory_86"
-      ],
-      "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-04T07:45:33+08:00",
-      "status": "状态待核实",
-      "title_aliases": [
-        "承投提供Oracle硬件设备保养及修补程式管理服务"
-      ],
-      "closing_at": "",
-      "title_zh": "承投提供Oracle硬件设备保养及修补程式管理服务",
-      "eligibility_note": "",
-      "eligibility_summary": "",
-      "procurement_type": "",
-      "notes": "",
-      "id": "08d7b52baf2ccc6e77"
-    },
-    {
-      "department": "香港金融管理局",
-      "title": "承投提供储存系统维修保养服务的续约报价",
-      "kind": "tender",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://egazette.gld.gov.hk/pdf?type=cgn&year=2026&volume=30&gno=43&notice_no=6813&extra=0",
-      "document_url": "",
-      "source_ids": [
-        "directory_86"
-      ],
-      "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-04T07:45:33+08:00",
-      "status": "状态待核实",
-      "title_aliases": [
-        "承投提供储存系统维修保养服务的续约报价"
-      ],
-      "closing_at": "",
-      "title_zh": "承投提供储存系统维修保养服务的续约报价",
-      "eligibility_note": "",
-      "eligibility_summary": "",
-      "procurement_type": "",
-      "notes": "",
-      "id": "c8e21dce2b4c4461a5"
     },
     {
       "department": "香港金融管理局",
@@ -128,7 +44,7 @@
         "directory_86"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-04T07:45:33+08:00",
+      "verified_at": "2026-12-04T20:56:07+08:00",
       "status": "状态待核实",
       "title_aliases": [
         "承投提供甲骨文软件维修保养服务"
@@ -140,90 +56,6 @@
       "procurement_type": "",
       "notes": "",
       "id": "47c8a58224f7f41fdd"
-    },
-    {
-      "department": "香港金融管理局",
-      "title": "承投提供私有云永久资料数据备份储存系统的扩充报价",
-      "kind": "tender",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://egazette.gld.gov.hk/pdf?type=cgn&year=2026&volume=30&gno=43&notice_no=6810&extra=0",
-      "document_url": "",
-      "source_ids": [
-        "directory_86"
-      ],
-      "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-04T07:45:33+08:00",
-      "status": "状态待核实",
-      "title_aliases": [
-        "承投提供私有云永久资料数据备份储存系统的扩充报价"
-      ],
-      "closing_at": "",
-      "title_zh": "承投提供私有云永久资料数据备份储存系统的扩充报价",
-      "eligibility_note": "",
-      "eligibility_summary": "",
-      "procurement_type": "",
-      "notes": "",
-      "id": "53ace7e2799548fab5"
-    },
-    {
-      "department": "香港金融管理局",
-      "title": "承投提供虚拟桌面基础设施及私有云系统软件续期报价",
-      "kind": "tender",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://egazette.gld.gov.hk/pdf?type=cgn&year=2026&volume=30&gno=43&notice_no=6815&extra=0",
-      "document_url": "",
-      "source_ids": [
-        "directory_86"
-      ],
-      "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-04T07:45:33+08:00",
-      "status": "状态待核实",
-      "title_aliases": [
-        "承投提供虚拟桌面基础设施及私有云系统软件续期报价"
-      ],
-      "closing_at": "",
-      "title_zh": "承投提供虚拟桌面基础设施及私有云系统软件续期报价",
-      "eligibility_note": "",
-      "eligibility_summary": "",
-      "procurement_type": "",
-      "notes": "",
-      "id": "ec9bbb9148d9dee41a"
-    },
-    {
-      "department": "香港金融管理局",
-      "title": "承投防火墙系统维护与支援服务",
-      "kind": "tender",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://egazette.gld.gov.hk/pdf?type=cgn&year=2026&volume=30&gno=41&notice_no=6459&extra=0",
-      "document_url": "",
-      "source_ids": [
-        "directory_86"
-      ],
-      "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-04T07:45:33+08:00",
-      "status": "状态待核实",
-      "title_aliases": [
-        "承投防火墙系统维护与支援服务"
-      ],
-      "closing_at": "",
-      "title_zh": "承投防火墙系统维护与支援服务",
-      "eligibility_note": "",
-      "eligibility_summary": "",
-      "procurement_type": "",
-      "notes": "",
-      "id": "f7f9eb8f61cf5d3c1c"
     }
   ]
 }

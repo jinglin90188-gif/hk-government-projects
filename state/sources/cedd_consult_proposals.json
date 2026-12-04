@@ -1,35 +1,6 @@
 {
-  "checked_at": "2026-12-04T07:45:33+08:00",
+  "checked_at": "2026-12-04T20:56:07+08:00",
   "items": [
-    {
-      "department": "土木工程拓展署",
-      "title": "Priority Development Area of Ta Kwu Ling New Development Area - Package 1 - Design and Construction; Priority Development Area of Ta Kwu Ling New Development Area - Package 2 - Design and Construction",
-      "kind": "tender",
-      "reference_no": "CE 10/2026 (CE) & CE 11/2026 (CE)",
-      "closing_date": "2026-12-04",
-      "closing_text": "12:00 noon, Friday, 4 Dec 2026",
-      "forecast_date": "",
-      "publish_date": "2026-10-09",
-      "source_url": "https://www.cedd.gov.hk/eng/tender-notices/consultancy-agreements/invitation-for-technical-and-fee-proposals/index-id-1373.html",
-      "document_url": "",
-      "source_ids": [
-        "cedd_consult_proposals"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
-      "closing_at": "2026-12-04T12:00:00+08:00",
-      "status": "正在招标",
-      "title_aliases": [
-        "Priority Development Area of Ta Kwu Ling New Development Area - Package 1 - Design and Construction; Priority Development Area of Ta Kwu Ling New Development Area - Package 2 - Design and Construction",
-        "打鼓岭新发展区优先发展区－第一组－设计及建造；打鼓岭新发展区优先发展区－第二组－设计及建造"
-      ],
-      "title_zh": "打鼓岭新发展区优先发展区－第一组－设计及建造；打鼓岭新发展区优先发展区－第二组－设计及建造",
-      "eligibility_note": "Consultants in Group 3 under the Service Category of Civil Infrastructure and Development (CE) maintained by EACSB are invited to submit Technical and Fee Proposals for undertaking the above consultancies. Sole/Lead Consultants Invited: Civil Infrastructure and Development (CE) – Group 3 AECOM Asia Company Limited Asia Infrastructure Solutions Limited AtkinsRealis Asia Limited Aurecon Hong Kong Limited Binnies Hong Kong Limited David S. K. Au and Associates Limited Halcrow China Limited Mannings (Asia) Consultants Limited Meinhardt Infrastructure and Environment Limited Mott MacDonald Hong Kong Limited Ove Arup & Partners Hong Kong Limited SJ Consultants Hong Kong Limited Tony Gee and Partners (Asia) Limited WSP (Asia) Limited",
-      "eligibility_summary": "顾问服务建议书邀请；须核对工程及有关顾问遴选委员会（EACSB）相应服务类别第3组及受邀名单，并非任何公司均可直接投标。",
-      "procurement_type": "consultancy_proposal",
-      "notes": "The scope of these consultancies, which are currently expected to commence in Q1 2027 , is indicated in the draft Scopes.",
-      "id": "e2c886d2940b8a45a0"
-    },
     {
       "department": "土木工程拓展署",
       "title": "Management and Operation of Public Works Regional Laboratory (North Lantau) - Design and Construction; Management and Operation of Public Works Regional Laboratory (Kowloon) - Design and Construction",
@@ -45,7 +16,7 @@
         "cedd_consult_proposals"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
+      "verified_at": "2026-12-04T20:56:07+08:00",
       "closing_at": "2027-01-22T12:00:00+08:00",
       "status": "正在招标",
       "title_aliases": [
@@ -58,94 +29,6 @@
       "procurement_type": "consultancy_proposal",
       "notes": "The scope of these consultancies, which are currently expected to commence in June / July 2027 , is indicated in the draft Scopes.",
       "id": "c8367bd4b6174adcf9"
-    },
-    {
-      "department": "土木工程拓展署",
-      "title": "Environmental Team for Ngau Tam Mei New Development Area – Design and Construction",
-      "kind": "tender",
-      "reference_no": "CE 40/2026 (EP)",
-      "closing_date": "2026-12-04",
-      "closing_text": "12:00 noon, Friday, 4 Dec 2026",
-      "forecast_date": "",
-      "publish_date": "2026-10-23",
-      "source_url": "https://www.cedd.gov.hk/eng/tender-notices/consultancy-agreements/invitation-for-technical-and-fee-proposals/index-id-1376.html",
-      "document_url": "",
-      "source_ids": [
-        "cedd_consult_proposals"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
-      "closing_at": "2026-12-04T12:00:00+08:00",
-      "status": "正在招标",
-      "title_aliases": [
-        "Environmental Team for Ngau Tam Mei New Development Area – Design and Construction",
-        "牛潭尾新发展区环境小组–设计及建造"
-      ],
-      "title_zh": "牛潭尾新发展区环境小组–设计及建造",
-      "eligibility_note": "Consultants in Group 2 under the Service Category of Environmental (EP) maintained by EACSB are invited to submit Technical and Fee Proposals for undertaking the above consultancy. Sole/Lead Consultants Invited: Environmental (EP) – Group 2 Allied Environmental Consultants Limited AtkinsRealis Asia Limited Aurecon Hong Kong Limited BeeXergy Consulting Limited Binnies Hong Kong Limited Cinotech Consultants Limited ERM-Hong Kong, Limited Kingsford Environmental (Hong Kong) Limited Meinhardt Infrastructure and Environment Limited Mott MacDonald Hong Kong Limited Ove Arup & Partners Hong Kong Limited Ramboll Hong Kong Limited SJ Consultants Hong Kong Limited WSP (Asia) Limited",
-      "eligibility_summary": "",
-      "procurement_type": "consultancy_proposal",
-      "notes": "The scope of this consultancy, which is currently expected to commence in March 2027, is indicated in the draft Scope.",
-      "id": "d4a46f0bf9688c848c"
-    },
-    {
-      "department": "土木工程拓展署",
-      "title": "Independent Environmental Checker for Ngau Tam Mei New Development Area – Investigation",
-      "kind": "tender",
-      "reference_no": "CE 41/2026 (EP)",
-      "closing_date": "2026-12-04",
-      "closing_text": "12:00 noon, Friday, 4 Dec 2026",
-      "forecast_date": "",
-      "publish_date": "2026-10-23",
-      "source_url": "https://www.cedd.gov.hk/eng/tender-notices/consultancy-agreements/invitation-for-technical-and-fee-proposals/index-id-1377.html",
-      "document_url": "",
-      "source_ids": [
-        "cedd_consult_proposals"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
-      "closing_at": "2026-12-04T12:00:00+08:00",
-      "status": "正在招标",
-      "title_aliases": [
-        "Independent Environmental Checker for Ngau Tam Mei New Development Area – Investigation",
-        "牛潭尾新发展区独立环境查核人–勘查研究"
-      ],
-      "title_zh": "牛潭尾新发展区独立环境查核人–勘查研究",
-      "eligibility_note": "Consultants in Group 2 under the Service Category of Environmental (EP) maintained by EACSB are invited to submit Technical and Fee Proposals for undertaking the above consultancy. Sole/Lead Consultants Invited: Environmental (EP) – Group 2 Allied Environmental Consultants Limited AtkinsRealis Asia Limited Aurecon Hong Kong Limited BeeXergy Consulting Limited Binnies Hong Kong Limited Cinotech Consultants Limited ERM-Hong Kong, Limited Kingsford Environmental (Hong Kong) Limited Meinhardt Infrastructure and Environment Limited Mott MacDonald Hong Kong Limited Ove Arup & Partners Hong Kong Limited Ramboll Hong Kong Limited SJ Consultants Hong Kong Limited WSP (Asia) Limited",
-      "eligibility_summary": "",
-      "procurement_type": "consultancy_proposal",
-      "notes": "The scope of this consultancy, which is currently expected to commence in March 2027, is indicated in the draft Scope.",
-      "id": "5369b9522d14481918"
-    },
-    {
-      "department": "土木工程拓展署",
-      "title": "Enhancement of Victoria Harbour Waterfront on Hong Kong Island North – Design and Construction",
-      "kind": "tender",
-      "reference_no": "CE 43/2026 (CE)",
-      "closing_date": "2026-12-04",
-      "closing_text": "12:00 noon, Friday, 4 Dec 2026",
-      "forecast_date": "",
-      "publish_date": "2026-10-09",
-      "source_url": "https://www.cedd.gov.hk/eng/tender-notices/consultancy-agreements/invitation-for-technical-and-fee-proposals/index-id-1372.html",
-      "document_url": "",
-      "source_ids": [
-        "cedd_consult_proposals"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
-      "closing_at": "2026-12-04T12:00:00+08:00",
-      "status": "正在招标",
-      "title_zh": "优化港岛北维多利亚港海滨 – 设计及建造",
-      "title_aliases": [
-        "优化港岛北维多利亚港海滨 – 设计及建造",
-        "Enhancement of Victoria Harbour Waterfront on Hong Kong Island North – Design and Construction"
-      ],
-      "identity_evidence_url": "https://www.cedd.gov.hk/eng/tender-notices/consultancy-agreements/invitation-for-technical-and-fee-proposals/index-id-1372.html",
-      "eligibility_note": "Consultants in Group 3 under the Service Category of \" Civil Infrastructure and Development (CE) \" maintained by EACSB are invited to submit Technical and Fee Proposal for undertaking the above consultancy. Sole/Lead Consultants Invited: Civil Infrastructure and Development (CE) – Group 3 AECOM Asia Company Limited Asia Infrastructure Solutions Limited AtkinsRealis Asia Limited Aurecon Hong Kong Limited Binnies Hong Kong Limited David S. K. Au and Associates Limited Halcrow China Limited Mannings (Asia) Consultants Limited Meinhardt Infrastructure and Environment Limited Mott MacDonald Hong Kong Limited Ove Arup & Partners Hong Kong Limited SJ Consultants Hong Kong Limited Tony Gee and Partners (Asia) Limited WSP (Asia) Limited",
-      "eligibility_summary": "顾问服务建议书邀请；须核对工程及有关顾问遴选委员会（EACSB）相应服务类别第3组及受邀名单，并非任何公司均可直接投标。",
-      "procurement_type": "consultancy_proposal",
-      "notes": "The scope of this consultancy, which is currently expected to commence in Q1 2027, is indicated in the draft Scope.",
-      "id": "29234eabc8933fd27c"
     },
     {
       "department": "土木工程拓展署",
@@ -162,7 +45,7 @@
         "cedd_consult_proposals"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
+      "verified_at": "2026-12-04T20:56:07+08:00",
       "closing_at": "2026-12-11T12:00:00+08:00",
       "status": "正在招标",
       "title_aliases": [

@@ -1,26 +1,6 @@
 {
-  "checked_at": "2026-12-04T07:45:33+08:00",
+  "checked_at": "2026-12-04T20:56:07+08:00",
   "items": [
-    {
-      "department": "路政署",
-      "title": "九龙及新界东公共照明系统的管理、操作、安装和保养（2026-2030）",
-      "kind": "tender",
-      "reference_no": "02/HY/2026",
-      "closing_date": "2026-06-26",
-      "closing_text": "2026年6月26日星期五中午12时",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hyd.gov.hk/tc/tender_notices/contracts/prequalifications_and_tender_notices/2026/02HY2026.html",
-      "document_url": "",
-      "source_ids": [
-        "directory_12"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
-      "closing_at": "2026-06-26T12:00:00+08:00",
-      "status": "已截标",
-      "id": "988459476ff1dae444"
-    },
     {
       "department": "路政署",
       "title": "路政署定期合约（大埔及北区道路(快速公路及高速道路除外)之管理及维修2027-2032）",
@@ -36,7 +16,7 @@
         "directory_12"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
+      "verified_at": "2026-12-04T20:56:07+08:00",
       "closing_at": "2026-11-27T12:00:00+08:00",
       "status": "已截标",
       "id": "2bd27af6fd84225eea"
@@ -56,9 +36,9 @@
         "directory_12"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
+      "verified_at": "2026-12-04T20:56:07+08:00",
       "closing_at": "2026-12-04T12:00:00+08:00",
-      "status": "正在招标",
+      "status": "已截标",
       "id": "c22e42d2e90d692a3e"
     },
     {
@@ -76,7 +56,7 @@
         "directory_12"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
+      "verified_at": "2026-12-04T20:56:07+08:00",
       "closing_at": "2026-12-18T12:00:00+08:00",
       "status": "正在招标",
       "id": "e57be12d04769cb073"
@@ -96,7 +76,7 @@
         "directory_12"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
+      "verified_at": "2026-12-04T20:56:07+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "91a0958c10457cd4ff"
@@ -116,7 +96,7 @@
         "directory_12"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
+      "verified_at": "2026-12-04T20:56:07+08:00",
       "closing_at": "2026-07-31T12:00:00+08:00",
       "status": "已截标",
       "id": "be27a96fcec86c1157"
@@ -136,7 +116,7 @@
         "directory_12"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
+      "verified_at": "2026-12-04T20:56:07+08:00",
       "closing_at": "2026-10-23T12:00:00+08:00",
       "status": "已截标",
       "id": "5a27f7a5b7ee7f35fe"
@@ -156,7 +136,7 @@
         "directory_12"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
+      "verified_at": "2026-12-04T20:56:07+08:00",
       "closing_at": "2026-10-23T12:00:00+08:00",
       "status": "已截标",
       "id": "5c2d453648da5a1856"
@@ -176,7 +156,7 @@
         "directory_12"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
+      "verified_at": "2026-12-04T20:56:07+08:00",
       "closing_at": "2027-02-05T12:00:00+08:00",
       "status": "正在招标",
       "id": "aa0de15c57788bd8e0"
@@ -196,7 +176,7 @@
         "directory_12"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
+      "verified_at": "2026-12-04T20:56:07+08:00",
       "closing_at": "2026-12-18T12:00:00+08:00",
       "status": "正在招标",
       "id": "c7c83dc6e2e612c03f"
@@ -216,7 +196,7 @@
         "directory_12"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
+      "verified_at": "2026-12-04T20:56:07+08:00",
       "closing_at": "2027-03-12T12:00:00+08:00",
       "status": "正在招标",
       "id": "a5759352b453834c99"

@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-04T07:45:33+08:00",
+  "checked_at": "2026-12-04T20:56:07+08:00",
   "items": [
     {
       "department": "税务局",
-      "title": "为税务局提供2027年驻场资料输入服务",
+      "title": "为税务局供应办公室自动化软件特许使用权",
       "kind": "tender",
-      "reference_no": "IRD/T20260801",
-      "closing_date": "2026-10-29",
-      "closing_text": "2026年10月29日正午12时",
+      "reference_no": "IRD/T20261201",
+      "closing_date": "2027-01-18",
+      "closing_text": "2027年1月18日正午12时",
       "forecast_date": "",
       "publish_date": "",
       "source_url": "https://www.ird.gov.hk/chi/ten/general.htm",
@@ -16,10 +16,10 @@
         "directory_51"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
-      "closing_at": "2026-10-29T12:00:00+08:00",
-      "status": "已截标",
-      "id": "234ca1a8a2219100a0"
+      "verified_at": "2026-12-04T20:56:07+08:00",
+      "closing_at": "2027-01-18T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "f3ce8e000750f58c84"
     }
   ]
 }
