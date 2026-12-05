@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T20:56:07+08:00",
+  "checked_at": "2026-12-05T13:59:13+08:00",
   "items": [
     {
       "department": "机电工程署",
@@ -16,7 +16,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T20:56:07+08:00",
+      "verified_at": "2026-12-05T13:59:13+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "55a6e0388331eb52a7"
@@ -36,7 +36,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T20:56:07+08:00",
+      "verified_at": "2026-12-05T13:59:13+08:00",
       "closing_at": "2026-12-18T12:00:00+08:00",
       "status": "正在招标",
       "id": "5dc498fabdd2da7407"
@@ -56,7 +56,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T20:56:07+08:00",
+      "verified_at": "2026-12-05T13:59:13+08:00",
       "closing_at": "2027-02-19T12:00:00+08:00",
       "status": "正在招标",
       "id": "768e60b7fedf55eaae"
@@ -76,7 +76,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T20:56:07+08:00",
+      "verified_at": "2026-12-05T13:59:13+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "70e882efb9e1c58ea4"
@@ -96,30 +96,10 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T20:56:07+08:00",
+      "verified_at": "2026-12-05T13:59:13+08:00",
       "closing_at": "2026-12-18T12:00:00+08:00",
       "status": "正在招标",
       "id": "76ff403001cad20937"
-    },
-    {
-      "department": "机电工程署",
-      "title": "更换大老山隧道通风系统",
-      "kind": "tender",
-      "reference_no": "1511EM26W",
-      "closing_date": "2026-12-04",
-      "closing_text": "/时间 2026年12月4日星期五中午12时递交投标书地点投标者必须透过电子投标系统（工程合约）递交电子投标书。逾期递交的投标书，概不受理。 除了递交电子投标书外，投标者也可以选择同时以印本形式递交投标书。递交印本形式的",
-      "forecast_date": "",
-      "publish_date": "2026-10-13",
-      "source_url": "https://www.emsd.gov.hk/tc/tenders_contracts_and_consultancies/tender_notices/tender_notices/index_id_6596.html",
-      "document_url": "",
-      "source_ids": [
-        "emsd_rss"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-04T20:56:07+08:00",
-      "closing_at": "2026-12-04T12:00:00+08:00",
-      "status": "已截标",
-      "id": "8f60c7703321cb90af"
     },
     {
       "department": "机电工程署",
@@ -136,7 +116,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T20:56:07+08:00",
+      "verified_at": "2026-12-05T13:59:13+08:00",
       "closing_at": "2026-12-18T12:00:00+08:00",
       "status": "正在招标",
       "id": "311eb305dd2d39e962"
@@ -156,7 +136,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T20:56:07+08:00",
+      "verified_at": "2026-12-05T13:59:13+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "15eed51c98f848c812"
@@ -176,7 +156,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T20:56:07+08:00",
+      "verified_at": "2026-12-05T13:59:13+08:00",
       "closing_at": "2026-12-11T12:00:00+08:00",
       "status": "正在招标",
       "id": "76cc1d0664306c15ff"
@@ -196,7 +176,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T20:56:07+08:00",
+      "verified_at": "2026-12-05T13:59:13+08:00",
       "closing_at": "2026-12-11T12:00:00+08:00",
       "status": "正在招标",
       "id": "cce868d123e45cdec8"
@@ -216,7 +196,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T20:56:07+08:00",
+      "verified_at": "2026-12-05T13:59:13+08:00",
       "closing_at": "2026-12-11T12:00:00+08:00",
       "status": "正在招标",
       "id": "48e5842d288dd1668e"
@@ -236,7 +216,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T20:56:07+08:00",
+      "verified_at": "2026-12-05T13:59:13+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "021c54a905602d9199"
@@ -256,7 +236,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T20:56:07+08:00",
+      "verified_at": "2026-12-05T13:59:13+08:00",
       "closing_at": "2026-12-15T12:00:00+08:00",
       "status": "正在招标",
       "id": "852edda54570d364f5"
@@ -276,7 +256,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T20:56:07+08:00",
+      "verified_at": "2026-12-05T13:59:13+08:00",
       "closing_at": "2027-01-07T12:00:00+08:00",
       "status": "正在招标",
       "id": "ecca2bccc0d3f5772c"
@@ -296,7 +276,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T20:56:07+08:00",
+      "verified_at": "2026-12-05T13:59:13+08:00",
       "closing_at": "2026-12-15T12:00:00+08:00",
       "status": "正在招标",
       "id": "8f4b23acce51f18a82"
@@ -316,7 +296,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T20:56:07+08:00",
+      "verified_at": "2026-12-05T13:59:13+08:00",
       "closing_at": "2027-01-14T12:00:00+08:00",
       "status": "正在招标",
       "id": "2e27dcf97a571ad91d"

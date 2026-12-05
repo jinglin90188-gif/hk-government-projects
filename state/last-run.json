@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-04T07:45:33+08:00",
+  "updated_at": "2026-12-05T13:59:13+08:00",
   "stats": {
-    "records": 592,
-    "open": 113,
-    "forecast": 282,
+    "records": 595,
+    "open": 100,
+    "forecast": 284,
     "departments": 83,
     "sources": 125,
     "source_status": {
-      "parsed": 54,
-      "documents": 11,
-      "unparsed": 23,
-      "empty": 35,
-      "partial": 1,
-      "failed": 1
+      "parsed": 51,
+      "documents": 10,
+      "unparsed": 24,
+      "empty": 36,
+      "failed": 3,
+      "partial": 1
     }
   },
   "health": {
@@ -20,32 +20,40 @@
     "publish_allowed": true,
     "errors": [],
     "warnings": [
-      "36个来源需继续核对；来源明细已列出"
+      "38个来源需继续核对；来源明细已列出"
     ],
-    "sources_needing_review": 36,
+    "sources_needing_review": 38,
     "core_sources_ok": 3,
-    "checked_at": "2026-12-04T07:45:33+08:00"
+    "checked_at": "2026-12-05T13:59:13+08:00"
   },
   "changes": {
     "baseline": false,
-    "compared_with": "2026-12-03T04:03:16+08:00",
-    "new_count": 5,
-    "updated_count": 5,
-    "unchanged_count": 582,
+    "compared_with": "2026-12-04T07:45:33+08:00",
+    "new_count": 3,
+    "updated_count": 15,
+    "unchanged_count": 577,
     "no_longer_seen_count": 0,
     "new_ids": [
-      "a9046e049981380994",
-      "eb518a337a6efa6fed",
-      "f3ce8e000750f58c84",
-      "395c7dd9c9af666713",
-      "2914865a0e9339b8b4"
+      "e7ab1fee1bf05861f5",
+      "d4dfbe671e77615eaf",
+      "b46fcfb1580fbbf75c"
     ],
     "updated_ids": [
-      "9fc06805f17918d5a3",
-      "269d76512b770342bd",
-      "49dff7adfea812a517",
-      "c97f0624467ab97ed7",
-      "befaaa9c2e006b9c79"
+      "2de9af20181a985d9c",
+      "8f60c7703321cb90af",
+      "f3ce8e000750f58c84",
+      "c22e42d2e90d692a3e",
+      "e2c886d2940b8a45a0",
+      "d4a46f0bf9688c848c",
+      "5369b9522d14481918",
+      "29234eabc8933fd27c",
+      "45b8f12d14fabc1af0",
+      "dd164485a4dce5b04e",
+      "9152f3670ff35c700a",
+      "5a77c60c45a0ae5989",
+      "cba1bb366681486a58",
+      "c5d0faea1ed1111c92",
+      "fde3f5b69a6ffebd91"
     ],
     "no_longer_seen_ids": []
   }
