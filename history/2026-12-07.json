@@ -1,8 +1,216 @@
 {
   "date": "2026-12-07",
-  "last_run_at": "2026-12-07T08:34:10+08:00",
-  "new": [],
-  "updated": [],
+  "last_run_at": "2026-12-07T14:12:04+08:00",
+  "new": [
+    {
+      "department": "康乐及文化事务署",
+      "title": "招标承投在城门谷运动场、城门谷游泳池、天水围游泳池及天水围体育馆，以及天业路公园经营停车场的特许证一张",
+      "kind": "tender",
+      "reference_no": "LC/LS/T/CP/YL/SMVSG_SMVSP_TSWSP_TSWSC_TYRP/2026",
+      "closing_date": "2026-12-30",
+      "closing_text": "2026-12-30 12:00:00",
+      "forecast_date": "",
+      "publish_date": "2026-12-07",
+      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=LC/LS/T/CP/YL/SMVSG_SMVSP_TSWSP_TSWSC_TYRP/2026",
+      "document_url": "",
+      "source_ids": [
+        "directory_32",
+        "etb_xml"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-07T14:12:04+08:00",
+      "notes": "请参阅招标文件。",
+      "closing_at": "2026-12-30T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "6dc3bbd210b3c6a6e1",
+      "title_aliases": [
+        "招标承投在城门谷运动场、城门谷游泳池、天水围游泳池及天水围体育馆，以及天业路公园经营停车场的特许证一张"
+      ],
+      "title_zh": "招标承投在城门谷运动场、城门谷游泳池、天水围游泳池及天水围体育馆，以及天业路公园经营停车场的特许证一张",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "last_seen_at": "2026-12-07T14:12:04+08:00",
+      "first_seen_at": "2026-12-07T14:12:04+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-07T14:12:04+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    }
+  ],
+  "updated": [
+    {
+      "department": "港深创新及科技园",
+      "title": "Batch 1A Smart Application System Maintenance Services Renewal 2027 for HSITPL Tender Number: FD-03-06-02(352)",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "2026-12-07",
+      "closing_text": "12:00 noon on 7 December 2026 (Monday)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices",
+      "document_url": "https://api.hsitp.org/media/jl1jg3fp/invitation-letter-for-eoi-fd-03-06-02-352.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-07T14:12:04+08:00",
+      "closing_at": "2026-12-07T12:00:00+08:00",
+      "status": "已截标",
+      "id": "938a399c51275ca0eb",
+      "last_seen_at": "2026-12-07T14:12:04+08:00",
+      "first_seen_at": "2026-12-03T04:03:16+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-07T14:12:04+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "Provision of Corporate Car Services Tender Number: FD-03-06-02(360)",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "2026-12-07",
+      "closing_text": "12:00 noon on 7 December 2026 (Monday)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices",
+      "document_url": "https://api.hsitp.org/media/zm2a2knp/fd-03-06-02-360-provision-of-corporate-car-services_invitation-letter.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-07T14:12:04+08:00",
+      "closing_at": "2026-12-07T12:00:00+08:00",
+      "status": "已截标",
+      "id": "bae39baa2ea8571a7c",
+      "last_seen_at": "2026-12-07T14:12:04+08:00",
+      "first_seen_at": "2026-11-27T18:03:48+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-07T14:12:04+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "提供公务车服务招标编号: FD-03-06-02(360)",
+      "kind": "tender",
+      "reference_no": "提供公务车服务招标编号: FD-03-06-02(360)",
+      "closing_date": "2026-12-07",
+      "closing_text": "2026年12月7日(星期一) 中午12:00",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices/procurement-non-project",
+      "document_url": "",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-07T14:12:04+08:00",
+      "closing_at": "2026-12-07T12:00:00+08:00",
+      "status": "已截标",
+      "id": "fb4a242c6990f22a36",
+      "last_seen_at": "2026-12-07T14:12:04+08:00",
+      "first_seen_at": "2026-11-27T18:03:48+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-07T14:12:04+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "港深创新及科技园第一期A智能应用系统维护保养服务续期 2027 招标编号: FD-03-06-02(352)",
+      "kind": "tender",
+      "reference_no": "港深创新及科技园第一期A智能应用系统维护保养服务续期 2027 招标编号: FD-03-06-02(352)",
+      "closing_date": "2026-12-07",
+      "closing_text": "2026年12月7日(星期一) 中午12:00",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices/procurement-non-project",
+      "document_url": "",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-07T14:12:04+08:00",
+      "closing_at": "2026-12-07T12:00:00+08:00",
+      "status": "已截标",
+      "id": "3930ab52415bf64f46",
+      "last_seen_at": "2026-12-07T14:12:04+08:00",
+      "first_seen_at": "2026-12-03T04:03:16+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-07T14:12:04+08:00",
+      "company_fit": {
+        "decision": "include",
+        "categories": [
+          "软件、平台及数字政府"
+        ],
+        "evidence": [
+          "应用系统"
+        ],
+        "reason": "采购标题明确涉及软件、平台及数字政府",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "香港机场管理局",
+      "title": "Framework Agreement for the Supply and Delivery of DESFire Cards for Airport Restricted Area Permit at Hong Kong International Airport",
+      "kind": "tender",
+      "reference_no": "PRO/T637/26/CA",
+      "closing_date": "2026-12-07",
+      "closing_text": "",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/PRO_T637_26_CA_Notice",
+      "document_url": "",
+      "source_ids": [
+        "institution_airport"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-07T14:12:04+08:00",
+      "procurement_type": "tender",
+      "notes": "",
+      "status": "正在招标",
+      "id": "240058c50bd26b8e7e",
+      "last_seen_at": "2026-12-07T14:12:04+08:00",
+      "first_seen_at": "2026-11-27T18:03:48+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-07T14:12:04+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    }
+  ],
   "no_longer_seen_ids": [],
   "note": "未再见到不等于取消或批出；需核实官方公告。"
 }
