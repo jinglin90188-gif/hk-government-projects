@@ -1,0 +1,118 @@
+{
+  "updated_at": "2026-12-09T03:14:50.880198+08:00",
+  "last_attempt_at": "2026-12-09T03:14:50.880198+08:00",
+  "date": "2026-12-09",
+  "status": "ok",
+  "sources": [
+    {
+      "id": "gov",
+      "name": "香港政府新闻公报",
+      "type": "rss",
+      "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
+      "checked_at": "2026-12-09T03:14:50.880198+08:00",
+      "status": "parsed",
+      "count": 100
+    },
+    {
+      "id": "news_gov",
+      "name": "香港政府新闻网",
+      "type": "rss",
+      "url": "https://www.news.gov.hk/tc/common/html/topstories.rss.xml",
+      "checked_at": "2026-12-09T03:14:50.880198+08:00",
+      "status": "parsed",
+      "count": 15
+    },
+    {
+      "id": "rthk",
+      "name": "香港电台",
+      "type": "rss",
+      "url": "https://rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
+      "checked_at": "2026-12-09T03:14:50.880198+08:00",
+      "status": "parsed",
+      "count": 20
+    },
+    {
+      "id": "airport",
+      "name": "香港机场管理局",
+      "type": "airport",
+      "url": "https://www.hongkongairport.com/tc/media-centre/press-release/",
+      "checked_at": "2026-12-09T03:14:50.880198+08:00",
+      "status": "parsed",
+      "count": 322
+    },
+    {
+      "id": "mtr",
+      "name": "港铁公司",
+      "type": "mtr",
+      "url": "https://www.mtr.com.hk/ch/corporate/news/corporate.php",
+      "checked_at": "2026-12-09T03:14:50.880198+08:00",
+      "status": "parsed",
+      "count": 30
+    }
+  ],
+  "items": [
+    {
+      "id": "3ddf7f90dd504256f958",
+      "title": "钟丽玲称有不法分子用泄漏资料 在社交媒体识别目标帐户精准诈骗",
+      "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1880790-20261208.htm",
+      "publisher": "香港电台",
+      "source_id": "rthk",
+      "published_at": "2026-12-08T22:30:14+08:00",
+      "excerpt": "再有机构发生网络安全事件，涉及长者安居协会「一线通管家易」系统内、约4万名账户持有人或服务使用者的个人资料，以及约1000名协会合约员工的个人资料。 另外，私隐专员公署发布新指引。私隐专员钟丽玲接受本台访问时表示，留意到外国有不法分子，利用泄漏的个人资料，再在社交媒体识别目标帐户「精准诈骗」。 编辑：钟慧仪",
+      "category": "网络与数据安全",
+      "first_seen": "2026-12-09T03:14:50.880198+08:00",
+      "new": true,
+      "summary": "再有机构发生网络安全事件，涉及长者安居协会「一线通管家易」系统内、约4万名账户持有人或服务使用者的个人资料，以及约1000名协会合约员工的个人资料。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "6b5edd42dad0873fab53",
+      "title": "长者安居协会网络安全事件 涉四万名管家易帐户持有人个人资料",
+      "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1880764-20261208.htm",
+      "publisher": "香港电台",
+      "source_id": "rthk",
+      "published_at": "2026-12-08T18:16:12+08:00",
+      "excerpt": "长者安居协会昨晚发现一宗网络安全事件，涉及未经授权的第三方盗用员工账户以存取「一线通管家易」系统内的个人资料。初步调查事件涉及约4万名「管家易」APP账户持有人或服务使用者个人资料，包括姓名、性别、地址、电邮、电话号码等，资料中并不涉及身份证明文件号码；另外，事件或涉及约1000 名协会合约员工的个人资料。 协会表示高",
+      "category": "网络与数据安全",
+      "first_seen": "2026-12-09T03:14:50.880198+08:00",
+      "new": true,
+      "summary": "长者安居协会昨晚发现一宗网络安全事件，涉及未经授权的第三方盗用员工账户以存取「一线通管家易」系统内的个人资料。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "72ae4f57861c204908ce",
+      "title": "康文署呼吁市民提防伪冒网站",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700620.htm",
+      "publisher": "香港政府新闻公报",
+      "source_id": "gov",
+      "published_at": "2026-12-07T19:15:00+08:00",
+      "excerpt": "康乐及文化事务署（康文署）今日（十二月七日）呼吁市民提防伪冒城市售票网的虚假网址（https://urbtix[.]cfd/com），以及冒认由城市售票网售卖门票节目发出的短讯及电话，并请勿向有关虚假网址或可疑来电提供个人资料。 康文署与上述网址、短讯及电话没有任何关系，并已把事件交警方跟进。 任何市民若曾向该虚假网址",
+      "category": "网络与数据安全",
+      "first_seen": "2026-12-08T04:26:05.655179+08:00",
+      "new": false,
+      "summary": "康乐及文化事务署（康文署）今日（十二月七日）呼吁市民提防伪冒城市售票网的虚假网址（https://urbtix[.]cfd/com），以及冒认由城市售票网售卖门票节目发出的短讯及电话，并请勿向有关虚假网址或可疑来电提供个人资料。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "0b1bb1874051471457bc",
+      "title": "​运输及物流局局长就中九龙绕道（九龙湾段）通车后首个工作天交通情况会见传媒谈话内容（只有中文）",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/07/P2026120700382.htm",
+      "publisher": "香港政府新闻公报",
+      "source_id": "gov",
+      "published_at": "2026-12-07T13:43:00+08:00",
+      "excerpt": "以下是运输及物流局局长陈美宝今日（十二月七日）上午视察中九龙绕道（九龙湾段）通车后首个工作天交通情况后，联同运输署副署长／策划及技术服务梁世豪及土木工程拓展署东拓展处处长梁中立会见传媒的谈话内容： 运输及物流局局长：各位传媒、各位市民，大家早晨。六号干线昨日（十二月六日）正式开通，至今交通运作大致畅顺。昨日我们亦乐见不",
+      "category": "交通与基建",
+      "first_seen": "2026-12-08T04:26:05.655179+08:00",
+      "new": false,
+      "summary": "六号干线昨日（十二月六日）正式开通，至今交通运作大致畅顺。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    }
+  ],
+  "new_count": 2,
+  "ai_configured": true,
+  "message": ""
+}
