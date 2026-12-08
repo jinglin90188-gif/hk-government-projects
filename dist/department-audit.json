@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:12:04+08:00",
+  "updated_at": "2026-12-08T17:48:40+08:00",
   "departments": [
     {
       "department": "亚洲国际博览馆",
@@ -594,12 +594,12 @@
       "source_status": {
         "parsed": 4
       },
-      "open": 4,
+      "open": 5,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
         "exclude": 14,
-        "review": 17
+        "review": 18
       },
       "unresolved_sources": []
     },
@@ -810,9 +810,9 @@
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
-        "parsed": 1
+        "empty": 1
       },
-      "open": 2,
+      "open": 0,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -1218,12 +1218,13 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 10,
-      "related_open": 0,
+      "open": 16,
+      "related_open": 2,
       "related_forecast": 0,
       "scope_counts": {
-        "review": 17,
-        "include": 1
+        "include": 2,
+        "review": 19,
+        "exclude": 1
       },
       "unresolved_sources": []
     },
@@ -1574,7 +1575,7 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 15,
+      "open": 14,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -1673,14 +1674,15 @@
       "department": "香港邮政",
       "issues": [
         "未登记独立预报入口，仅能依赖中央采购预报覆盖",
-        "存在连接失败、待解析或部分解析来源"
+        "存在连接失败、待解析或部分解析来源",
+        "1项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
         "failed": 1
       },
-      "open": 1,
+      "open": 0,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {

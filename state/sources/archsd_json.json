@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T14:12:04+08:00",
+  "checked_at": "2026-12-08T17:48:40+08:00",
   "items": [
     {
       "department": "建筑署",
@@ -16,10 +16,30 @@
         "archsd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-03-20T12:00:00+08:00",
       "status": "已截标",
       "id": "d864f188da15d18284"
+    },
+    {
+      "department": "建筑署",
+      "title": "大屿山昂平路昂平路公厕翻修工程",
+      "kind": "tender",
+      "reference_no": "RF N801",
+      "closing_date": "2026-12-18",
+      "closing_text": "2026/12/18 12:00",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.archsd.gov.hk/tc/tenders-notices.html",
+      "document_url": "https://www.archsd.gov.hk/tc/psi/tender.json",
+      "source_ids": [
+        "archsd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-08T17:48:40+08:00",
+      "closing_at": "2026-12-18T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "717939e8526fe635e1"
     },
     {
       "department": "建筑署",
@@ -36,7 +56,7 @@
         "archsd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-12-11T12:00:00+08:00",
       "status": "正在招标",
       "id": "8c020658bff7078010"
@@ -56,7 +76,7 @@
         "archsd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-03-27T12:00:00+08:00",
       "status": "已截标",
       "id": "631100e365d4bd15dc"
@@ -76,7 +96,7 @@
         "archsd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-10-16T12:00:00+08:00",
       "status": "已截标",
       "id": "751c476d80819b5f2f"
@@ -96,7 +116,7 @@
         "archsd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-11-27T12:00:00+08:00",
       "status": "已截标",
       "id": "ae5ee746f3548fecc1"
@@ -116,7 +136,7 @@
         "archsd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-02-27T12:00:00+08:00",
       "status": "已截标",
       "id": "19731bd3821b6b7924"
@@ -136,7 +156,7 @@
         "archsd_json"
       ],
       "review_note": "不同官方来源的截标日期不一致，需核对最新修订公告",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-07-10T12:00:00+08:00",
       "status": "状态待核实",
       "title_aliases": [
@@ -168,7 +188,7 @@
         "archsd_json"
       ],
       "review_note": "不同官方来源的截标日期不一致，需核对最新修订公告",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-03-06T00:00:00+08:00",
       "status": "状态待核实",
       "title_aliases": [
@@ -201,7 +221,7 @@
         "archsd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-02-06T12:00:00+08:00",
       "status": "已截标",
       "id": "ae1c462b8c0ba6bd3d"
@@ -221,7 +241,7 @@
         "archsd_json"
       ],
       "review_note": "不同官方来源的截标日期不一致，需核对最新修订公告",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-04-01T12:00:00+08:00",
       "status": "状态待核实",
       "title_aliases": [
@@ -253,7 +273,7 @@
         "archsd_json"
       ],
       "review_note": "不同官方来源的截标日期不一致，需核对最新修订公告",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-05-29T00:00:00+08:00",
       "status": "状态待核实",
       "title_aliases": [
@@ -285,7 +305,7 @@
         "archsd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "ce8be5c0a5d4fb5916"
@@ -305,7 +325,7 @@
         "archsd_json"
       ],
       "review_note": "不同官方来源的截标日期不一致，需核对最新修订公告",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-11-06T00:00:00+08:00",
       "status": "状态待核实",
       "title_aliases": [
@@ -324,6 +344,26 @@
     },
     {
       "department": "建筑署",
+      "title": "中央采购组装合成建筑组件",
+      "kind": "tender",
+      "reference_no": "SS R507",
+      "closing_date": "2027-01-08",
+      "closing_text": "2027/01/08 12:00",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.archsd.gov.hk/tc/tenders-notices.html",
+      "document_url": "https://www.archsd.gov.hk/tc/psi/tender.json",
+      "source_ids": [
+        "archsd_json"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-08T17:48:40+08:00",
+      "closing_at": "2027-01-08T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "54f241e5cb24a53fbf"
+    },
+    {
+      "department": "建筑署",
       "title": "设计及建造位于湾仔的香港国际法律事务大楼的投标资格预审",
       "kind": "tender",
       "reference_no": "SS S501",
@@ -337,7 +377,7 @@
         "archsd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-06-23T12:00:00+08:00",
       "status": "已截标",
       "id": "0b602d5b3ca18cea32"
@@ -357,7 +397,7 @@
         "archsd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-10-09T12:00:00+08:00",
       "status": "已截标",
       "id": "7e1cac9b988a92e624"
@@ -377,7 +417,7 @@
         "archsd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-10-09T12:00:00+08:00",
       "status": "已截标",
       "id": "4ebec6513921173e11"
@@ -397,7 +437,7 @@
         "archsd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-10-09T12:00:00+08:00",
       "status": "已截标",
       "id": "60c8270c09197bef9d"
@@ -417,7 +457,7 @@
         "archsd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-10-09T12:00:00+08:00",
       "status": "已截标",
       "id": "ea64dc689cd0157c1f"
@@ -437,7 +477,7 @@
         "archsd_json"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "closing_at": "2026-01-30T12:00:00+08:00",
       "status": "已截标",
       "id": "0f3b5c2c2a154e5143"

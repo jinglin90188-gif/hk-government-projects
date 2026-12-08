@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T14:12:04+08:00",
+  "checked_at": "2026-12-08T17:48:40+08:00",
   "items": [
     {
       "department": "香港机场管理局",
@@ -16,32 +16,11 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "procurement_type": "prequalification",
       "notes": "",
       "status": "资格预审中",
       "id": "b5c08bfdd9ff871650"
-    },
-    {
-      "department": "香港机场管理局",
-      "title": "Request for Information for Provision of Supply, Implementation and Comprehensive Maintenance Services for Airport Collaborative Decision Making System (ACDM) for the Hong Kong International Airport (ref: ACDM/RFI/2026)",
-      "kind": "rfi",
-      "reference_no": "ACDM/RFI/2026",
-      "closing_date": "2026-12-08",
-      "closing_text": "",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/ACDM_RFI_2026",
-      "document_url": "",
-      "source_ids": [
-        "institution_airport"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
-      "procurement_type": "rfi",
-      "notes": "信息征询不构成合约承诺；索取及回覆条件须查详情原文。",
-      "status": "信息征询中",
-      "id": "23d27730d47b8582ea"
     },
     {
       "department": "香港机场管理局",
@@ -58,7 +37,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -79,7 +58,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -100,7 +79,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -111,7 +90,7 @@
       "title": "Tender for Term Contract T27M242 – Maintenance, Improvement and Refurbishment Works for Airport Waterworks",
       "kind": "tender",
       "reference_no": "PRO/T574/26/JK",
-      "closing_date": "2026-12-18",
+      "closing_date": "2026-12-29",
       "closing_text": "",
       "forecast_date": "",
       "publish_date": "",
@@ -121,7 +100,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -142,7 +121,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -163,32 +142,11 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
       "id": "775ffc2a3e2cbf3663"
-    },
-    {
-      "department": "香港机场管理局",
-      "title": "Framework Agreement for the Supply and Delivery of DESFire Cards for Airport Restricted Area Permit at Hong Kong International Airport",
-      "kind": "tender",
-      "reference_no": "PRO/T637/26/CA",
-      "closing_date": "2026-12-07",
-      "closing_text": "",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/PRO_T637_26_CA_Notice",
-      "document_url": "",
-      "source_ids": [
-        "institution_airport"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
-      "procurement_type": "tender",
-      "notes": "",
-      "status": "正在招标",
-      "id": "240058c50bd26b8e7e"
     },
     {
       "department": "香港机场管理局",
@@ -205,7 +163,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -226,7 +184,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -247,7 +205,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -268,7 +226,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -289,7 +247,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -310,7 +268,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -331,7 +289,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -352,7 +310,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",

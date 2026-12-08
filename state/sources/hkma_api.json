@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T14:12:04+08:00",
+  "checked_at": "2026-12-08T17:48:40+08:00",
   "items": [
     {
       "department": "香港金融管理局",
@@ -16,7 +16,7 @@
         "hkma_api"
       ],
       "review_note": "API未提供截标日，需查公告",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "status": "状态待核实",
       "id": "60c5c7eace8ca99506"
     },
@@ -35,7 +35,7 @@
         "hkma_api"
       ],
       "review_note": "API未提供截标日，需查公告",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "status": "状态待核实",
       "id": "87a662db0113e19c10"
     },
@@ -54,7 +54,7 @@
         "hkma_api"
       ],
       "review_note": "API未提供截标日，需查公告",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "status": "状态待核实",
       "id": "f1e6ba29427635dea1"
     },
@@ -73,7 +73,7 @@
         "hkma_api"
       ],
       "review_note": "API未提供截标日，需查公告",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "status": "状态待核实",
       "id": "7e3beac14978940247"
     },
@@ -92,7 +92,7 @@
         "hkma_api"
       ],
       "review_note": "API未提供截标日，需查公告",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "status": "状态待核实",
       "id": "47c8a58224f7f41fdd"
     },
@@ -111,7 +111,7 @@
         "hkma_api"
       ],
       "review_note": "API未提供截标日，需查公告",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "status": "状态待核实",
       "id": "b46fcfb1580fbbf75c"
     }

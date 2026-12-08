@@ -1,25 +1,6 @@
 {
-  "checked_at": "2026-12-07T14:12:04+08:00",
+  "checked_at": "2026-12-08T17:48:40+08:00",
   "items": [
-    {
-      "department": "路政署",
-      "title": "北都公路 (古洞段) – 设计及建造",
-      "kind": "forecast",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "2027 Q1",
-      "publish_date": "",
-      "source_url": "https://www.hyd.gov.hk/tc/tender_notices/consultancies/forecast_of_consulatancies/index.html",
-      "document_url": "https://www.hyd.gov.hk/tc/tender_notices/consultancies/forecast_of_consulatancies/doc/EA_HyD.pdf",
-      "source_ids": [
-        "directory_95"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
-      "status": "招标预报",
-      "id": "25638c5ef7f4d75ebc"
-    },
     {
       "department": "路政署",
       "title": "北都公路 (新田段) – 独立环境查核人",
@@ -35,7 +16,7 @@
         "directory_95"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "status": "招标预报",
       "id": "2ab35473e6a18d3375"
     },
@@ -54,7 +35,7 @@
         "directory_95"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "status": "招标预报",
       "id": "0931ac04e4a9ce07a6"
     },
@@ -73,7 +54,7 @@
         "directory_95"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "status": "招标预报",
       "id": "9157048669514aeee5"
     },
@@ -92,7 +73,7 @@
         "directory_95"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "status": "招标预报",
       "id": "b6892aa8a96c4a24a4"
     },
@@ -111,7 +92,7 @@
         "directory_95"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "status": "招标预报",
       "id": "416137ff816c63a1c2"
     },
@@ -130,7 +111,7 @@
         "directory_95"
       ],
       "review_note": "",
-      "verified_at": "2026-12-07T14:12:04+08:00",
+      "verified_at": "2026-12-08T17:48:40+08:00",
       "status": "招标预报",
       "id": "fdd4a0aba7e2823e36"
     }

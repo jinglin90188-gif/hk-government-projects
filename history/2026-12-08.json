@@ -1,0 +1,618 @@
+{
+  "date": "2026-12-08",
+  "last_run_at": "2026-12-08T17:48:40+08:00",
+  "new": [
+    {
+      "department": "建筑署",
+      "title": "九龙九龙城九龙仔公园新升降机塔和连接桥建造工程",
+      "kind": "tender",
+      "reference_no": "EX P804",
+      "closing_date": "2027-01-08",
+      "closing_text": "2027/1/8 12:00",
+      "forecast_date": "",
+      "publish_date": "2026-12-11",
+      "source_url": "https://www.archsd.gov.hk/tc/tenders-notices/works/tender-notices-not-published-in-government-gazette/EX P804.html",
+      "document_url": "",
+      "source_ids": [
+        "directory_14"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-08T17:48:40+08:00",
+      "closing_at": "2027-01-08T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "48932e69e72d91a746",
+      "last_seen_at": "2026-12-08T17:48:40+08:00",
+      "first_seen_at": "2026-12-08T17:48:40+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-08T17:48:40+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "Delivery and Implementation Service of Office Automation for Hong Kong-Shenzhen Innovation and Technology Park Tender Number: FD-03-06-02(374)",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "2026-12-21",
+      "closing_text": "12:00 noon on 21 December 2026 (Monday)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices",
+      "document_url": "https://api.hsitp.org/media/0exkq45t/fd-03-06-02-374-delivery-and-implementation-service-of-office-automation-for-hsitp.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-08T17:48:40+08:00",
+      "closing_at": "2026-12-21T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "4c854c77fafcc637bb",
+      "last_seen_at": "2026-12-08T17:48:40+08:00",
+      "first_seen_at": "2026-12-08T17:48:40+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-08T17:48:40+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "Two-Year District Cooling System Maintenance Services for Hong Kong-Shenzhen Innovation and Technology Park Tender Number: FD-03-06-02(276)",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "2026-12-22",
+      "closing_text": "12:00 noon on 22 December 2026 (Tuesday)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices",
+      "document_url": "https://api.hsitp.org/media/35idkb1a/fd-03-06-02-276-invitation-letter-for-eoi.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-08T17:48:40+08:00",
+      "closing_at": "2026-12-22T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "49714b508fdd4ba71d",
+      "last_seen_at": "2026-12-08T17:48:40+08:00",
+      "first_seen_at": "2026-12-08T17:48:40+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-08T17:48:40+08:00",
+      "company_fit": {
+        "decision": "exclude",
+        "categories": [],
+        "evidence": [],
+        "reason": "采购内容属于一般服务及传统机电工程，未见相关数字化范围",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "港深创新及科技园办公自动化系统交付及实施服务招标编号: FD-03-06-02(374)",
+      "kind": "tender",
+      "reference_no": "港深创新及科技园办公自动化系统交付及实施服务招标编号: FD-03-06-02(374)",
+      "closing_date": "2026-12-21",
+      "closing_text": "2026年12月21日(星期一) 中午12:00",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices/procurement-non-project",
+      "document_url": "",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-08T17:48:40+08:00",
+      "closing_at": "2026-12-21T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "930e64a4623899a2f4",
+      "last_seen_at": "2026-12-08T17:48:40+08:00",
+      "first_seen_at": "2026-12-08T17:48:40+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-08T17:48:40+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "港深创新及科技园区域供冷系统两年期维修服务招标编号: FD-03-06-02(276)",
+      "kind": "tender",
+      "reference_no": "港深创新及科技园区域供冷系统两年期维修服务招标编号: FD-03-06-02(276)",
+      "closing_date": "2026-12-22",
+      "closing_text": "2026年12月22日(星期二) 中午12:00",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices/procurement-non-project",
+      "document_url": "",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-08T17:48:40+08:00",
+      "closing_at": "2026-12-22T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "213c260fc133d0db75",
+      "last_seen_at": "2026-12-08T17:48:40+08:00",
+      "first_seen_at": "2026-12-08T17:48:40+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-08T17:48:40+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    }
+  ],
+  "updated": [
+    {
+      "department": "建筑署",
+      "title": "大屿山昂平路昂平路公厕翻修工程",
+      "kind": "tender",
+      "reference_no": "RF N801",
+      "closing_date": "2026-12-18",
+      "closing_text": "2026/12/18 12:00",
+      "forecast_date": "",
+      "publish_date": "2026-11-20",
+      "source_url": "https://www.archsd.gov.hk/tc/tenders-notices.html",
+      "document_url": "https://www.archsd.gov.hk/tc/psi/tender.json",
+      "source_ids": [
+        "archsd_json",
+        "directory_14"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-08T17:48:40+08:00",
+      "closing_at": "2026-12-18T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "717939e8526fe635e1",
+      "title_aliases": [
+        "大屿山昂平路昂平路公厕翻修工程"
+      ],
+      "title_zh": "大屿山昂平路昂平路公厕翻修工程",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "notes": "",
+      "last_seen_at": "2026-12-08T17:48:40+08:00",
+      "first_seen_at": "2026-11-18T13:53:36+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-08T17:48:40+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "建筑署",
+      "title": "中央采购组装合成建筑组件",
+      "kind": "tender",
+      "reference_no": "SS R507",
+      "closing_date": "2027-01-08",
+      "closing_text": "2027/01/08 12:00",
+      "forecast_date": "",
+      "publish_date": "2026-11-20",
+      "source_url": "https://www.archsd.gov.hk/tc/tenders-notices.html",
+      "document_url": "https://www.archsd.gov.hk/tc/psi/tender.json",
+      "source_ids": [
+        "archsd_json",
+        "directory_14"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-08T17:48:40+08:00",
+      "closing_at": "2027-01-08T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "54f241e5cb24a53fbf",
+      "title_aliases": [
+        "中央采购组装合成建筑组件"
+      ],
+      "title_zh": "中央采购组装合成建筑组件",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "notes": "",
+      "last_seen_at": "2026-12-08T17:48:40+08:00",
+      "first_seen_at": "2026-11-18T13:53:36+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-08T17:48:40+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "Batch 1A Smart Application System Maintenance Services Renewal 2027 for HSITPL Tender Number: FD-03-06-02(352)",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "2026-12-21",
+      "closing_text": "12:00 noon on 21 December 2026 (Monday)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices",
+      "document_url": "https://api.hsitp.org/media/ungbt4ep/new-fd-03-06-02-352-batch-1a-smart-app-main-renewal-2027.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-08T17:48:40+08:00",
+      "closing_at": "2026-12-21T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "938a399c51275ca0eb",
+      "last_seen_at": "2026-12-08T17:48:40+08:00",
+      "first_seen_at": "2026-12-03T04:03:16+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-08T17:48:40+08:00",
+      "company_fit": {
+        "decision": "include",
+        "categories": [],
+        "evidence": [
+          "Smart"
+        ],
+        "reason": "正在招标，涉及相邻业务（Smart），保留以核对可参与部分",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "港深创新及科技园第一期A 智能应用系统维护保养服务续期 2027 招标编号: FD-03-06-02(352)",
+      "kind": "tender",
+      "reference_no": "港深创新及科技园第一期A 智能应用系统维护保养服务续期 2027 招标编号: FD-03-06-02(352)",
+      "closing_date": "2026-12-21",
+      "closing_text": "2026年12月21日(星期一) 中午12:00",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices/procurement-non-project",
+      "document_url": "",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-08T17:48:40+08:00",
+      "closing_at": "2026-12-21T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "3930ab52415bf64f46",
+      "last_seen_at": "2026-12-08T17:48:40+08:00",
+      "first_seen_at": "2026-12-03T04:03:16+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-08T17:48:40+08:00",
+      "company_fit": {
+        "decision": "include",
+        "categories": [
+          "软件、平台及数字政府"
+        ],
+        "evidence": [
+          "应用系统"
+        ],
+        "reason": "正在招标，明确涉及软件、平台及数字政府",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "运输署",
+      "title": "管理、营运及维修大老山隧道的合约",
+      "kind": "tender",
+      "reference_no": "TD(T) 2/2026",
+      "closing_date": "2026-12-31",
+      "closing_text": "31.12.2026",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.td.gov.hk/tc/tender_notices/tender_notices/",
+      "document_url": "",
+      "source_ids": [
+        "directory_10"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-08T17:48:40+08:00",
+      "status": "正在招标",
+      "id": "f2b8de191756d3320b",
+      "last_seen_at": "2026-12-08T17:48:40+08:00",
+      "first_seen_at": "2026-10-26T13:00:02+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-08T17:48:40+08:00",
+      "company_fit": {
+        "decision": "include",
+        "categories": [],
+        "evidence": [
+          "隧道"
+        ],
+        "reason": "正在招标，涉及相邻业务（隧道），保留以核对可参与部分",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "香港机场管理局",
+      "title": "Tender for Term Contract T27M242 – Maintenance, Improvement and Refurbishment Works for Airport Waterworks",
+      "kind": "tender",
+      "reference_no": "PRO/T574/26/JK",
+      "closing_date": "2026-12-29",
+      "closing_text": "",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/PRO_T574_26_JK",
+      "document_url": "",
+      "source_ids": [
+        "institution_airport"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-08T17:48:40+08:00",
+      "procurement_type": "tender",
+      "notes": "",
+      "status": "正在招标",
+      "id": "90348829c5c10c420e",
+      "last_seen_at": "2026-12-08T17:48:40+08:00",
+      "first_seen_at": "2026-11-27T18:03:48+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-08T17:48:40+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "香港邮政",
+      "title": "为香港邮政设施提供广告宣传代理服务",
+      "kind": "tender",
+      "reference_no": "HKP 202605",
+      "closing_date": "2026-12-08",
+      "closing_text": "2026年12月8日中午12时（香港时间）",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hongkongpost.hk/tc/about_us/tender/notice/index.html",
+      "document_url": "",
+      "source_ids": [
+        "directory_48"
+      ],
+      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
+      "verified_at": "2026-12-04T07:45:33+08:00",
+      "closing_at": "2026-12-08T12:00:00+08:00",
+      "status": "状态待核实",
+      "id": "518ba48af48c32960b",
+      "stale": true,
+      "last_success_at": "2026-12-04T07:45:33+08:00",
+      "first_seen_at": "2026-11-16T08:35:53+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-08T17:48:40+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "政府新闻处",
+      "title": "为庆祝香港特别行政区成立30周年宣传片及电视宣传短片／电台宣传声带提供制作服务",
+      "kind": "tender",
+      "reference_no": "ISD/IP/TENDER/03/26",
+      "closing_date": "2026-12-08",
+      "closing_text": "2026-12-08 12:00:00",
+      "forecast_date": "",
+      "publish_date": "2026-11-17",
+      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=ISD/IP/TENDER/03/26",
+      "document_url": "",
+      "source_ids": [
+        "directory_50",
+        "etb_xml"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-12-07T14:12:04+08:00",
+      "notes": "请参阅招标文件。",
+      "closing_at": "2026-12-08T12:00:00+08:00",
+      "status": "已截标",
+      "id": "cda0e8039e1621c349",
+      "title_aliases": [
+        "为庆祝香港特别行政区成立30周年宣传片及电视宣传短片／电台宣传声带提供制作服务",
+        "政府新闻处 - 招标公告 / 已批准订立的合约公告"
+      ],
+      "title_zh": "为庆祝香港特别行政区成立30周年宣传片及电视宣传短片／电台宣传声带提供制作服务",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "last_seen_at": "2026-12-07T14:12:04+08:00",
+      "first_seen_at": "2026-11-17T14:31:24+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-08T17:48:40+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      },
+      "stale": true,
+      "retained_missing": true,
+      "missing_since": "2026-12-08T17:48:40+08:00"
+    },
+    {
+      "department": "政府新闻处",
+      "title": "为庆祝香港特别行政区成立30周年微电影提供制作服务",
+      "kind": "tender",
+      "reference_no": "ISD/IP/TENDER/04/26",
+      "closing_date": "2026-12-08",
+      "closing_text": "2026-12-08 12:00:00",
+      "forecast_date": "",
+      "publish_date": "2026-11-17",
+      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=ISD/IP/TENDER/04/26",
+      "document_url": "",
+      "source_ids": [
+        "directory_50",
+        "etb_xml"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-12-07T14:12:04+08:00",
+      "notes": "请参阅招标文件。",
+      "closing_at": "2026-12-08T12:00:00+08:00",
+      "status": "已截标",
+      "id": "bdf31bc59f3d639b9c",
+      "title_aliases": [
+        "为庆祝香港特别行政区成立30周年微电影提供制作服务",
+        "政府新闻处 - 招标公告 / 已批准订立的合约公告"
+      ],
+      "title_zh": "为庆祝香港特别行政区成立30周年微电影提供制作服务",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "last_seen_at": "2026-12-07T14:12:04+08:00",
+      "first_seen_at": "2026-11-17T14:31:24+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-08T17:48:40+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      },
+      "stale": true,
+      "retained_missing": true,
+      "missing_since": "2026-12-08T17:48:40+08:00"
+    },
+    {
+      "department": "路政署",
+      "title": "北都公路 (古洞段) – 设计及建造",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2027 Q1",
+      "publish_date": "",
+      "source_url": "https://www.hyd.gov.hk/tc/tender_notices/consultancies/forecast_of_consulatancies/index.html",
+      "document_url": "https://www.hyd.gov.hk/tc/tender_notices/consultancies/forecast_of_consulatancies/doc/EA_HyD.pdf",
+      "source_ids": [
+        "directory_95"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-12-07T14:12:04+08:00",
+      "status": "状态待核实",
+      "id": "25638c5ef7f4d75ebc",
+      "last_seen_at": "2026-12-07T14:12:04+08:00",
+      "first_seen_at": "2026-10-26T13:00:02+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-08T17:48:40+08:00",
+      "company_fit": {
+        "decision": "exclude",
+        "categories": [],
+        "evidence": [],
+        "reason": "预报未明确涉及核心业务，不进入相关清单",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      },
+      "stale": true,
+      "retained_missing": true,
+      "missing_since": "2026-12-08T17:48:40+08:00",
+      "outdated": true
+    },
+    {
+      "department": "香港机场管理局",
+      "title": "Request for Information for Provision of Supply, Implementation and Comprehensive Maintenance Services for Airport Collaborative Decision Making System (ACDM) for the Hong Kong International Airport (ref: ACDM/RFI/2026)",
+      "kind": "rfi",
+      "reference_no": "ACDM/RFI/2026",
+      "closing_date": "2026-12-08",
+      "closing_text": "",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/ACDM_RFI_2026",
+      "document_url": "",
+      "source_ids": [
+        "institution_airport"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-12-07T14:12:04+08:00",
+      "procurement_type": "rfi",
+      "notes": "信息征询不构成合约承诺；索取及回覆条件须查详情原文。",
+      "status": "状态待核实",
+      "id": "23d27730d47b8582ea",
+      "last_seen_at": "2026-12-07T14:12:04+08:00",
+      "first_seen_at": "2026-11-27T18:03:48+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-08T17:48:40+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      },
+      "stale": true,
+      "retained_missing": true,
+      "missing_since": "2026-12-08T17:48:40+08:00"
+    },
+    {
+      "department": "香港机场管理局",
+      "title": "Framework Agreement for the Supply and Delivery of DESFire Cards for Airport Restricted Area Permit at Hong Kong International Airport",
+      "kind": "tender",
+      "reference_no": "PRO/T637/26/CA",
+      "closing_date": "2026-12-07",
+      "closing_text": "",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/PRO_T637_26_CA_Notice",
+      "document_url": "",
+      "source_ids": [
+        "institution_airport"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-12-07T14:12:04+08:00",
+      "procurement_type": "tender",
+      "notes": "",
+      "status": "已截标",
+      "id": "240058c50bd26b8e7e",
+      "last_seen_at": "2026-12-07T14:12:04+08:00",
+      "first_seen_at": "2026-11-27T18:03:48+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-08T17:48:40+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      },
+      "stale": true,
+      "retained_missing": true,
+      "missing_since": "2026-12-08T17:48:40+08:00"
+    }
+  ],
+  "no_longer_seen_ids": [],
+  "note": "未再见到不等于取消或批出；需核实官方公告。"
+}
