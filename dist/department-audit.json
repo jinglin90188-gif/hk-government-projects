@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:48:40+08:00",
+  "updated_at": "2026-12-09T17:38:36+08:00",
   "departments": [
     {
       "department": "亚洲国际博览馆",
@@ -550,7 +550,7 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 9,
+      "open": 8,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -1568,14 +1568,15 @@
     {
       "department": "香港机场管理局",
       "issues": [
-        "未登记独立预报入口，仅能依赖中央采购预报覆盖"
+        "未登记独立预报入口，仅能依赖中央采购预报覆盖",
+        "1项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
         "parsed": 1
       },
-      "open": 14,
+      "open": 13,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -1674,8 +1675,7 @@
       "department": "香港邮政",
       "issues": [
         "未登记独立预报入口，仅能依赖中央采购预报覆盖",
-        "存在连接失败、待解析或部分解析来源",
-        "1项尚未核实截标日期或当前状态"
+        "存在连接失败、待解析或部分解析来源"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,

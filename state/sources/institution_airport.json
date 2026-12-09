@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T17:48:40+08:00",
+  "checked_at": "2026-12-09T17:38:36+08:00",
   "items": [
     {
       "department": "香港机场管理局",
@@ -16,7 +16,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-08T17:48:40+08:00",
+      "verified_at": "2026-12-09T17:38:36+08:00",
       "procurement_type": "prequalification",
       "notes": "",
       "status": "资格预审中",
@@ -37,7 +37,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-08T17:48:40+08:00",
+      "verified_at": "2026-12-09T17:38:36+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -58,7 +58,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-08T17:48:40+08:00",
+      "verified_at": "2026-12-09T17:38:36+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -79,7 +79,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-08T17:48:40+08:00",
+      "verified_at": "2026-12-09T17:38:36+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -100,7 +100,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-08T17:48:40+08:00",
+      "verified_at": "2026-12-09T17:38:36+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -121,7 +121,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-08T17:48:40+08:00",
+      "verified_at": "2026-12-09T17:38:36+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -142,7 +142,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-08T17:48:40+08:00",
+      "verified_at": "2026-12-09T17:38:36+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -163,7 +163,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-08T17:48:40+08:00",
+      "verified_at": "2026-12-09T17:38:36+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -184,32 +184,11 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-08T17:48:40+08:00",
+      "verified_at": "2026-12-09T17:38:36+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
       "id": "105fe5a2fa648fe8e2"
-    },
-    {
-      "department": "香港机场管理局",
-      "title": "Toys and Lifestyle Accessories / Packaged Food Concession",
-      "kind": "tender",
-      "reference_no": "RAD/ 26-031",
-      "closing_date": "2026-12-09",
-      "closing_text": "",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/rad-26-031",
-      "document_url": "",
-      "source_ids": [
-        "institution_airport"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-08T17:48:40+08:00",
-      "procurement_type": "tender",
-      "notes": "",
-      "status": "正在招标",
-      "id": "88145f16fbc56e4780"
     },
     {
       "department": "香港机场管理局",
@@ -226,7 +205,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-08T17:48:40+08:00",
+      "verified_at": "2026-12-09T17:38:36+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -247,7 +226,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-08T17:48:40+08:00",
+      "verified_at": "2026-12-09T17:38:36+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -268,7 +247,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-08T17:48:40+08:00",
+      "verified_at": "2026-12-09T17:38:36+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -289,7 +268,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-08T17:48:40+08:00",
+      "verified_at": "2026-12-09T17:38:36+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -310,7 +289,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-08T17:48:40+08:00",
+      "verified_at": "2026-12-09T17:38:36+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",

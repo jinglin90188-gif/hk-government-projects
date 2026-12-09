@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-09",
+  "last_run_at": "2026-12-09T17:38:36+08:00",
+  "new": [],
+  "updated": [
+    {
+      "department": "香港邮政",
+      "title": "为香港邮政设施提供广告宣传代理服务",
+      "kind": "tender",
+      "reference_no": "HKP 202605",
+      "closing_date": "2026-12-08",
+      "closing_text": "2026年12月8日中午12时（香港时间）",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hongkongpost.hk/tc/about_us/tender/notice/index.html",
+      "document_url": "",
+      "source_ids": [
+        "directory_48"
+      ],
+      "review_note": "本次来源未能完整提取，保留上次成功记录；当前状态待核实",
+      "verified_at": "2026-12-04T07:45:33+08:00",
+      "closing_at": "2026-12-08T12:00:00+08:00",
+      "status": "已截标",
+      "id": "518ba48af48c32960b",
+      "stale": true,
+      "last_success_at": "2026-12-04T07:45:33+08:00",
+      "first_seen_at": "2026-11-16T08:35:53+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-09T17:38:36+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "康乐及文化事务署",
+      "title": "为康乐及文化事务署辖下的香港文化中心音乐厅提供及安装音响扬声器系统",
+      "kind": "tender",
+      "reference_no": "LCT 9006/26(G)",
+      "closing_date": "2026-12-09",
+      "closing_text": "2026-12-09 12:00:00",
+      "forecast_date": "",
+      "publish_date": "2026-10-30",
+      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=LCT 9006/26(G)",
+      "document_url": "",
+      "source_ids": [
+        "directory_32",
+        "etb_xml"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-12-08T17:48:40+08:00",
+      "notes": "为康乐及文化事务署辖下的香港文化中心音乐厅提供及安装音响扬声器系统",
+      "closing_at": "2026-12-09T12:00:00+08:00",
+      "status": "已截标",
+      "id": "fc04c3365f16d53786",
+      "title_aliases": [
+        "为康乐及文化事务署辖下的香港文化中心音乐厅提供及安装音响扬声器系统"
+      ],
+      "title_zh": "为康乐及文化事务署辖下的香港文化中心音乐厅提供及安装音响扬声器系统",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "last_seen_at": "2026-12-08T17:48:40+08:00",
+      "first_seen_at": "2026-10-30T12:21:51+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-09T17:38:36+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      },
+      "stale": true,
+      "retained_missing": true,
+      "missing_since": "2026-12-09T17:38:36+08:00"
+    },
+    {
+      "department": "香港机场管理局",
+      "title": "Toys and Lifestyle Accessories / Packaged Food Concession",
+      "kind": "tender",
+      "reference_no": "RAD/ 26-031",
+      "closing_date": "2026-12-09",
+      "closing_text": "",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/rad-26-031",
+      "document_url": "",
+      "source_ids": [
+        "institution_airport"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-12-08T17:48:40+08:00",
+      "procurement_type": "tender",
+      "notes": "",
+      "status": "状态待核实",
+      "id": "88145f16fbc56e4780",
+      "last_seen_at": "2026-12-08T17:48:40+08:00",
+      "first_seen_at": "2026-11-27T18:03:48+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-09T17:38:36+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      },
+      "stale": true,
+      "retained_missing": true,
+      "missing_since": "2026-12-09T17:38:36+08:00"
+    },
+    {
+      "department": "香港机场管理局",
+      "title": "Request for Information for Provision of Supply, Implementation and Comprehensive Maintenance Services for Airport Collaborative Decision Making System (ACDM) for the Hong Kong International Airport (ref: ACDM/RFI/2026)",
+      "kind": "rfi",
+      "reference_no": "ACDM/RFI/2026",
+      "closing_date": "2026-12-08",
+      "closing_text": "",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/ACDM_RFI_2026",
+      "document_url": "",
+      "source_ids": [
+        "institution_airport"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-12-07T14:12:04+08:00",
+      "procurement_type": "rfi",
+      "notes": "信息征询不构成合约承诺；索取及回覆条件须查详情原文。",
+      "status": "已截标",
+      "id": "23d27730d47b8582ea",
+      "last_seen_at": "2026-12-07T14:12:04+08:00",
+      "first_seen_at": "2026-11-27T18:03:48+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-09T17:38:36+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      },
+      "stale": true,
+      "retained_missing": true,
+      "missing_since": "2026-12-08T17:48:40+08:00"
+    }
+  ],
+  "no_longer_seen_ids": [],
+  "note": "未再见到不等于取消或批出；需核实官方公告。"
+}
