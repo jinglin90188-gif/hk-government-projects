@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T17:38:36+08:00",
+  "checked_at": "2026-12-10T20:58:19+08:00",
   "items": [
     {
       "department": "教育局",
@@ -16,7 +16,7 @@
         "directory_67"
       ],
       "review_note": "",
-      "verified_at": "2026-12-09T17:38:36+08:00",
+      "verified_at": "2026-12-10T20:58:19+08:00",
       "document_verified": true,
       "status": "状态待核实",
       "title_aliases": [
@@ -29,35 +29,6 @@
       "procurement_type": "",
       "notes": "",
       "id": "8c7168b07edd76cce7"
-    },
-    {
-      "department": "教育局",
-      "title": "为中、小学教师提供学生训育及辅导证书课程服务，所有服务及可交付成果须不迟于2030年12月31日完成",
-      "kind": "tender",
-      "reference_no": "EDB(GD)/P -SUP/1(2027 -30)",
-      "closing_date": "",
-      "closing_text": "和时间 : 202 6 年 12 月 10 日正午 12 时 (香港时间 ) 逾期的投标概不受理。 查询 : 香港太古城太古湾道 14 号 6 楼 601 室教育局特殊教育分部训育及辅导组 (经办人 ",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.edb.gov.hk/attachment/tc/public-admin/tender-notices/tender-notice/GD_2027-30_TC.pdf",
-      "document_url": "https://www.edb.gov.hk/attachment/tc/public-admin/tender-notices/tender-notice/GD_2027-30_TC.pdf",
-      "source_ids": [
-        "directory_67"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-09T17:38:36+08:00",
-      "document_verified": true,
-      "status": "状态待核实",
-      "title_aliases": [
-        "为中、小学教师提供学生训育及辅导证书课程服务，所有服务及可交付成果须不迟于2030年12月31日完成"
-      ],
-      "closing_at": "",
-      "title_zh": "为中、小学教师提供学生训育及辅导证书课程服务，所有服务及可交付成果须不迟于2030年12月31日完成",
-      "eligibility_note": "",
-      "eligibility_summary": "",
-      "procurement_type": "",
-      "notes": "",
-      "id": "159bc6ff52201a0281"
     },
     {
       "department": "教育局",
@@ -74,7 +45,7 @@
         "directory_67"
       ],
       "review_note": "",
-      "verified_at": "2026-12-09T17:38:36+08:00",
+      "verified_at": "2026-12-10T20:58:19+08:00",
       "document_verified": true,
       "status": "状态待核实",
       "title_aliases": [
@@ -103,7 +74,7 @@
         "directory_67"
       ],
       "review_note": "",
-      "verified_at": "2026-12-09T17:38:36+08:00",
+      "verified_at": "2026-12-10T20:58:19+08:00",
       "document_verified": true,
       "status": "状态待核实",
       "title_aliases": [
@@ -132,7 +103,7 @@
         "directory_67"
       ],
       "review_note": "",
-      "verified_at": "2026-12-09T17:38:36+08:00",
+      "verified_at": "2026-12-10T20:58:19+08:00",
       "document_verified": true,
       "closing_at": "2026-12-31T12:00:00+08:00",
       "status": "正在招标",

@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-09T17:38:36+08:00",
+  "updated_at": "2026-12-10T20:58:19+08:00",
   "stats": {
-    "records": 601,
-    "open": 99,
+    "records": 604,
+    "open": 101,
     "forecast": 283,
     "departments": 83,
     "sources": 125,
     "source_status": {
-      "parsed": 50,
-      "unparsed": 24,
+      "parsed": 49,
       "documents": 10,
-      "empty": 37,
+      "unparsed": 24,
+      "empty": 38,
       "failed": 3,
       "partial": 1
     }
@@ -24,21 +24,25 @@
     ],
     "sources_needing_review": 38,
     "core_sources_ok": 3,
-    "checked_at": "2026-12-09T17:38:36+08:00"
+    "checked_at": "2026-12-10T20:58:19+08:00"
   },
   "changes": {
     "baseline": false,
-    "compared_with": "2026-12-08T17:48:40+08:00",
-    "new_count": 0,
+    "compared_with": "2026-12-09T17:38:36+08:00",
+    "new_count": 3,
     "updated_count": 4,
     "unchanged_count": 597,
     "no_longer_seen_count": 0,
-    "new_ids": [],
+    "new_ids": [
+      "6624088bb7e9fc110a",
+      "3f7e1d9224d3f16a3e",
+      "1824301c73ac4b8ad2"
+    ],
     "updated_ids": [
-      "518ba48af48c32960b",
-      "fc04c3365f16d53786",
-      "88145f16fbc56e4780",
-      "23d27730d47b8582ea"
+      "c5d0faea1ed1111c92",
+      "afb0d223145d99b5a6",
+      "159bc6ff52201a0281",
+      "88145f16fbc56e4780"
     ],
     "no_longer_seen_ids": []
   }
