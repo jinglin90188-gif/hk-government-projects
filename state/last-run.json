@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-10T20:58:19+08:00",
+  "updated_at": "2026-12-11T21:40:03+08:00",
   "stats": {
-    "records": 604,
-    "open": 101,
-    "forecast": 283,
+    "records": 615,
+    "open": 103,
+    "forecast": 282,
     "departments": 83,
     "sources": 125,
     "source_status": {
-      "parsed": 49,
+      "parsed": 50,
       "documents": 10,
       "unparsed": 24,
-      "empty": 38,
+      "empty": 37,
       "failed": 3,
       "partial": 1
     }
@@ -24,25 +24,45 @@
     ],
     "sources_needing_review": 38,
     "core_sources_ok": 3,
-    "checked_at": "2026-12-10T20:58:19+08:00"
+    "checked_at": "2026-12-11T21:40:03+08:00"
   },
   "changes": {
     "baseline": false,
-    "compared_with": "2026-12-09T17:38:36+08:00",
-    "new_count": 3,
-    "updated_count": 4,
-    "unchanged_count": 597,
+    "compared_with": "2026-12-10T20:58:19+08:00",
+    "new_count": 11,
+    "updated_count": 16,
+    "unchanged_count": 588,
     "no_longer_seen_count": 0,
     "new_ids": [
-      "6624088bb7e9fc110a",
-      "3f7e1d9224d3f16a3e",
-      "1824301c73ac4b8ad2"
+      "106e0df1e6eafd5898",
+      "07d79eb80bd2be8811",
+      "9bede9fcb20f19d735",
+      "3754c3ce0d0cc7895f",
+      "59501da2e91cb592a7",
+      "20fca947e47e3394bf",
+      "265b9b02226e2240b6",
+      "2ad091afa39f031654",
+      "aec5a58a6267476c74",
+      "03269253a8d171ba1c",
+      "233872d80cd7d5c87b"
     ],
     "updated_ids": [
-      "c5d0faea1ed1111c92",
-      "afb0d223145d99b5a6",
-      "159bc6ff52201a0281",
-      "88145f16fbc56e4780"
+      "8c020658bff7078010",
+      "60f46f2488c9560652",
+      "76cc1d0664306c15ff",
+      "cce868d123e45cdec8",
+      "48e5842d288dd1668e",
+      "852edda54570d364f5",
+      "354304517d0cda5878",
+      "df7b9620fe2f4ec62c",
+      "52d25024d55acaefaa",
+      "0c26d12e9f545bf0eb",
+      "c40eb4e424d6df6378",
+      "ae9d82070bd0c74d15",
+      "b1693bcc64c9e6d9ac",
+      "832ceda992d3d7f71c",
+      "775ffc2a3e2cbf3663",
+      "befaaa9c2e006b9c79"
     ],
     "no_longer_seen_ids": []
   }

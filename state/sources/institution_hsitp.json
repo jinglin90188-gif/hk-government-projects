@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T20:58:19+08:00",
+  "checked_at": "2026-12-11T21:40:03+08:00",
   "items": [
     {
       "department": "港深创新及科技园",
@@ -16,7 +16,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
       "status": "正在招标",
       "id": "938a399c51275ca0eb"
@@ -36,7 +36,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
       "closing_at": "2026-12-14T05:00:00+08:00",
       "status": "正在招标",
       "id": "73cd56083f126066d4"
@@ -56,7 +56,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
       "status": "正在招标",
       "id": "4c854c77fafcc637bb"
@@ -76,7 +76,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
       "closing_at": "2026-12-15T05:00:00+08:00",
       "status": "正在招标",
       "id": "0a15ce0dae0b881792"
@@ -96,7 +96,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
       "status": "正在招标",
       "id": "9b5e33428bf437f901"
@@ -116,9 +116,9 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
       "closing_at": "2026-12-11T12:00:00+08:00",
-      "status": "正在招标",
+      "status": "已截标",
       "id": "354304517d0cda5878"
     },
     {
@@ -136,7 +136,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
       "closing_at": "2026-12-22T12:00:00+08:00",
       "status": "正在招标",
       "id": "49714b508fdd4ba71d"
@@ -156,10 +156,30 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
       "closing_at": "2026-12-17T12:00:00+08:00",
       "status": "正在招标",
       "id": "6c2cca699dbbf68eb8"
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "Western Bridge Whitelist Registration System – On-Premise Infrastructure & Security Platform Service for Non-Production Environment Tender Number: FD-03-06-02(390)",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "2026-12-17",
+      "closing_text": "12:00 noon on 17 December 2026 (Thursday)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices",
+      "document_url": "https://api.hsitp.org/media/dcyllews/fd-03-06-02-390-tender-tender-whitelist-registration-system-infra-and-sec-non-pro.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-11T21:40:03+08:00",
+      "closing_at": "2026-12-17T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "aec5a58a6267476c74"
     },
     {
       "department": "港深创新及科技园",
@@ -176,7 +196,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
       "closing_at": "2026-12-14T05:00:00+08:00",
       "status": "正在招标",
       "id": "93e4a19c89ab713f69"
@@ -196,7 +216,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
       "closing_at": "2026-12-15T05:00:00+08:00",
       "status": "正在招标",
       "id": "08d8d46bf101f4d43f"
@@ -216,7 +236,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
       "status": "正在招标",
       "id": "ce0afe1dec523d12d5"
@@ -236,7 +256,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
       "status": "正在招标",
       "id": "930e64a4623899a2f4"
@@ -256,7 +276,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
       "closing_at": "2026-12-22T12:00:00+08:00",
       "status": "正在招标",
       "id": "213c260fc133d0db75"
@@ -276,7 +296,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
       "closing_at": "2026-12-17T12:00:00+08:00",
       "status": "正在招标",
       "id": "bd96296420ba98159e"
@@ -296,9 +316,9 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
       "closing_at": "2026-12-11T12:00:00+08:00",
-      "status": "正在招标",
+      "status": "已截标",
       "id": "df7b9620fe2f4ec62c"
     },
     {
@@ -316,10 +336,30 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
       "status": "正在招标",
       "id": "3930ab52415bf64f46"
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "西桥白名单注册系统 –非正式环境的本地基础设施和安全平台服务招标编号: FD-03-06-02(390)",
+      "kind": "tender",
+      "reference_no": "西桥白名单注册系统 –非正式环境的本地基础设施和安全平台服务招标编号: FD-03-06-02(390)",
+      "closing_date": "2026-12-17",
+      "closing_text": "2026年12月17日(星期四) 中午12:00",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices/procurement-non-project",
+      "document_url": "",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-11T21:40:03+08:00",
+      "closing_at": "2026-12-17T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "03269253a8d171ba1c"
     }
   ]
 }

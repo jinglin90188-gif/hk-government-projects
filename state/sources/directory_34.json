@@ -1,4 +1,33 @@
 {
-  "checked_at": "2026-12-10T20:58:19+08:00",
-  "items": []
+  "checked_at": "2026-12-11T21:40:03+08:00",
+  "items": [
+    {
+      "department": "卫生署",
+      "title": "为卫生署港口卫生科于口岸(港珠澳大桥香港口岸区)提供健康筛检服务",
+      "kind": "tender",
+      "reference_no": "DH PHD 2/2026 (HSS)",
+      "closing_date": "2027-01-08",
+      "closing_text": "2027年1月8日中午 12 时 (香港时间)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.dh.gov.hk/tc_chi/tender/tender_304.html",
+      "document_url": "",
+      "source_ids": [
+        "directory_34"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-11T21:40:03+08:00",
+      "closing_at": "2027-01-08T12:00:00+08:00",
+      "status": "正在招标",
+      "title_aliases": [
+        "为卫生署港口卫生科于口岸(港珠澳大桥香港口岸区)提供健康筛检服务"
+      ],
+      "title_zh": "为卫生署港口卫生科于口岸(港珠澳大桥香港口岸区)提供健康筛检服务",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "notes": "",
+      "id": "106e0df1e6eafd5898"
+    }
+  ]
 }

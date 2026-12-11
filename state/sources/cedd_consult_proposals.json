@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T20:58:19+08:00",
+  "checked_at": "2026-12-11T21:40:03+08:00",
   "items": [
     {
       "department": "土木工程拓展署",
@@ -16,7 +16,7 @@
         "cedd_consult_proposals"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
       "closing_at": "2027-01-22T12:00:00+08:00",
       "status": "正在招标",
       "title_aliases": [
@@ -32,32 +32,32 @@
     },
     {
       "department": "土木工程拓展署",
-      "title": "Project Monitoring and Control for Smart and Green Mass Transit System in Kai Tak – Investigation",
+      "title": "Au Tau New Development Area and Infrastructure Works in Sha Po - Design and Construction",
       "kind": "tender",
-      "reference_no": "CE 45/2026 (CE)",
-      "closing_date": "2026-12-11",
-      "closing_text": "12:00 noon, Friday, 11 Dec 2026",
+      "reference_no": "CE 49/2026 (CE)",
+      "closing_date": "2027-01-29",
+      "closing_text": "12:00 noon, Friday, 29 Jan 2027",
       "forecast_date": "",
-      "publish_date": "2026-10-30",
-      "source_url": "https://www.cedd.gov.hk/eng/tender-notices/consultancy-agreements/invitation-for-technical-and-fee-proposals/index-id-1375.html",
+      "publish_date": "2026-12-11",
+      "source_url": "https://www.cedd.gov.hk/eng/tender-notices/consultancy-agreements/invitation-for-technical-and-fee-proposals/index-id-1382.html",
       "document_url": "",
       "source_ids": [
         "cedd_consult_proposals"
       ],
       "review_note": "",
-      "verified_at": "2026-12-10T20:58:19+08:00",
-      "closing_at": "2026-12-11T12:00:00+08:00",
+      "verified_at": "2026-12-11T21:40:03+08:00",
+      "closing_at": "2027-01-29T12:00:00+08:00",
       "status": "正在招标",
       "title_aliases": [
-        "Project Monitoring and Control for Smart and Green Mass Transit System in Kai Tak – Investigation",
-        "启德智慧绿色集体运输系统项目监察和控制– 勘查研究"
+        "Au Tau New Development Area and Infrastructure Works in Sha Po - Design and Construction",
+        "凹头新发展区及沙埔基础设施工程 – 设计及建造"
       ],
-      "title_zh": "启德智慧绿色集体运输系统项目监察和控制– 勘查研究",
-      "eligibility_note": "Consultants in Group 3 under the Service Category of Civil Infrastructure and Development (CE) maintained by EACSB are invited, except the consultants already appointed under the \"Agreement No. CE 35/2025 (CE) – Professional Support for Implementation of Building Control Mechanism for Projects of Cross-boundary Railways and Smart and Green Mass Transit Systems – Investigation\", to submit Technical and Fee Proposals for undertaking the above consultancy . Sole/Lead Consultants Invited: Civil Infrastructure and Development (CE) – Group 3 AECOM Asia Company Limited Asia Infrastructure Solutions Limited AtkinsRealis Asia Limited Aurecon Hong Kong Limited Binnies Hong Kong Limited Halcrow China Limited Mannings (Asia) Consultants Limited Meinhardt Infrastructure and Environment Limited Mott MacDonald Hong Kong Limited Ove Arup & Partners Hong Kong Limited SJ Consultants Hong Kong Limited Tony Gee and Partners (Asia) Limited WSP (Asia) Limited",
+      "title_zh": "凹头新发展区及沙埔基础设施工程 – 设计及建造",
+      "eligibility_note": "Consultants in Group 3 under the Service Category of Civil Infrastructure and Development (CE) maintained by EACSB are invited to submit Technical and Fee Proposals for undertaking the above consultancy. Sole/Lead Consultants Invited: Civil Infrastructure and Development (CE) – Group 3 AECOM Asia Company Limited Asia Infrastructure Solutions Limited AtkinsRealis Asia Limited Aurecon Hong Kong Limited Binnies Hong Kong Limited David S. K. Au and Associates Limited Halcrow China Limited Mannings (Asia) Consultants Limited Meinhardt Infrastructure and Environment Limited Mott MacDonald Hong Kong Limited Ove Arup & Partners Hong Kong Limited Shanghai Municipal Engineering Design Institute (Group) Co., Ltd SJ Consultants Hong Kong Limited Tony Gee and Partners (Asia) Limited WSP (Asia) Limited",
       "eligibility_summary": "顾问服务建议书邀请；须核对工程及有关顾问遴选委员会（EACSB）相应服务类别第3组及受邀名单，并非任何公司均可直接投标。",
       "procurement_type": "consultancy_proposal",
-      "notes": "The scope of this consultancy, which is currently expected to commence in Q1 2027 , is indicated in the draft Scope.",
-      "id": "c40eb4e424d6df6378"
+      "notes": "The scope of this consultancy, which is currently expected to commence in Q1 2027, is indicated in the draft Scope.",
+      "id": "9bede9fcb20f19d735"
     }
   ]
 }

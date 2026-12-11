@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:58:19+08:00",
+  "updated_at": "2026-12-11T21:40:03+08:00",
   "departments": [
     {
       "department": "亚洲国际博览馆",
@@ -245,14 +245,14 @@
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
-        "empty": 1
+        "parsed": 1
       },
-      "open": 1,
+      "open": 2,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
         "exclude": 24,
-        "review": 1
+        "review": 2
       },
       "unresolved_sources": []
     },
@@ -354,12 +354,12 @@
         "empty": 1
       },
       "open": 7,
-      "related_open": 1,
-      "related_forecast": 1,
+      "related_open": 0,
+      "related_forecast": 2,
       "scope_counts": {
         "exclude": 37,
-        "include": 2,
-        "review": 8
+        "include": 3,
+        "review": 9
       },
       "unresolved_sources": []
     },
@@ -550,11 +550,11 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 9,
+      "open": 10,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
-        "review": 5,
+        "review": 6,
         "exclude": 10
       },
       "unresolved_sources": []
@@ -594,7 +594,7 @@
       "source_status": {
         "parsed": 4
       },
-      "open": 5,
+      "open": 4,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -630,11 +630,12 @@
       "source_status": {
         "unparsed": 1
       },
-      "open": 1,
-      "related_open": 0,
+      "open": 3,
+      "related_open": 1,
       "related_forecast": 0,
       "scope_counts": {
-        "review": 1
+        "include": 1,
+        "review": 2
       },
       "unresolved_sources": [
         {
@@ -831,12 +832,12 @@
       "source_status": {
         "unparsed": 1
       },
-      "open": 3,
+      "open": 4,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
         "exclude": 3,
-        "review": 3
+        "review": 5
       },
       "unresolved_sources": [
         {
@@ -973,19 +974,21 @@
     },
     {
       "department": "机电工程署",
-      "issues": [],
+      "issues": [
+        "1项尚未核实截标日期或当前状态"
+      ],
       "tender_sources": 2,
       "forecast_sources": 1,
       "source_status": {
         "parsed": 3
       },
       "open": 16,
-      "related_open": 11,
+      "related_open": 10,
       "related_forecast": 8,
       "scope_counts": {
         "exclude": 78,
-        "include": 24,
-        "review": 26
+        "include": 23,
+        "review": 27
       },
       "unresolved_sources": []
     },
@@ -1165,7 +1168,7 @@
       "source_status": {
         "unparsed": 1
       },
-      "open": 2,
+      "open": 1,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -1223,7 +1226,7 @@
       "related_forecast": 0,
       "scope_counts": {
         "include": 2,
-        "review": 19,
+        "review": 21,
         "exclude": 1
       },
       "unresolved_sources": []
@@ -1532,11 +1535,12 @@
         "parsed": 2
       },
       "open": 4,
-      "related_open": 0,
+      "related_open": 1,
       "related_forecast": 0,
       "scope_counts": {
         "exclude": 12,
-        "review": 3
+        "review": 3,
+        "include": 1
       },
       "unresolved_sources": []
     },
@@ -1568,14 +1572,15 @@
     {
       "department": "香港机场管理局",
       "issues": [
-        "未登记独立预报入口，仅能依赖中央采购预报覆盖"
+        "未登记独立预报入口，仅能依赖中央采购预报覆盖",
+        "1项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
         "parsed": 1
       },
-      "open": 15,
+      "open": 14,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
