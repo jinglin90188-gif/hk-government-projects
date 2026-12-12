@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-12",
+  "last_run_at": "2026-12-12T21:40:31+08:00",
+  "new": [],
+  "updated": [
+    {
+      "department": "机电工程署",
+      "title": "Triennial Term Contract for Operation and Maintenance of Air-conditioning Installations in Various Venues of the Government of the Hong Kong Special Administrative Region Maintained by Kowloon Maintenance Sub-division of General Engineering Services Division",
+      "kind": "tender",
+      "reference_no": "1804EM26T",
+      "closing_date": "2026-12-11",
+      "closing_text": "11.12.2026",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.emsd.gov.hk/en/tenders_contracts_and_consultancies/tender_notices/tender_notices/index_id_6602.html",
+      "document_url": "",
+      "source_ids": [
+        "directory_13"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-12T21:40:31+08:00",
+      "status": "已截标",
+      "title_aliases": [
+        "Triennial Term Contract for Operation and Maintenance of Air-conditioning Installations in Various Venues of the Government of the Hong Kong Special Administrative Region Maintained by Kowloon Maintenance Sub-division of General Engineering Services Division",
+        "为各个香港特别行政区政府场地内综合工程部九龙区维修分部所保养维修的空调装置提供为期三年的操作及保养维修服务"
+      ],
+      "closing_at": "",
+      "title_zh": "为各个香港特别行政区政府场地内综合工程部九龙区维修分部所保养维修的空调装置提供为期三年的操作及保养维修服务",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "notes": "",
+      "id": "76cc1d0664306c15ff",
+      "last_seen_at": "2026-12-12T21:40:31+08:00",
+      "first_seen_at": "2026-10-31T12:00:42+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-12T21:40:31+08:00",
+      "company_fit": {
+        "decision": "exclude",
+        "categories": [],
+        "evidence": [],
+        "reason": "采购内容属于一般服务及传统机电工程，未见相关数字化范围",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "机电工程署",
+      "title": "Expansion of the Automatic Vehicle Clearance Support System for Goods Vehicles at Shenzhen Bay Control Point",
+      "kind": "tender",
+      "reference_no": "2143EM25W",
+      "closing_date": "2026-12-11",
+      "closing_text": "11.12.2026",
+      "forecast_date": "2026 Q4",
+      "publish_date": "",
+      "source_url": "https://www.emsd.gov.hk/en/tenders_contracts_and_consultancies/tender_notices/tender_notices/index_id_6593.html",
+      "document_url": "https://www.emsd.gov.hk/filemanager/en/content_402/Forecast_Invitations_to_Works_Tender.pdf",
+      "source_ids": [
+        "directory_102",
+        "directory_13"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-12T21:40:31+08:00",
+      "status": "已截标",
+      "title_aliases": [
+        "Expansion of the Automatic Vehicle Clearance Support System for Goods Vehicles at Shenzhen Bay Control Point",
+        "为深圳湾口岸扩建货车用的车辆自动清关支援系统",
+        "在深圳湾口岸供应及安装车辆自动清关支援系统"
+      ],
+      "closing_at": "",
+      "title_zh": "为深圳湾口岸扩建货车用的车辆自动清关支援系统",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "notes": "",
+      "id": "cce868d123e45cdec8",
+      "previous_forecast_date": "2026 Q4",
+      "stage_note": "已找到正式邀请公告，旧预报合并至此，不再作为独立预报展示",
+      "last_seen_at": "2026-12-12T21:40:31+08:00",
+      "first_seen_at": "2026-10-26T13:00:02+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-12T21:40:31+08:00",
+      "company_fit": {
+        "decision": "include",
+        "categories": [
+          "智慧交通及口岸系统"
+        ],
+        "evidence": [
+          "Vehicle Clearance Support System"
+        ],
+        "reason": "采购标题明确涉及智慧交通及口岸系统",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "机电工程署",
+      "title": "District Cooling System (DCS) at Kai Tak Development (KTD) Phase IIIR - Extension of DCS Pipe Network and Associated Works",
+      "kind": "tender",
+      "reference_no": "2171EM26W",
+      "closing_date": "2026-12-11",
+      "closing_text": "11.12.2026",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.emsd.gov.hk/en/tenders_contracts_and_consultancies/tender_notices/tender_notices/index_id_6616.html",
+      "document_url": "",
+      "source_ids": [
+        "directory_13"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-12T21:40:31+08:00",
+      "status": "已截标",
+      "title_aliases": [
+        "District Cooling System (DCS) at Kai Tak Development (KTD) Phase IIIR - Extension of DCS Pipe Network and Associated Works",
+        "启德发展计划区域供冷系统第三期（余下工程）– 延伸冷冻水喉管及相关工程"
+      ],
+      "closing_at": "",
+      "title_zh": "启德发展计划区域供冷系统第三期（余下工程）– 延伸冷冻水喉管及相关工程",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "notes": "",
+      "id": "48e5842d288dd1668e",
+      "last_seen_at": "2026-12-12T21:40:31+08:00",
+      "first_seen_at": "2026-11-21T13:37:34+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-12T21:40:31+08:00",
+      "company_fit": {
+        "decision": "exclude",
+        "categories": [],
+        "evidence": [],
+        "reason": "采购内容属于一般服务及传统机电工程，未见相关数字化范围",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "香港机场管理局",
+      "title": "Tender for Contract T26W013 – Provision of Interactive LED Floor Display at Terminal 2 and Production of Media Content",
+      "kind": "tender",
+      "reference_no": "PRO/T636/26/SW",
+      "closing_date": "2026-12-11",
+      "closing_text": "",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/PRO_T636_26_SW",
+      "document_url": "",
+      "source_ids": [
+        "institution_airport"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-12-10T20:58:19+08:00",
+      "procurement_type": "tender",
+      "notes": "",
+      "status": "已截标",
+      "id": "775ffc2a3e2cbf3663",
+      "last_seen_at": "2026-12-10T20:58:19+08:00",
+      "first_seen_at": "2026-11-27T18:03:48+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-12T21:40:31+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      },
+      "stale": true,
+      "retained_missing": true,
+      "missing_since": "2026-12-11T21:40:03+08:00"
+    }
+  ],
+  "no_longer_seen_ids": [],
+  "note": "未再见到不等于取消或批出；需核实官方公告。"
+}

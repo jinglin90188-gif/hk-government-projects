@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T21:40:03+08:00",
+  "updated_at": "2026-12-12T21:40:31+08:00",
   "departments": [
     {
       "department": "亚洲国际博览馆",
@@ -451,7 +451,7 @@
       "forecast_sources": 1,
       "source_status": {
         "parsed": 1,
-        "documents": 1
+        "unparsed": 1
       },
       "open": 0,
       "related_open": 0,
@@ -463,7 +463,7 @@
         {
           "id": "directory_17",
           "url": "https://www.bd.gov.hk/tc/whats-new/tender-notices/notices-of-invitation/index.html",
-          "status": "documents"
+          "status": "unparsed"
         }
       ]
     },
@@ -982,8 +982,8 @@
       "source_status": {
         "parsed": 3
       },
-      "open": 16,
-      "related_open": 10,
+      "open": 13,
+      "related_open": 9,
       "related_forecast": 8,
       "scope_counts": {
         "exclude": 78,
@@ -1572,8 +1572,7 @@
     {
       "department": "香港机场管理局",
       "issues": [
-        "未登记独立预报入口，仅能依赖中央采购预报覆盖",
-        "1项尚未核实截标日期或当前状态"
+        "未登记独立预报入口，仅能依赖中央采购预报覆盖"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
