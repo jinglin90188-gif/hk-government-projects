@@ -1,0 +1,118 @@
+{
+  "updated_at": "2026-12-14T06:29:23.328944+08:00",
+  "last_attempt_at": "2026-12-14T06:29:23.328944+08:00",
+  "date": "2026-12-14",
+  "status": "ok",
+  "sources": [
+    {
+      "id": "gov",
+      "name": "香港政府新闻公报",
+      "type": "rss",
+      "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
+      "checked_at": "2026-12-14T06:29:23.328944+08:00",
+      "status": "parsed",
+      "count": 100
+    },
+    {
+      "id": "news_gov",
+      "name": "香港政府新闻网",
+      "type": "rss",
+      "url": "https://www.news.gov.hk/tc/common/html/topstories.rss.xml",
+      "checked_at": "2026-12-14T06:29:23.328944+08:00",
+      "status": "parsed",
+      "count": 15
+    },
+    {
+      "id": "rthk",
+      "name": "香港电台",
+      "type": "rss",
+      "url": "https://rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
+      "checked_at": "2026-12-14T06:29:23.328944+08:00",
+      "status": "parsed",
+      "count": 20
+    },
+    {
+      "id": "airport",
+      "name": "香港机场管理局",
+      "type": "airport",
+      "url": "https://www.hongkongairport.com/tc/media-centre/press-release/",
+      "checked_at": "2026-12-14T06:29:23.328944+08:00",
+      "status": "parsed",
+      "count": 322
+    },
+    {
+      "id": "mtr",
+      "name": "港铁公司",
+      "type": "mtr",
+      "url": "https://www.mtr.com.hk/ch/corporate/news/corporate.php",
+      "checked_at": "2026-12-14T06:29:23.328944+08:00",
+      "status": "parsed",
+      "count": 30
+    }
+  ],
+  "items": [
+    {
+      "id": "8c915914588e321c14ce",
+      "title": "孙东：各政策局和部门须逐步建立「加密资产清单」",
+      "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1881361-20261213.htm",
+      "publisher": "香港电台",
+      "source_id": "rthk",
+      "published_at": "2026-12-13T18:51:55+08:00",
+      "excerpt": "创新科技及工业局局长孙东表示，香港互联网注册管理有限公司即将推出计划，当检测到有本地域名的企业，可能成为黑客攻击目标的话，会及早预警。 孙东又说，政府系统目前安全可控，但预计未来黑客会用量子电脑攻破密码系统，已要求各政策局和部门，为各自系统逐步建立「加密资产清单」。 编辑：刘景辉",
+      "category": "网络与数据安全",
+      "first_seen": "2026-12-14T06:29:23.328944+08:00",
+      "new": true,
+      "summary": "孙东又说，政府系统目前安全可控，但预计未来黑客会用量子电脑攻破密码系统，已要求各政策局和部门，为各自系统逐步建立「加密资产清单」。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "b75ec8df169bbc8ad1b0",
+      "title": "港铁：荃湾线列车服务逐步回复正常",
+      "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1881342-20261213.htm",
+      "publisher": "香港电台",
+      "source_id": "rthk",
+      "published_at": "2026-12-13T13:52:21+08:00",
+      "excerpt": "港铁表示，荃湾线荔景站和葵芳站之间影响架空电线的外来物件已被移除，荃湾线列车服务逐步回复正常。 编辑：任顺熙",
+      "category": "机场与铁路",
+      "first_seen": "2026-12-14T06:29:23.328944+08:00",
+      "new": true,
+      "summary": "港铁表示，荃湾线荔景站和葵芳站之间影响架空电线的外来物件已被移除，荃湾线列车服务逐步回复正常。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "ad3eb82a27859da9215f",
+      "title": "港铁：荃湾线来往中环站及荃湾站行车时间料需额外15至20分钟",
+      "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1881340-20261213.htm",
+      "publisher": "香港电台",
+      "source_id": "rthk",
+      "published_at": "2026-12-13T12:55:30+08:00",
+      "excerpt": "港铁表示，由于荔景站和葵芳站之间架空电线上有外来物件，荃湾线列车服务需要调整，来往中环站及荃湾站行车时间预计需要额外15至20分钟。 港铁呼吁乘客考虑使用港铁其他线路或其他交通工具，并为行程预留充裕时间。 编辑：任顺熙",
+      "category": "机场与铁路",
+      "first_seen": "2026-12-14T06:29:23.328944+08:00",
+      "new": true,
+      "summary": "港铁表示，由于荔景站和葵芳站之间架空电线上有外来物件，荃湾线列车服务需要调整，来往中环站及荃湾站行车时间预计需要额外15至20分钟。 港铁呼吁乘客考虑使用港铁其他线路或其他交通工具，并为行程预留充裕时间。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "2dcbf114d8b73f474938",
+      "title": "财经事务及库务局局长谈金融机构网络安全",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/12/P2026121200246.htm",
+      "publisher": "香港政府新闻公报",
+      "source_id": "gov",
+      "published_at": "2026-12-12T11:26:07+08:00",
+      "excerpt": "以下是财经事务及库务局局长许正宇今日（十二月十二日）上午出席电台节目后会见传媒的谈话内容： 记者：关于银行网络安全方面，有些巿民也有忧虑，政府有没有甚么措施或说法可以令巿民释除疑虑？现时的风险评估为何？ 财经事务及库务局局长：一直以来，网络安全的工作都是政府和金融监管机构很重视的，也是一直有所部署的工作。即使这是一个全",
+      "category": "网络与数据安全",
+      "first_seen": "2026-12-13T06:52:44.845869+08:00",
+      "new": false,
+      "summary": "财经事务及库务局局长：一直以来，网络安全的工作都是政府和金融监管机构很重视的，也是一直有所部署的工作。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    }
+  ],
+  "new_count": 3,
+  "ai_configured": true,
+  "message": ""
+}
