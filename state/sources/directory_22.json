@@ -1,6 +1,26 @@
 {
-  "checked_at": "2026-12-14T08:31:05+08:00",
+  "checked_at": "2026-12-14T20:25:47+08:00",
   "items": [
+    {
+      "department": "环境保护署",
+      "title": "为香港的智能监察摄录系统的安装、运作、保养及拆卸提供服务",
+      "kind": "tender",
+      "reference_no": "TC26036",
+      "closing_date": "2027-01-15",
+      "closing_text": "2027年1月15日中午12时",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.epd.gov.hk/epd/tc_chi/business_job/business_opp/tender.html",
+      "document_url": "https://www.epd.gov.hk/epd/sites/default/files/epd/tc_chi/business_job/business_opp/files/TC26036_chi.pdf",
+      "source_ids": [
+        "directory_22"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-14T20:25:47+08:00",
+      "closing_at": "2027-01-15T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "48639cee9f80e232fa"
+    },
     {
       "department": "环境保护署",
       "title": "为设立及营运区域性社区回收网络提供服务招标简介会文件 (发出日期: 2026年12月1日)",
@@ -16,7 +36,7 @@
         "directory_22"
       ],
       "review_note": "",
-      "verified_at": "2026-12-14T08:31:05+08:00",
+      "verified_at": "2026-12-14T20:25:47+08:00",
       "closing_at": "2026-12-31T12:00:00+08:00",
       "status": "正在招标",
       "id": "33f0922992178e025f"
