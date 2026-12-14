@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T06:29:23.328944+08:00",
-  "last_attempt_at": "2026-12-14T06:29:23.328944+08:00",
+  "updated_at": "2026-12-14T08:31:59.233565+08:00",
+  "last_attempt_at": "2026-12-14T08:31:59.233565+08:00",
   "date": "2026-12-14",
   "status": "ok",
   "sources": [
@@ -9,7 +9,7 @@
       "name": "香港政府新闻公报",
       "type": "rss",
       "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
-      "checked_at": "2026-12-14T06:29:23.328944+08:00",
+      "checked_at": "2026-12-14T08:31:59.233565+08:00",
       "status": "parsed",
       "count": 100
     },
@@ -18,7 +18,7 @@
       "name": "香港政府新闻网",
       "type": "rss",
       "url": "https://www.news.gov.hk/tc/common/html/topstories.rss.xml",
-      "checked_at": "2026-12-14T06:29:23.328944+08:00",
+      "checked_at": "2026-12-14T08:31:59.233565+08:00",
       "status": "parsed",
       "count": 15
     },
@@ -27,7 +27,7 @@
       "name": "香港电台",
       "type": "rss",
       "url": "https://rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
-      "checked_at": "2026-12-14T06:29:23.328944+08:00",
+      "checked_at": "2026-12-14T08:31:59.233565+08:00",
       "status": "parsed",
       "count": 20
     },
@@ -36,7 +36,7 @@
       "name": "香港机场管理局",
       "type": "airport",
       "url": "https://www.hongkongairport.com/tc/media-centre/press-release/",
-      "checked_at": "2026-12-14T06:29:23.328944+08:00",
+      "checked_at": "2026-12-14T08:31:59.233565+08:00",
       "status": "parsed",
       "count": 322
     },
@@ -45,7 +45,7 @@
       "name": "港铁公司",
       "type": "mtr",
       "url": "https://www.mtr.com.hk/ch/corporate/news/corporate.php",
-      "checked_at": "2026-12-14T06:29:23.328944+08:00",
+      "checked_at": "2026-12-14T08:31:59.233565+08:00",
       "status": "parsed",
       "count": 30
     }
@@ -61,7 +61,7 @@
       "excerpt": "创新科技及工业局局长孙东表示，香港互联网注册管理有限公司即将推出计划，当检测到有本地域名的企业，可能成为黑客攻击目标的话，会及早预警。 孙东又说，政府系统目前安全可控，但预计未来黑客会用量子电脑攻破密码系统，已要求各政策局和部门，为各自系统逐步建立「加密资产清单」。 编辑：刘景辉",
       "category": "网络与数据安全",
       "first_seen": "2026-12-14T06:29:23.328944+08:00",
-      "new": true,
+      "new": false,
       "summary": "孙东又说，政府系统目前安全可控，但预计未来黑客会用量子电脑攻破密码系统，已要求各政策局和部门，为各自系统逐步建立「加密资产清单」。",
       "summary_kind": "excerpt",
       "summary_note": "正文或AI暂未成功读取，保留原文提要"
@@ -76,7 +76,7 @@
       "excerpt": "港铁表示，荃湾线荔景站和葵芳站之间影响架空电线的外来物件已被移除，荃湾线列车服务逐步回复正常。 编辑：任顺熙",
       "category": "机场与铁路",
       "first_seen": "2026-12-14T06:29:23.328944+08:00",
-      "new": true,
+      "new": false,
       "summary": "港铁表示，荃湾线荔景站和葵芳站之间影响架空电线的外来物件已被移除，荃湾线列车服务逐步回复正常。",
       "summary_kind": "excerpt",
       "summary_note": "正文或AI暂未成功读取，保留原文提要"
@@ -91,7 +91,7 @@
       "excerpt": "港铁表示，由于荔景站和葵芳站之间架空电线上有外来物件，荃湾线列车服务需要调整，来往中环站及荃湾站行车时间预计需要额外15至20分钟。 港铁呼吁乘客考虑使用港铁其他线路或其他交通工具，并为行程预留充裕时间。 编辑：任顺熙",
       "category": "机场与铁路",
       "first_seen": "2026-12-14T06:29:23.328944+08:00",
-      "new": true,
+      "new": false,
       "summary": "港铁表示，由于荔景站和葵芳站之间架空电线上有外来物件，荃湾线列车服务需要调整，来往中环站及荃湾站行车时间预计需要额外15至20分钟。 港铁呼吁乘客考虑使用港铁其他线路或其他交通工具，并为行程预留充裕时间。",
       "summary_kind": "excerpt",
       "summary_note": "正文或AI暂未成功读取，保留原文提要"
@@ -112,7 +112,7 @@
       "summary_note": "正文或AI暂未成功读取，保留原文提要"
     }
   ],
-  "new_count": 3,
+  "new_count": 0,
   "ai_configured": true,
   "message": ""
 }

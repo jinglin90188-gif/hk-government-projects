@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T19:40:20+08:00",
+  "updated_at": "2026-12-14T08:31:05+08:00",
   "stats": {
-    "records": 615,
+    "records": 617,
     "open": 100,
     "forecast": 282,
     "departments": 83,
@@ -24,17 +24,23 @@
     ],
     "sources_needing_review": 38,
     "core_sources_ok": 3,
-    "checked_at": "2026-12-13T19:40:20+08:00"
+    "checked_at": "2026-12-14T08:31:05+08:00"
   },
   "changes": {
     "baseline": false,
-    "compared_with": "2026-12-12T21:40:31+08:00",
-    "new_count": 0,
-    "updated_count": 0,
-    "unchanged_count": 615,
+    "compared_with": "2026-12-13T19:40:20+08:00",
+    "new_count": 2,
+    "updated_count": 2,
+    "unchanged_count": 613,
     "no_longer_seen_count": 0,
-    "new_ids": [],
-    "updated_ids": [],
+    "new_ids": [
+      "1e7d6cf39862fa0e1f",
+      "811bace0793c517631"
+    ],
+    "updated_ids": [
+      "73cd56083f126066d4",
+      "93e4a19c89ab713f69"
+    ],
     "no_longer_seen_ids": []
   }
 }
