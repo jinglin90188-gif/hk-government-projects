@@ -1,0 +1,118 @@
+{
+  "updated_at": "2026-12-15T11:04:30.943531+08:00",
+  "last_attempt_at": "2026-12-15T11:04:30.943531+08:00",
+  "date": "2026-12-15",
+  "status": "ok",
+  "sources": [
+    {
+      "id": "gov",
+      "name": "香港政府新闻公报",
+      "type": "rss",
+      "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
+      "checked_at": "2026-12-15T11:04:30.943531+08:00",
+      "status": "parsed",
+      "count": 100
+    },
+    {
+      "id": "news_gov",
+      "name": "香港政府新闻网",
+      "type": "rss",
+      "url": "https://www.news.gov.hk/tc/common/html/topstories.rss.xml",
+      "checked_at": "2026-12-15T11:04:30.943531+08:00",
+      "status": "parsed",
+      "count": 15
+    },
+    {
+      "id": "rthk",
+      "name": "香港电台",
+      "type": "rss",
+      "url": "https://rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
+      "checked_at": "2026-12-15T11:04:30.943531+08:00",
+      "status": "parsed",
+      "count": 20
+    },
+    {
+      "id": "airport",
+      "name": "香港机场管理局",
+      "type": "airport",
+      "url": "https://www.hongkongairport.com/tc/media-centre/press-release/",
+      "checked_at": "2026-12-15T11:04:30.943531+08:00",
+      "status": "parsed",
+      "count": 322
+    },
+    {
+      "id": "mtr",
+      "name": "港铁公司",
+      "type": "mtr",
+      "url": "https://www.mtr.com.hk/ch/corporate/news/corporate.php",
+      "checked_at": "2026-12-15T11:04:30.943531+08:00",
+      "status": "parsed",
+      "count": 30
+    }
+  ],
+  "items": [
+    {
+      "id": "e638fd878c1f378cabb3",
+      "title": "环保署公布资讯保安事故",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/15/P2026121500206.htm",
+      "publisher": "香港政府新闻公报",
+      "source_id": "gov",
+      "published_at": "2026-12-15T10:24:00+08:00",
+      "excerpt": "环境保护署（环保署）今日（十二月十五日）公布，于昨日接获废电器电子产品处理及回收设施WEEE·PARK承办商通报，发现其电器捐赠申请系统被黑客非法进入。发现事件后，承办商已即时采取措施中断相关系统的运作及相关电脑伺服器的对外连接，防止黑客进一步入侵，并已向警方报案及通知个人资料私隐专员公署。 WEEE·PARK的电器捐",
+      "category": "网络与数据安全",
+      "first_seen": "2026-12-15T11:04:30.943531+08:00",
+      "new": true,
+      "summary": "环境保护署（环保署）今日（十二月十五日）公布，于昨日接获废电器电子产品处理及回收设施WEEE·PARK承办商通报，发现其电器捐赠申请系统被黑客非法进入。 发现事件后，承办商已即时采取措施中断相关系统的运作及相关电脑伺服器的对外连接，防止黑客进一步入侵，并已向警方报案及通知个人资料私隐专员公署。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "208ae5667c4b7a7ee1eb",
+      "title": "环保署承办商电器捐赠申请系统被黑客入侵 涉5400人个人资料",
+      "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1881571-20261215.htm",
+      "publisher": "香港电台",
+      "source_id": "rthk",
+      "published_at": "2026-12-15T10:48:25+08:00",
+      "excerpt": "环保署公布，昨日接获废电器电子产品处理及回收设施WEEE·PARK承办商通报，发现其电器捐赠申请系统被黑客非法进入。署方说，高度关注事件，已要求承办商深入调查，并在7天内提交报告。 初步调查显示，事件涉及约5400名申请人的个人资料，包括姓名、电话号码、地址及部分身份证明文件号码，以及约1300名协助申请的社工或非政府",
+      "category": "网络与数据安全",
+      "first_seen": "2026-12-15T11:04:30.943531+08:00",
+      "new": true,
+      "summary": "环保署公布，昨日接获废电器电子产品处理及回收设施WEEE·PARK承办商通报，发现其电器捐赠申请系统被黑客非法进入。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "f97b0e1de03f72081bfe",
+      "title": "香港量子安全联络小组举行首次会议（附图）",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400586.htm",
+      "publisher": "香港政府新闻公报",
+      "source_id": "gov",
+      "published_at": "2026-12-14T19:06:00+08:00",
+      "excerpt": "香港量子安全联络小组今日（十二月十四日）举行首次会议，就应对社会各界的量子安全挑战、提升供应链的准备度及透明度，以及推动社会层面的后量子密码学过渡准备交换意见。联络小组亦建立成员之间的资讯共享与协作机制，以及共同推行跨界别推广和技术交流活动等安排。 量子计算发展迅速，在带来机遇的同时，亦对网络安全带来挑战。随着相关技术",
+      "category": "网络与数据安全",
+      "first_seen": "2026-12-15T11:04:30.943531+08:00",
+      "new": true,
+      "summary": "香港量子安全联络小组今日（十二月十四日）举行首次会议，就应对社会各界的量子安全挑战、提升供应链的准备度及透明度，以及推动社会层面的后量子密码学过渡准备交换意见。 联络小组亦建立成员之间的资讯共享与协作机制，以及共同推行跨界别推广和技术交流活动等安排。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "6d487d02f0e2bcd2ab20",
+      "title": "创新科技及工业局局长出席立法会资讯科技及广播事务委员会会议就开设人工智能专员及前沿科技专组组长职位的开场发言（只有中文）",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/14/P2026121400463.htm",
+      "publisher": "香港政府新闻公报",
+      "source_id": "gov",
+      "published_at": "2026-12-14T16:12:00+08:00",
+      "excerpt": "以下是创新科技及工业局局长孙东教授今日（十二月十四日）出席立法会资讯科技及广播事务委员会会议就开设人工智能专员及前沿科技专组组长职位的开场发言： 主席、各位委员： 大家好，今日我们会向委员介绍开设人工智能专员及前沿科技专组组长职位的建议。 人工智能（AI）及前沿科技是培育新质生产力、推动未来产业发展的关键。国家全面实施",
+      "category": "城市数字化",
+      "first_seen": "2026-12-15T11:04:30.943531+08:00",
+      "new": true,
+      "summary": "人工智能（AI）及前沿科技是培育新质生产力、推动未来产业发展的关键。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    }
+  ],
+  "new_count": 4,
+  "ai_configured": true,
+  "message": ""
+}
