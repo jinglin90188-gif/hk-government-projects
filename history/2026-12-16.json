@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-16",
+  "last_run_at": "2026-12-16T02:17:47+08:00",
+  "new": [
+    {
+      "department": "入境事务处",
+      "title": "为入境事务处设计、供应、推行和维护端点侦测与回应解决方案",
+      "kind": "tender",
+      "reference_no": "IMMD/PT/5/2026",
+      "closing_date": "2027-01-29",
+      "closing_text": "29.1.2027",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.immd.gov.hk/hkt/useful_information/tender_notices.html",
+      "document_url": "https://www.immd.gov.hk/pdf/Tender Notice (CHI) CTB.pdf",
+      "source_ids": [
+        "directory_40"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-16T02:17:47+08:00",
+      "status": "正在招标",
+      "id": "3c028dd0a1d586c2d9",
+      "last_seen_at": "2026-12-16T02:17:47+08:00",
+      "first_seen_at": "2026-12-16T02:17:47+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-16T02:17:47+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    }
+  ],
+  "updated": [
+    {
+      "department": "机电工程署",
+      "title": "Supply of electric rapid response vehicles to the Electrical and Mechanical Services Department, the vehicles to be ready for use within 14 months from the contract date.",
+      "kind": "tender",
+      "reference_no": "EMSSSD0426",
+      "closing_date": "2026-12-15",
+      "closing_text": "15.12.2026",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.emsd.gov.hk/en/tenders_contracts_and_consultancies/tender_notices/tender_notices/index_id_6595.html",
+      "document_url": "",
+      "source_ids": [
+        "directory_13"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-16T02:17:47+08:00",
+      "status": "已截标",
+      "title_aliases": [
+        "Supply of electric rapid response vehicles to the Electrical and Mechanical Services Department, the vehicles to be ready for use within 14 months from the contract date.",
+        "为机电工程署供应电动快速应变急救车，车辆须在合约生效日期起计14个月内可供使用。"
+      ],
+      "closing_at": "",
+      "title_zh": "为机电工程署供应电动快速应变急救车，车辆须在合约生效日期起计14个月内可供使用。",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "notes": "",
+      "id": "8f4b23acce51f18a82",
+      "last_seen_at": "2026-12-16T02:17:47+08:00",
+      "first_seen_at": "2026-10-30T12:21:51+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-16T02:17:47+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "Design and Build Interior Fitting-Out Works to Shop M05 on M/F, Building 11 in Hong Kong-Shenzhen Innovation and Technology Park Tender Number: FD-03-06-02(368)",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "2026-12-15",
+      "closing_text": "By 5:00 pm on 15 December 2026 (Tuesday)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://api.hsitp.org/media/p5jpyzxk/appendix.zip",
+      "document_url": "https://api.hsitp.org/media/0iomyq14/fd-03-06-02-368-design-and-build-interior-fitting-out-m05-b11-vetted.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-16T02:17:47+08:00",
+      "closing_at": "2026-12-15T05:00:00+08:00",
+      "status": "已截标",
+      "id": "0a15ce0dae0b881792",
+      "last_seen_at": "2026-12-16T02:17:47+08:00",
+      "first_seen_at": "2026-12-03T04:03:16+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-16T02:17:47+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "港深创新及科技园11号楼M层M05号铺室内装修设计及施工工程招标编号: FD-03-06-02(368)",
+      "kind": "tender",
+      "reference_no": "港深创新及科技园11号楼M层M05号铺室内装修设计及施工工程招标编号: FD-03-06-02(368)",
+      "closing_date": "2026-12-15",
+      "closing_text": "2026年12月15日(星期二) 下午5:00前",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices/procurement-non-project",
+      "document_url": "",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-16T02:17:47+08:00",
+      "closing_at": "2026-12-15T05:00:00+08:00",
+      "status": "已截标",
+      "id": "08d8d46bf101f4d43f",
+      "last_seen_at": "2026-12-16T02:17:47+08:00",
+      "first_seen_at": "2026-12-03T04:03:16+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-16T02:17:47+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "卫生署",
+      "title": "为卫生署供应磷酸奥司他韦胶囊，货品须一批过送运",
+      "kind": "tender",
+      "reference_no": "A4100312026",
+      "closing_date": "2026-12-15",
+      "closing_text": "2026-12-15 12:00:00",
+      "forecast_date": "",
+      "publish_date": "2026-10-30",
+      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=A4100312026",
+      "document_url": "",
+      "source_ids": [
+        "etb_xml"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-12-14T20:25:47+08:00",
+      "notes": "此药品用于治疗或预防流行性感冒。",
+      "closing_at": "2026-12-15T12:00:00+08:00",
+      "status": "已截标",
+      "id": "ec3a5c3005c60f904a",
+      "last_seen_at": "2026-12-14T20:25:47+08:00",
+      "first_seen_at": "2026-10-30T12:21:51+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-16T02:17:47+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      },
+      "stale": true,
+      "retained_missing": true,
+      "missing_since": "2026-12-16T02:17:47+08:00"
+    }
+  ],
+  "no_longer_seen_ids": [],
+  "note": "未再见到不等于取消或批出；需核实官方公告。"
+}

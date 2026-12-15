@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-14T20:25:47+08:00",
+  "updated_at": "2026-12-16T02:17:47+08:00",
   "stats": {
-    "records": 618,
-    "open": 98,
+    "records": 619,
+    "open": 95,
     "forecast": 282,
     "departments": 83,
     "sources": 125,
     "source_status": {
-      "parsed": 50,
-      "unparsed": 25,
+      "parsed": 51,
+      "unparsed": 24,
       "documents": 9,
       "empty": 37,
       "failed": 3,
@@ -20,28 +20,27 @@
     "publish_allowed": true,
     "errors": [],
     "warnings": [
-      "38个来源需继续核对；来源明细已列出"
+      "37个来源需继续核对；来源明细已列出"
     ],
-    "sources_needing_review": 38,
+    "sources_needing_review": 37,
     "core_sources_ok": 3,
-    "checked_at": "2026-12-14T20:25:47+08:00"
+    "checked_at": "2026-12-16T02:17:47+08:00"
   },
   "changes": {
     "baseline": false,
-    "compared_with": "2026-12-14T08:31:05+08:00",
+    "compared_with": "2026-12-14T20:25:47+08:00",
     "new_count": 1,
-    "updated_count": 5,
-    "unchanged_count": 612,
+    "updated_count": 4,
+    "unchanged_count": 614,
     "no_longer_seen_count": 0,
     "new_ids": [
-      "48639cee9f80e232fa"
+      "3c028dd0a1d586c2d9"
     ],
     "updated_ids": [
-      "1e7d6cf39862fa0e1f",
-      "811bace0793c517631",
-      "91d93e5518e3782f0d",
-      "938a399c51275ca0eb",
-      "3930ab52415bf64f46"
+      "8f4b23acce51f18a82",
+      "0a15ce0dae0b881792",
+      "08d8d46bf101f4d43f",
+      "ec3a5c3005c60f904a"
     ],
     "no_longer_seen_ids": []
   }

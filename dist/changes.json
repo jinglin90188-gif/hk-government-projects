@@ -1,62 +1,49 @@
 {
-  "updated_at": "2026-12-14T20:25:47+08:00",
+  "updated_at": "2026-12-16T02:17:47+08:00",
   "baseline": false,
-  "compared_with": "2026-12-14T08:31:05+08:00",
+  "compared_with": "2026-12-14T20:25:47+08:00",
   "new_count": 1,
-  "updated_count": 5,
-  "unchanged_count": 612,
+  "updated_count": 4,
+  "unchanged_count": 614,
   "no_longer_seen_count": 0,
   "new_ids": [
-    "48639cee9f80e232fa"
+    "3c028dd0a1d586c2d9"
   ],
   "updated_ids": [
-    "1e7d6cf39862fa0e1f",
-    "811bace0793c517631",
-    "91d93e5518e3782f0d",
-    "938a399c51275ca0eb",
-    "3930ab52415bf64f46"
+    "8f4b23acce51f18a82",
+    "0a15ce0dae0b881792",
+    "08d8d46bf101f4d43f",
+    "ec3a5c3005c60f904a"
   ],
   "no_longer_seen_ids": [],
   "new": [
     {
-      "department": "环境保护署",
-      "title": "为香港的智能监察摄录系统的安装、运作、保养及拆卸提供服务",
+      "department": "入境事务处",
+      "title": "为入境事务处设计、供应、推行和维护端点侦测与回应解决方案",
       "kind": "tender",
-      "reference_no": "TC26036",
-      "closing_date": "2027-01-15",
-      "closing_text": "2027-01-15 12:00:00",
+      "reference_no": "IMMD/PT/5/2026",
+      "closing_date": "2027-01-29",
+      "closing_text": "29.1.2027",
       "forecast_date": "",
-      "publish_date": "2026-12-14",
-      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=TC26036",
-      "document_url": "https://www.epd.gov.hk/epd/sites/default/files/epd/tc_chi/business_job/business_opp/files/TC26036_chi.pdf",
+      "publish_date": "",
+      "source_url": "https://www.immd.gov.hk/hkt/useful_information/tender_notices.html",
+      "document_url": "https://www.immd.gov.hk/pdf/Tender Notice (CHI) CTB.pdf",
       "source_ids": [
-        "directory_22",
-        "etb_xml"
+        "directory_40"
       ],
       "review_note": "",
-      "verified_at": "2026-12-14T20:25:47+08:00",
-      "notes": "请参阅招标文件",
-      "closing_at": "2027-01-15T12:00:00+08:00",
+      "verified_at": "2026-12-16T02:17:47+08:00",
       "status": "正在招标",
-      "id": "48639cee9f80e232fa",
-      "title_aliases": [
-        "为香港的智能监察摄录系统的安装、运作、保养及拆卸提供服务"
-      ],
-      "title_zh": "为香港的智能监察摄录系统的安装、运作、保养及拆卸提供服务",
-      "eligibility_note": "",
-      "eligibility_summary": "",
-      "procurement_type": "",
-      "last_seen_at": "2026-12-14T20:25:47+08:00",
-      "first_seen_at": "2026-12-14T20:25:47+08:00",
+      "id": "3c028dd0a1d586c2d9",
+      "last_seen_at": "2026-12-16T02:17:47+08:00",
+      "first_seen_at": "2026-12-16T02:17:47+08:00",
       "change": "new",
-      "last_changed_at": "2026-12-14T20:25:47+08:00",
+      "last_changed_at": "2026-12-16T02:17:47+08:00",
       "company_fit": {
-        "decision": "include",
+        "decision": "review",
         "categories": [],
-        "evidence": [
-          "智能"
-        ],
-        "reason": "正在招标，涉及相邻业务（智能），保留以核对可参与部分",
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
         "rule_version": "2026-10-26-v2",
         "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
       }
@@ -64,70 +51,37 @@
   ],
   "updated": [
     {
-      "department": "康乐及文化事务署",
-      "title": "招标承投经营湾仔运动场快餐及小食业务许可证",
+      "department": "机电工程署",
+      "title": "Supply of electric rapid response vehicles to the Electrical and Mechanical Services Department, the vehicles to be ready for use within 14 months from the contract date.",
       "kind": "tender",
-      "reference_no": "LC/LS/T/FFK-LRK/WCH/WSG/2026",
-      "closing_date": "2027-01-12",
-      "closing_text": "2027-01-12 12:00:00",
+      "reference_no": "EMSSSD0426",
+      "closing_date": "2026-12-15",
+      "closing_text": "15.12.2026",
       "forecast_date": "",
-      "publish_date": "2026-12-14",
-      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=LC/LS/T/FFK-LRK/WCH/WSG/2026",
+      "publish_date": "",
+      "source_url": "https://www.emsd.gov.hk/en/tenders_contracts_and_consultancies/tender_notices/tender_notices/index_id_6595.html",
       "document_url": "",
       "source_ids": [
-        "directory_32",
-        "etb_xml"
+        "directory_13"
       ],
       "review_note": "",
-      "verified_at": "2026-12-14T20:25:47+08:00",
-      "notes": "请参阅招标文件",
-      "closing_at": "2027-01-12T12:00:00+08:00",
-      "status": "正在招标",
-      "id": "1e7d6cf39862fa0e1f",
+      "verified_at": "2026-12-16T02:17:47+08:00",
+      "status": "已截标",
       "title_aliases": [
-        "招标承投经营湾仔运动场快餐及小食业务许可证"
+        "Supply of electric rapid response vehicles to the Electrical and Mechanical Services Department, the vehicles to be ready for use within 14 months from the contract date.",
+        "为机电工程署供应电动快速应变急救车，车辆须在合约生效日期起计14个月内可供使用。"
       ],
-      "title_zh": "招标承投经营湾仔运动场快餐及小食业务许可证",
+      "closing_at": "",
+      "title_zh": "为机电工程署供应电动快速应变急救车，车辆须在合约生效日期起计14个月内可供使用。",
       "eligibility_note": "",
       "eligibility_summary": "",
       "procurement_type": "",
-      "last_seen_at": "2026-12-14T20:25:47+08:00",
-      "first_seen_at": "2026-12-14T08:31:05+08:00",
-      "change": "updated",
-      "last_changed_at": "2026-12-14T20:25:47+08:00",
-      "company_fit": {
-        "decision": "review",
-        "categories": [],
-        "evidence": [],
-        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
-        "rule_version": "2026-10-26-v2",
-        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
-      }
-    },
-    {
-      "department": "香港机场管理局",
-      "title": "Food Hub Concession, Terminal 2 Concourse",
-      "kind": "tender",
-      "reference_no": "RAD/ 26-036",
-      "closing_date": "2027-02-19",
-      "closing_text": "",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/rad-26-036",
-      "document_url": "",
-      "source_ids": [
-        "institution_airport"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-14T20:25:47+08:00",
-      "procurement_type": "tender",
       "notes": "",
-      "status": "正在招标",
-      "id": "811bace0793c517631",
-      "last_seen_at": "2026-12-14T20:25:47+08:00",
-      "first_seen_at": "2026-12-14T08:31:05+08:00",
+      "id": "8f4b23acce51f18a82",
+      "last_seen_at": "2026-12-16T02:17:47+08:00",
+      "first_seen_at": "2026-10-30T12:21:51+08:00",
       "change": "updated",
-      "last_changed_at": "2026-12-14T20:25:47+08:00",
+      "last_changed_at": "2026-12-16T02:17:47+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
@@ -136,70 +90,30 @@
         "rule_version": "2026-10-26-v2",
         "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
       }
-    },
-    {
-      "department": "地政总署",
-      "title": "地政总署软件程式系统升级和软件程式维护服务年度计划",
-      "kind": "tender",
-      "reference_no": "LD SMO/HQ/2026/52",
-      "closing_date": "2026-12-14",
-      "closing_text": "2026-12-14 12:00:00",
-      "forecast_date": "",
-      "publish_date": "2026-11-20",
-      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=LD SMO/HQ/2026/52",
-      "document_url": "",
-      "source_ids": [
-        "etb_xml"
-      ],
-      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
-      "verified_at": "2026-12-14T08:31:05+08:00",
-      "notes": "为地政总署提供地理信息系统软件程式升级和软件程式维护服务。",
-      "closing_at": "2026-12-14T12:00:00+08:00",
-      "status": "已截标",
-      "id": "91d93e5518e3782f0d",
-      "last_seen_at": "2026-12-14T08:31:05+08:00",
-      "first_seen_at": "2026-11-20T13:42:42+08:00",
-      "change": "updated",
-      "last_changed_at": "2026-12-14T20:25:47+08:00",
-      "company_fit": {
-        "decision": "include",
-        "categories": [
-          "软件、平台及数字政府"
-        ],
-        "evidence": [
-          "软件"
-        ],
-        "reason": "采购标题明确涉及软件、平台及数字政府",
-        "rule_version": "2026-10-26-v2",
-        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
-      },
-      "stale": true,
-      "retained_missing": true,
-      "missing_since": "2026-12-14T20:25:47+08:00"
     },
     {
       "department": "港深创新及科技园",
-      "title": "Batch 1A Smart Application System Maintenance Services Renewal 2027 for HSITPL Tender Number: FD-03-06-02(352)",
+      "title": "Design and Build Interior Fitting-Out Works to Shop M05 on M/F, Building 11 in Hong Kong-Shenzhen Innovation and Technology Park Tender Number: FD-03-06-02(368)",
       "kind": "tender",
       "reference_no": "",
-      "closing_date": "2026-12-21",
-      "closing_text": "12:00 noon on 21 December 2026 (Monday)",
+      "closing_date": "2026-12-15",
+      "closing_text": "By 5:00 pm on 15 December 2026 (Tuesday)",
       "forecast_date": "",
       "publish_date": "",
-      "source_url": "https://www.hsitp.org/en/tender-notices",
-      "document_url": "https://api.hsitp.org/media/ungbt4ep/new-fd-03-06-02-352-batch-1a-smart-app-main-renewal-2027.pdf",
+      "source_url": "https://api.hsitp.org/media/p5jpyzxk/appendix.zip",
+      "document_url": "https://api.hsitp.org/media/0iomyq14/fd-03-06-02-368-design-and-build-interior-fitting-out-m05-b11-vetted.pdf",
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
-      "verified_at": "2026-12-14T08:31:05+08:00",
-      "closing_at": "2026-12-21T12:00:00+08:00",
-      "status": "状态待核实",
-      "id": "938a399c51275ca0eb",
-      "last_seen_at": "2026-12-14T08:31:05+08:00",
+      "review_note": "",
+      "verified_at": "2026-12-16T02:17:47+08:00",
+      "closing_at": "2026-12-15T05:00:00+08:00",
+      "status": "已截标",
+      "id": "0a15ce0dae0b881792",
+      "last_seen_at": "2026-12-16T02:17:47+08:00",
       "first_seen_at": "2026-12-03T04:03:16+08:00",
       "change": "updated",
-      "last_changed_at": "2026-12-14T20:25:47+08:00",
+      "last_changed_at": "2026-12-16T02:17:47+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
@@ -207,18 +121,15 @@
         "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
         "rule_version": "2026-10-26-v2",
         "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
-      },
-      "stale": true,
-      "retained_missing": true,
-      "missing_since": "2026-12-14T20:25:47+08:00"
+      }
     },
     {
       "department": "港深创新及科技园",
-      "title": "港深创新及科技园第一期A 智能应用系统维护保养服务续期 2027 招标编号: FD-03-06-02(352)",
+      "title": "港深创新及科技园11号楼M层M05号铺室内装修设计及施工工程招标编号: FD-03-06-02(368)",
       "kind": "tender",
-      "reference_no": "港深创新及科技园第一期A 智能应用系统维护保养服务续期 2027 招标编号: FD-03-06-02(352)",
-      "closing_date": "2026-12-21",
-      "closing_text": "2026年12月21日(星期一) 中午12:00",
+      "reference_no": "港深创新及科技园11号楼M层M05号铺室内装修设计及施工工程招标编号: FD-03-06-02(368)",
+      "closing_date": "2026-12-15",
+      "closing_text": "2026年12月15日(星期二) 下午5:00前",
       "forecast_date": "",
       "publish_date": "",
       "source_url": "https://www.hsitp.org/en/tender-notices/procurement-non-project",
@@ -226,30 +137,59 @@
       "source_ids": [
         "institution_hsitp"
       ],
-      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
-      "verified_at": "2026-12-14T08:31:05+08:00",
-      "closing_at": "2026-12-21T12:00:00+08:00",
-      "status": "状态待核实",
-      "id": "3930ab52415bf64f46",
-      "last_seen_at": "2026-12-14T08:31:05+08:00",
+      "review_note": "",
+      "verified_at": "2026-12-16T02:17:47+08:00",
+      "closing_at": "2026-12-15T05:00:00+08:00",
+      "status": "已截标",
+      "id": "08d8d46bf101f4d43f",
+      "last_seen_at": "2026-12-16T02:17:47+08:00",
       "first_seen_at": "2026-12-03T04:03:16+08:00",
       "change": "updated",
-      "last_changed_at": "2026-12-14T20:25:47+08:00",
+      "last_changed_at": "2026-12-16T02:17:47+08:00",
       "company_fit": {
-        "decision": "include",
-        "categories": [
-          "软件、平台及数字政府"
-        ],
-        "evidence": [
-          "应用系统"
-        ],
-        "reason": "采购标题明确涉及软件、平台及数字政府",
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "卫生署",
+      "title": "为卫生署供应磷酸奥司他韦胶囊，货品须一批过送运",
+      "kind": "tender",
+      "reference_no": "A4100312026",
+      "closing_date": "2026-12-15",
+      "closing_text": "2026-12-15 12:00:00",
+      "forecast_date": "",
+      "publish_date": "2026-10-30",
+      "source_url": "https://pcms2.gld.gov.hk/iprod/#/STA00303?tenderReferenceNumber=A4100312026",
+      "document_url": "",
+      "source_ids": [
+        "etb_xml"
+      ],
+      "review_note": "本次未检出，保留历史记录；未据此判定项目取消或合约批出。",
+      "verified_at": "2026-12-14T20:25:47+08:00",
+      "notes": "此药品用于治疗或预防流行性感冒。",
+      "closing_at": "2026-12-15T12:00:00+08:00",
+      "status": "已截标",
+      "id": "ec3a5c3005c60f904a",
+      "last_seen_at": "2026-12-14T20:25:47+08:00",
+      "first_seen_at": "2026-10-30T12:21:51+08:00",
+      "change": "updated",
+      "last_changed_at": "2026-12-16T02:17:47+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
         "rule_version": "2026-10-26-v2",
         "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
       },
       "stale": true,
       "retained_missing": true,
-      "missing_since": "2026-12-14T20:25:47+08:00"
+      "missing_since": "2026-12-16T02:17:47+08:00"
     }
   ]
 }

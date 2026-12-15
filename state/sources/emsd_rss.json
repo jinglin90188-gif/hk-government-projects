@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T20:25:47+08:00",
+  "checked_at": "2026-12-16T02:17:47+08:00",
   "items": [
     {
       "department": "机电工程署",
@@ -16,7 +16,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-14T20:25:47+08:00",
+      "verified_at": "2026-12-16T02:17:47+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "55a6e0388331eb52a7"
@@ -36,7 +36,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-14T20:25:47+08:00",
+      "verified_at": "2026-12-16T02:17:47+08:00",
       "closing_at": "2026-12-18T12:00:00+08:00",
       "status": "正在招标",
       "id": "5dc498fabdd2da7407"
@@ -56,7 +56,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-14T20:25:47+08:00",
+      "verified_at": "2026-12-16T02:17:47+08:00",
       "closing_at": "2027-01-22T12:00:00+08:00",
       "status": "正在招标",
       "id": "60f46f2488c9560652"
@@ -76,7 +76,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-14T20:25:47+08:00",
+      "verified_at": "2026-12-16T02:17:47+08:00",
       "closing_at": "2027-02-19T12:00:00+08:00",
       "status": "正在招标",
       "id": "768e60b7fedf55eaae"
@@ -96,7 +96,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-14T20:25:47+08:00",
+      "verified_at": "2026-12-16T02:17:47+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "70e882efb9e1c58ea4"
@@ -116,7 +116,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-14T20:25:47+08:00",
+      "verified_at": "2026-12-16T02:17:47+08:00",
       "closing_at": "2026-12-18T12:00:00+08:00",
       "status": "正在招标",
       "id": "76ff403001cad20937"
@@ -136,7 +136,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-14T20:25:47+08:00",
+      "verified_at": "2026-12-16T02:17:47+08:00",
       "closing_at": "2026-12-18T12:00:00+08:00",
       "status": "正在招标",
       "id": "311eb305dd2d39e962"
@@ -156,7 +156,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-14T20:25:47+08:00",
+      "verified_at": "2026-12-16T02:17:47+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "15eed51c98f848c812"
@@ -176,7 +176,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-14T20:25:47+08:00",
+      "verified_at": "2026-12-16T02:17:47+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "021c54a905602d9199"
@@ -196,9 +196,9 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-14T20:25:47+08:00",
+      "verified_at": "2026-12-16T02:17:47+08:00",
       "closing_at": "2026-12-15T09:00:00+08:00",
-      "status": "正在招标",
+      "status": "已截标",
       "id": "852edda54570d364f5"
     },
     {
@@ -216,30 +216,10 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-14T20:25:47+08:00",
+      "verified_at": "2026-12-16T02:17:47+08:00",
       "closing_at": "2027-01-07T12:00:00+08:00",
       "status": "正在招标",
       "id": "ecca2bccc0d3f5772c"
-    },
-    {
-      "department": "机电工程署",
-      "title": "为机电工程署供应电动快速应变急救车，车辆须在合约生效日期起计14个月内可供使用。",
-      "kind": "tender",
-      "reference_no": "EMSSSD0426",
-      "closing_date": "2026-12-15",
-      "closing_text": "/时间 2026年12月15日 (星期二) 正午 12 时 。 (i) 如截标当天上午9 时至正午12 时期间的任何时段内，八号或以上的热带气旋警告信号悬挂，或黑色暴雨警告信号或政府公布的「极端情况」生效，截标时间会延至",
-      "forecast_date": "",
-      "publish_date": "2026-10-11",
-      "source_url": "https://www.emsd.gov.hk/tc/tenders_contracts_and_consultancies/tender_notices/tender_notices/index_id_6595.html",
-      "document_url": "",
-      "source_ids": [
-        "emsd_rss"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-14T20:25:47+08:00",
-      "closing_at": "2026-12-15T12:00:00+08:00",
-      "status": "正在招标",
-      "id": "8f4b23acce51f18a82"
     },
     {
       "department": "机电工程署",
@@ -256,7 +236,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-14T20:25:47+08:00",
+      "verified_at": "2026-12-16T02:17:47+08:00",
       "closing_at": "2027-01-14T12:00:00+08:00",
       "status": "正在招标",
       "id": "2e27dcf97a571ad91d"
