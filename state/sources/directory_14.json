@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T02:17:47+08:00",
+  "checked_at": "2026-12-16T18:58:51+08:00",
   "items": [
     {
       "department": "建筑署",
@@ -16,10 +16,30 @@
         "directory_14"
       ],
       "review_note": "",
-      "verified_at": "2026-12-16T02:17:47+08:00",
+      "verified_at": "2026-12-16T18:58:51+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "48932e69e72d91a746"
+    },
+    {
+      "department": "建筑署",
+      "title": "新界元朗坑尾村公厕翻修工程",
+      "kind": "tender",
+      "reference_no": "RF M815",
+      "closing_date": "2027-01-22",
+      "closing_text": "2027/1/22 12:00",
+      "forecast_date": "",
+      "publish_date": "2026-12-18",
+      "source_url": "https://www.archsd.gov.hk/tc/tenders-notices/works/tender-notices-not-published-in-government-gazette/RF M815.html",
+      "document_url": "",
+      "source_ids": [
+        "directory_14"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-16T18:58:51+08:00",
+      "closing_at": "2027-01-22T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "021f4ee1dd0457d92b"
     },
     {
       "department": "建筑署",
@@ -36,30 +56,30 @@
         "directory_14"
       ],
       "review_note": "",
-      "verified_at": "2026-12-16T02:17:47+08:00",
+      "verified_at": "2026-12-16T18:58:51+08:00",
       "closing_at": "2026-12-18T12:00:00+08:00",
       "status": "正在招标",
       "id": "717939e8526fe635e1"
     },
     {
       "department": "建筑署",
-      "title": "九龙黄大仙摩士公园(三号公园)4号足球场翻修工程",
+      "title": "九龙九龙城九龙仔公园人造草地十一人足球场暨榄球场(一号)翻修工程",
       "kind": "tender",
-      "reference_no": "RF P801",
-      "closing_date": "2026-12-11",
-      "closing_text": "2026/12/11 12:00",
+      "reference_no": "RF S801",
+      "closing_date": "2027-01-15",
+      "closing_text": "2027/01/15 12:00",
       "forecast_date": "",
-      "publish_date": "2026-11-13",
-      "source_url": "https://www.archsd.gov.hk/tc/tenders-notices/works/tender-notices-not-published-in-government-gazette/RF P801.html",
+      "publish_date": "2026-12-18",
+      "source_url": "https://www.archsd.gov.hk/tc/tenders-notices/works/tender-notices-not-published-in-government-gazette/RF S801.html",
       "document_url": "",
       "source_ids": [
         "directory_14"
       ],
       "review_note": "",
-      "verified_at": "2026-12-16T02:17:47+08:00",
-      "closing_at": "2026-12-11T12:00:00+08:00",
-      "status": "已截标",
-      "id": "8c020658bff7078010"
+      "verified_at": "2026-12-16T18:58:51+08:00",
+      "closing_at": "2027-01-15T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "b47d1d3b02a92b8018"
     },
     {
       "department": "建筑署",
@@ -76,7 +96,7 @@
         "directory_14"
       ],
       "review_note": "",
-      "verified_at": "2026-12-16T02:17:47+08:00",
+      "verified_at": "2026-12-16T18:58:51+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "ce8be5c0a5d4fb5916"
@@ -96,7 +116,7 @@
         "directory_14"
       ],
       "review_note": "",
-      "verified_at": "2026-12-16T02:17:47+08:00",
+      "verified_at": "2026-12-16T18:58:51+08:00",
       "closing_at": "2026-11-27T12:00:00+08:00",
       "status": "已截标",
       "id": "8694836490996d95dc"
@@ -116,7 +136,7 @@
         "directory_14"
       ],
       "review_note": "",
-      "verified_at": "2026-12-16T02:17:47+08:00",
+      "verified_at": "2026-12-16T18:58:51+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "54f241e5cb24a53fbf"
