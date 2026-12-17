@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:58:51+08:00",
+  "updated_at": "2026-12-17T12:39:12+08:00",
   "departments": [
     {
       "department": "亚洲国际博览馆",
@@ -885,7 +885,7 @@
       "department": "教育局",
       "issues": [
         "存在连接失败、待解析或部分解析来源",
-        "3项尚未核实截标日期或当前状态"
+        "2项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 1,
       "forecast_sources": 1,
@@ -897,7 +897,7 @@
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
-        "review": 1,
+        "review": 2,
         "exclude": 5
       },
       "unresolved_sources": [
@@ -1217,7 +1217,7 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 10,
+      "open": 6,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -1329,7 +1329,7 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 2,
+      "open": 1,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -1490,12 +1490,13 @@
       "department": "选举事务处",
       "issues": [
         "未登记独立预报入口，仅能依赖中央采购预报覆盖",
+        "存在连接失败、待解析或部分解析来源",
         "1项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
-        "parsed": 1
+        "partial": 1
       },
       "open": 0,
       "related_open": 0,
@@ -1503,7 +1504,13 @@
       "scope_counts": {
         "exclude": 1
       },
-      "unresolved_sources": []
+      "unresolved_sources": [
+        {
+          "id": "directory_62",
+          "url": "https://www.reo.gov.hk/tc/service-desk/tender.html",
+          "status": "partial"
+        }
+      ]
     },
     {
       "department": "通讯事务管理局办公室",

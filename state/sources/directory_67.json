@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T18:58:51+08:00",
+  "checked_at": "2026-12-17T12:39:12+08:00",
   "items": [
     {
       "department": "教育局",
@@ -16,7 +16,7 @@
         "directory_67"
       ],
       "review_note": "",
-      "verified_at": "2026-12-16T18:58:51+08:00",
+      "verified_at": "2026-12-17T12:39:12+08:00",
       "document_verified": true,
       "status": "状态待核实",
       "title_aliases": [
@@ -32,61 +32,32 @@
     },
     {
       "department": "教育局",
-      "title": "为教育局辖下官立学校提供窗户清洁服务，合约为期36个月",
+      "title": "为「促进实践社群以优化小班教学」支援计划提供服务，所有服务及可交付成果须在2029年9月30日或之前完成",
       "kind": "tender",
-      "reference_no": "EDB/ADMS/ WCS/ 20 26",
+      "reference_no": "EDB 1170 -2005 -8030 -9025 -00010 -0001",
       "closing_date": "",
-      "closing_text": "和时间 : 202 6 年 12 月 17 日正午 12 时 (香港时间 ) 逾期的投标概不受理。 查询 : 香港湾仔皇后大道东 213 号胡忠大厦 16 楼 1607 室教育局行政分部行政支援小组 ",
+      "closing_text": "和时间 : 202 7 年 1 月 28 日正午 12 时 (香港时间 ) 逾期的投标概不受理。 查询 : 香港湾仔皇后大道东 213 号胡忠大厦 11 楼 1138 室教育局教育统筹委员会及策划分部",
       "forecast_date": "",
       "publish_date": "",
-      "source_url": "https://www.edb.gov.hk/attachment/tc/public-admin/tender-notices/tender-notice/SchoolCS2026_TC.pdf",
-      "document_url": "https://www.edb.gov.hk/attachment/tc/public-admin/tender-notices/tender-notice/SchoolCS2026_TC.pdf",
+      "source_url": "https://www.edb.gov.hk/attachment/tc/public-admin/tender-notices/tender-notice/COP2729_TC.pdf",
+      "document_url": "https://www.edb.gov.hk/attachment/tc/public-admin/tender-notices/tender-notice/COP2729_TC.pdf",
       "source_ids": [
         "directory_67"
       ],
       "review_note": "",
-      "verified_at": "2026-12-16T18:58:51+08:00",
+      "verified_at": "2026-12-17T12:39:12+08:00",
       "document_verified": true,
       "status": "状态待核实",
       "title_aliases": [
-        "为教育局辖下官立学校提供窗户清洁服务，合约为期36个月"
+        "为「促进实践社群以优化小班教学」支援计划提供服务，所有服务及可交付成果须在2029年9月30日或之前完成"
       ],
       "closing_at": "",
-      "title_zh": "为教育局辖下官立学校提供窗户清洁服务，合约为期36个月",
+      "title_zh": "为「促进实践社群以优化小班教学」支援计划提供服务，所有服务及可交付成果须在2029年9月30日或之前完成",
       "eligibility_note": "",
       "eligibility_summary": "",
       "procurement_type": "",
       "notes": "",
-      "id": "7f1908a5ff9af83cc5"
-    },
-    {
-      "department": "教育局",
-      "title": "为教育局辖下办公室提供清洁服务，合约为期36个月",
-      "kind": "tender",
-      "reference_no": "EDB/ADMS/C S/ 20 26",
-      "closing_date": "",
-      "closing_text": "和时间 : 202 6 年 12 月 17 日正午 12 时 (香港时间 ) 逾期的投标概不受理。 查询 : 香港湾仔皇后大道东 213 号胡忠大厦 16 楼 1607 室教育局行政分部行政支援小组 ",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.edb.gov.hk/attachment/tc/public-admin/tender-notices/tender-notice/OfficeCS2026_TC.pdf",
-      "document_url": "https://www.edb.gov.hk/attachment/tc/public-admin/tender-notices/tender-notice/OfficeCS2026_TC.pdf",
-      "source_ids": [
-        "directory_67"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-16T18:58:51+08:00",
-      "document_verified": true,
-      "status": "状态待核实",
-      "title_aliases": [
-        "为教育局辖下办公室提供清洁服务，合约为期36个月"
-      ],
-      "closing_at": "",
-      "title_zh": "为教育局辖下办公室提供清洁服务，合约为期36个月",
-      "eligibility_note": "",
-      "eligibility_summary": "",
-      "procurement_type": "",
-      "notes": "",
-      "id": "c7ce772e20fe45e4d8"
+      "id": "dbe8209b788c736c68"
     },
     {
       "department": "教育局",
@@ -103,7 +74,7 @@
         "directory_67"
       ],
       "review_note": "",
-      "verified_at": "2026-12-16T18:58:51+08:00",
+      "verified_at": "2026-12-17T12:39:12+08:00",
       "document_verified": true,
       "closing_at": "2026-12-31T12:00:00+08:00",
       "status": "正在招标",
