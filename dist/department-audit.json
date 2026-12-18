@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:39:12+08:00",
+  "updated_at": "2026-12-18T11:55:22+08:00",
   "departments": [
     {
       "department": "亚洲国际博览馆",
@@ -173,27 +173,21 @@
     {
       "department": "劳工处",
       "issues": [
-        "未登记独立预报入口，仅能依赖中央采购预报覆盖",
-        "存在连接失败、待解析或部分解析来源"
+        "未登记独立预报入口，仅能依赖中央采购预报覆盖"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
-        "unparsed": 1
+        "parsed": 1
       },
-      "open": 0,
+      "open": 1,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
-        "exclude": 2
+        "exclude": 2,
+        "review": 1
       },
-      "unresolved_sources": [
-        {
-          "id": "directory_37",
-          "url": "https://www.labour.gov.hk/tc/tender/content.htm",
-          "status": "unparsed"
-        }
-      ]
+      "unresolved_sources": []
     },
     {
       "department": "医务卫生局",
@@ -242,12 +236,12 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 1,
+      "open": 2,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
         "exclude": 24,
-        "review": 2
+        "review": 3
       },
       "unresolved_sources": []
     },
@@ -286,20 +280,20 @@
       "issues": [
         "未登记独立预报入口，仅能依赖中央采购预报覆盖",
         "存在连接失败、待解析或部分解析来源",
-        "4项尚未核实截标日期或当前状态"
+        "5项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
         "partial": 1
       },
-      "open": 0,
+      "open": 1,
       "related_open": 0,
       "related_forecast": 3,
       "scope_counts": {
         "include": 4,
         "exclude": 6,
-        "review": 1
+        "review": 3
       },
       "unresolved_sources": [
         {
@@ -348,13 +342,13 @@
         "parsed": 4,
         "empty": 1
       },
-      "open": 7,
-      "related_open": 0,
+      "open": 9,
+      "related_open": 1,
       "related_forecast": 2,
       "scope_counts": {
-        "exclude": 37,
-        "include": 3,
-        "review": 9
+        "exclude": 36,
+        "include": 4,
+        "review": 10
       },
       "unresolved_sources": []
     },
@@ -486,12 +480,15 @@
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
-        "empty": 1
+        "parsed": 1
       },
-      "open": 0,
-      "related_open": 0,
+      "open": 2,
+      "related_open": 1,
       "related_forecast": 0,
-      "scope_counts": {},
+      "scope_counts": {
+        "review": 1,
+        "include": 1
+      },
       "unresolved_sources": []
     },
     {
@@ -545,12 +542,12 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 11,
+      "open": 13,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
-        "review": 7,
-        "exclude": 10
+        "review": 8,
+        "exclude": 11
       },
       "unresolved_sources": []
     },
@@ -827,12 +824,12 @@
       "source_status": {
         "unparsed": 1
       },
-      "open": 4,
+      "open": 5,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
         "exclude": 3,
-        "review": 5
+        "review": 6
       },
       "unresolved_sources": [
         {
@@ -845,25 +842,20 @@
     {
       "department": "政府统计处",
       "issues": [
-        "未登记独立预报入口，仅能依赖中央采购预报覆盖",
-        "存在连接失败、待解析或部分解析来源"
+        "未登记独立预报入口，仅能依赖中央采购预报覆盖"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
-        "unparsed": 1
+        "parsed": 1
       },
-      "open": 0,
-      "related_open": 0,
+      "open": 1,
+      "related_open": 1,
       "related_forecast": 0,
-      "scope_counts": {},
-      "unresolved_sources": [
-        {
-          "id": "directory_35",
-          "url": "https://www.censtatd.gov.hk/tc/tender_information.html",
-          "status": "unparsed"
-        }
-      ]
+      "scope_counts": {
+        "include": 1
+      },
+      "unresolved_sources": []
     },
     {
       "department": "政府飞行服务队",
@@ -893,12 +885,12 @@
         "parsed": 1,
         "documents": 1
       },
-      "open": 1,
+      "open": 2,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
         "review": 2,
-        "exclude": 5
+        "exclude": 6
       },
       "unresolved_sources": [
         {
@@ -977,7 +969,7 @@
       "source_status": {
         "parsed": 3
       },
-      "open": 12,
+      "open": 13,
       "related_open": 8,
       "related_forecast": 8,
       "scope_counts": {
@@ -1009,15 +1001,14 @@
       "tender_sources": 1,
       "forecast_sources": 1,
       "source_status": {
-        "parsed": 1,
-        "empty": 1
+        "parsed": 2
       },
-      "open": 0,
+      "open": 3,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
-        "exclude": 7,
-        "review": 1
+        "exclude": 8,
+        "review": 3
       },
       "unresolved_sources": []
     },
@@ -1389,23 +1380,20 @@
       "tender_sources": 1,
       "forecast_sources": 1,
       "source_status": {
-        "unparsed": 2
+        "unparsed": 1,
+        "parsed": 1
       },
-      "open": 0,
+      "open": 1,
       "related_open": 0,
       "related_forecast": 1,
       "scope_counts": {
-        "include": 2
+        "include": 2,
+        "review": 1
       },
       "unresolved_sources": [
         {
           "id": "directory_107",
           "url": "https://www.pland.gov.hk/pland_tc/consultancies_and_tender/p_study/index.html",
-          "status": "unparsed"
-        },
-        {
-          "id": "directory_19",
-          "url": "https://www.pland.gov.hk/pland_tc/consultancies_and_tender/tender_notice/index.html",
           "status": "unparsed"
         }
       ]
@@ -1435,13 +1423,13 @@
         "parsed": 6,
         "empty": 1
       },
-      "open": 5,
+      "open": 7,
       "related_open": 1,
       "related_forecast": 0,
       "scope_counts": {
-        "exclude": 16,
+        "exclude": 15,
         "include": 9,
-        "review": 11
+        "review": 13
       },
       "unresolved_sources": []
     },
@@ -1477,12 +1465,13 @@
         "parsed": 2,
         "empty": 2
       },
-      "open": 1,
+      "open": 2,
       "related_open": 1,
       "related_forecast": 2,
       "scope_counts": {
         "include": 6,
-        "exclude": 2
+        "exclude": 2,
+        "review": 1
       },
       "unresolved_sources": []
     },
@@ -1583,11 +1572,11 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 15,
+      "open": 16,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
-        "review": 24
+        "review": 25
       },
       "unresolved_sources": []
     },
@@ -1599,12 +1588,13 @@
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
-        "empty": 1
+        "parsed": 1
       },
-      "open": 0,
+      "open": 1,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
+        "review": 1,
         "exclude": 1
       },
       "unresolved_sources": []
@@ -1618,7 +1608,7 @@
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
-        "failed": 1
+        "documents": 1
       },
       "open": 0,
       "related_open": 0,
@@ -1630,7 +1620,7 @@
         {
           "id": "directory_49",
           "url": "https://app4.rthk.hk/tender/",
-          "status": "failed"
+          "status": "documents"
         }
       ]
     },
@@ -1661,33 +1651,32 @@
       "department": "香港警务处",
       "issues": [
         "未登记独立预报入口，仅能依赖中央采购预报覆盖",
-        "1项尚未核实截标日期或当前状态"
+        "2项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
         "parsed": 1
       },
-      "open": 1,
+      "open": 2,
       "related_open": 0,
       "related_forecast": 1,
       "scope_counts": {
-        "exclude": 31,
+        "exclude": 32,
         "include": 1,
-        "review": 1
+        "review": 2
       },
       "unresolved_sources": []
     },
     {
       "department": "香港邮政",
       "issues": [
-        "未登记独立预报入口，仅能依赖中央采购预报覆盖",
-        "存在连接失败、待解析或部分解析来源"
+        "未登记独立预报入口，仅能依赖中央采购预报覆盖"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
-        "failed": 1
+        "empty": 1
       },
       "open": 0,
       "related_open": 0,
@@ -1695,33 +1684,35 @@
       "scope_counts": {
         "review": 1
       },
-      "unresolved_sources": [
-        {
-          "id": "directory_48",
-          "url": "https://www.hongkongpost.hk/tc/about_us/tender/notice/index.html",
-          "status": "failed"
-        }
-      ]
+      "unresolved_sources": []
     },
     {
       "department": "香港金融管理局",
       "issues": [
         "未登记独立预报入口，仅能依赖中央采购预报覆盖",
-        "15项尚未核实截标日期或当前状态"
+        "存在连接失败、待解析或部分解析来源",
+        "16项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 2,
       "forecast_sources": 0,
       "source_status": {
-        "parsed": 2
+        "unparsed": 1,
+        "parsed": 1
       },
       "open": 0,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
-        "review": 2,
+        "review": 3,
         "include": 13
       },
-      "unresolved_sources": []
+      "unresolved_sources": [
+        {
+          "id": "directory_86",
+          "url": "https://www.hkma.gov.hk/chi/about-the-hkma/tender-invitations.shtml",
+          "status": "unparsed"
+        }
+      ]
     }
   ],
   "note": "逐部门检查已登记来源、解析结果和当前状态；不等于每份招标文件已经人工逐页核实。中央平台不能代替部门来源补齐。"

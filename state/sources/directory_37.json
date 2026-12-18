@@ -1,25 +1,25 @@
 {
-  "checked_at": "2026-12-04T07:45:33+08:00",
+  "checked_at": "2026-12-18T11:55:22+08:00",
   "items": [
     {
       "department": "劳工处",
-      "title": "为「展翅青年就业计划」学员提供就业发展及支援服务",
+      "title": "为参加「大湾区青年就业计划」受聘青年提供支援服务附件1：招标文件附件2：相关表格的电子档案",
       "kind": "tender",
-      "reference_no": "LD PT 03/2026",
-      "closing_date": "2026-12-04",
-      "closing_text": "2026年12月4日（星期五） 中午12时",
+      "reference_no": "LD PT 02/2026",
+      "closing_date": "2027-01-14",
+      "closing_text": "2027年1月14日 (正午12时)",
       "forecast_date": "",
       "publish_date": "",
-      "source_url": "https://www.labour.gov.hk/tc/tender/tender_LDPT032026.htm",
-      "document_url": "",
+      "source_url": "https://www.labour.gov.hk/tc/tender/tender_LDPT022026.htm",
+      "document_url": "https://www.labour.gov.hk/common/public/gyed/GBA%20YES%20Tender%20(LD%20PT%2002-2026).pdf",
       "source_ids": [
         "directory_37"
       ],
       "review_note": "",
-      "verified_at": "2026-12-04T07:45:33+08:00",
-      "closing_at": "2026-12-04T12:00:00+08:00",
+      "verified_at": "2026-12-18T11:55:22+08:00",
+      "closing_at": "2027-01-14T12:00:00+08:00",
       "status": "正在招标",
-      "id": "2de9af20181a985d9c"
+      "id": "a679f97d04129d81dc"
     }
   ]
 }

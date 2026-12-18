@@ -1,4 +1,25 @@
 {
-  "checked_at": "2026-12-17T12:39:12+08:00",
-  "items": []
+  "checked_at": "2026-12-18T11:55:22+08:00",
+  "items": [
+    {
+      "department": "民政事务总署",
+      "title": "为北区民政事务处辖下处所提供清洁及防治虫鼠服务",
+      "kind": "tender",
+      "reference_no": "HADT032026",
+      "closing_date": "2027-02-01",
+      "closing_text": "2027年2月1日中午12时(香港时间)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.had.gov.hk/tc/other_information/tender_notices/general.htm",
+      "document_url": "",
+      "source_ids": [
+        "directory_30"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-18T11:55:22+08:00",
+      "closing_at": "2027-02-01T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "8c17768307f517c43e"
+    }
+  ]
 }

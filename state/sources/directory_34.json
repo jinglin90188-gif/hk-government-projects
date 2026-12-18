@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T12:39:12+08:00",
+  "checked_at": "2026-12-18T11:55:22+08:00",
   "items": [
     {
       "department": "卫生署",
@@ -16,7 +16,7 @@
         "directory_34"
       ],
       "review_note": "",
-      "verified_at": "2026-12-17T12:39:12+08:00",
+      "verified_at": "2026-12-18T11:55:22+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "title_aliases": [
@@ -28,6 +28,26 @@
       "procurement_type": "",
       "notes": "",
       "id": "106e0df1e6eafd5898"
+    },
+    {
+      "department": "卫生署",
+      "title": "为卫生署供应咳药水",
+      "kind": "tender",
+      "reference_no": "DHD051026",
+      "closing_date": "2027-02-03",
+      "closing_text": "2027年2月3日12时（香港时间）",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.dh.gov.hk/tc_chi/tender/tender_305.html",
+      "document_url": "",
+      "source_ids": [
+        "directory_34"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-18T11:55:22+08:00",
+      "closing_at": "2027-02-03T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "8cba0152cfabf0c69d"
     }
   ]
 }

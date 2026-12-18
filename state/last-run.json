@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-17T12:39:12+08:00",
+  "updated_at": "2026-12-18T11:55:22+08:00",
   "stats": {
-    "records": 622,
-    "open": 92,
-    "forecast": 282,
+    "records": 645,
+    "open": 115,
+    "forecast": 279,
     "departments": 83,
     "sources": 125,
     "source_status": {
-      "parsed": 50,
-      "unparsed": 24,
-      "documents": 9,
-      "empty": 37,
-      "failed": 3,
-      "partial": 2
+      "parsed": 55,
+      "unparsed": 22,
+      "documents": 10,
+      "empty": 35,
+      "partial": 2,
+      "failed": 1
     }
   },
   "health": {
@@ -20,32 +20,51 @@
     "publish_allowed": true,
     "errors": [],
     "warnings": [
-      "38个来源需继续核对；来源明细已列出"
+      "35个来源需继续核对；来源明细已列出"
     ],
-    "sources_needing_review": 38,
+    "sources_needing_review": 35,
     "core_sources_ok": 3,
-    "checked_at": "2026-12-17T12:39:12+08:00"
+    "checked_at": "2026-12-18T11:55:22+08:00"
   },
   "changes": {
     "baseline": false,
-    "compared_with": "2026-12-16T18:58:51+08:00",
-    "new_count": 1,
-    "updated_count": 9,
-    "unchanged_count": 612,
+    "compared_with": "2026-12-17T12:39:12+08:00",
+    "new_count": 22,
+    "updated_count": 7,
+    "unchanged_count": 616,
     "no_longer_seen_count": 0,
     "new_ids": [
-      "dbe8209b788c736c68"
+      "a679f97d04129d81dc",
+      "8cba0152cfabf0c69d",
+      "d3ef45d7727f7047aa",
+      "9d74510984379d981f",
+      "54772adfbaca964595",
+      "2f1383022226a8a6f1",
+      "d09210d70dfeb8eef4",
+      "9c49cfd1992620c37c",
+      "db4b080e3b01ba3f2f",
+      "f882342803f2ce90ba",
+      "660307927fcbceed62",
+      "f43438e6ef988ae1dc",
+      "c2fa2279a1f8357848",
+      "8c17768307f517c43e",
+      "d087e095ded2eb9d43",
+      "79ade78bb12be5ffd5",
+      "8e5633fb4c457d1858",
+      "ff462456f738c630b0",
+      "62b70661382d5ef8b0",
+      "1e836e7c87f526844a",
+      "527f45aeb211877638",
+      "93e7191ffdef762d75"
     ],
     "updated_ids": [
-      "6c2cca699dbbf68eb8",
-      "aec5a58a6267476c74",
-      "bd96296420ba98159e",
-      "03269253a8d171ba1c",
-      "fc95f44395759fef52",
-      "811050d3c4e2152cca",
-      "7f1908a5ff9af83cc5",
-      "c7ce772e20fe45e4d8",
-      "587fa409c7f74cc36b"
+      "e4c77b9b6fb4c4d109",
+      "5dc498fabdd2da7407",
+      "76ff403001cad20937",
+      "311eb305dd2d39e962",
+      "7f068a941a6faf97be",
+      "68803d5cb7f6b54048",
+      "b845a1569452826bcb"
     ],
     "no_longer_seen_ids": []
   }

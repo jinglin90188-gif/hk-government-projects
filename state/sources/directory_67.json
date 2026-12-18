@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T12:39:12+08:00",
+  "checked_at": "2026-12-18T11:55:22+08:00",
   "items": [
     {
       "department": "教育局",
@@ -16,7 +16,7 @@
         "directory_67"
       ],
       "review_note": "",
-      "verified_at": "2026-12-17T12:39:12+08:00",
+      "verified_at": "2026-12-18T11:55:22+08:00",
       "document_verified": true,
       "status": "状态待核实",
       "title_aliases": [
@@ -45,7 +45,7 @@
         "directory_67"
       ],
       "review_note": "",
-      "verified_at": "2026-12-17T12:39:12+08:00",
+      "verified_at": "2026-12-18T11:55:22+08:00",
       "document_verified": true,
       "status": "状态待核实",
       "title_aliases": [
@@ -74,7 +74,7 @@
         "directory_67"
       ],
       "review_note": "",
-      "verified_at": "2026-12-17T12:39:12+08:00",
+      "verified_at": "2026-12-18T11:55:22+08:00",
       "document_verified": true,
       "closing_at": "2026-12-31T12:00:00+08:00",
       "status": "正在招标",
@@ -87,6 +87,35 @@
       "procurement_type": "",
       "notes": "",
       "id": "bf1b2e9723ba829fe2"
+    },
+    {
+      "department": "教育局",
+      "title": "为圣士提反女子中学及中华基督教会协和小学的新升降机塔建桩柱地基及准备工程 (合约编号PI SM011)",
+      "kind": "tender",
+      "reference_no": "PI SM011",
+      "closing_date": "2027-01-29",
+      "closing_text": "及时间 ： 2027年 1月 29日星期五中午 12时递交标书 ： 投标者必须填具一式两份的投标表格，将填妥的投标表格放置信封内密封，并在信封面清楚注明招标编号、投标项目 （但不得有任何记认，使人可识",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.edb.gov.hk/attachment/tc/public-admin/tender-notices/works/02_EDB_Website_PISM011%20(Chi).pdf",
+      "document_url": "https://www.edb.gov.hk/attachment/tc/public-admin/tender-notices/works/02_EDB_Website_PISM011%20(Chi).pdf",
+      "source_ids": [
+        "directory_67"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-18T11:55:22+08:00",
+      "document_verified": true,
+      "closing_at": "2027-01-29T12:00:00+08:00",
+      "status": "正在招标",
+      "title_aliases": [
+        "为圣士提反女子中学及中华基督教会协和小学的新升降机塔建桩柱地基及准备工程 (合约编号PI SM011)"
+      ],
+      "title_zh": "为圣士提反女子中学及中华基督教会协和小学的新升降机塔建桩柱地基及准备工程 (合约编号PI SM011)",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "notes": "",
+      "id": "f43438e6ef988ae1dc"
     }
   ]
 }

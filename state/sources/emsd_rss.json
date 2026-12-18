@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T12:39:12+08:00",
+  "checked_at": "2026-12-18T11:55:22+08:00",
   "items": [
     {
       "department": "机电工程署",
@@ -16,30 +16,10 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-17T12:39:12+08:00",
+      "verified_at": "2026-12-18T11:55:22+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "55a6e0388331eb52a7"
-    },
-    {
-      "department": "机电工程署",
-      "title": "为香港特别行政区政府各场地内的自动梯装置提供为期三年的全面保养及维修服务(KO27)",
-      "kind": "tender",
-      "reference_no": "1335EM26T",
-      "closing_date": "2026-12-18",
-      "closing_text": "/时间 2026年12月18日（星期五）中午12时。 递交投标书地点投标者必须透过电子投标系统（工程合约）递交电子投标书。逾期递交的投标书，概不受理。 除了递交电子投标书外，投标者也可以选择同时以印本形式递交投标书。递交",
-      "forecast_date": "",
-      "publish_date": "2026-11-02",
-      "source_url": "https://www.emsd.gov.hk/tc/tenders_contracts_and_consultancies/tender_notices/tender_notices/index_id_6607.html",
-      "document_url": "",
-      "source_ids": [
-        "emsd_rss"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-17T12:39:12+08:00",
-      "closing_at": "2026-12-18T12:00:00+08:00",
-      "status": "正在招标",
-      "id": "5dc498fabdd2da7407"
     },
     {
       "department": "机电工程署",
@@ -56,7 +36,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-17T12:39:12+08:00",
+      "verified_at": "2026-12-18T11:55:22+08:00",
       "closing_at": "2027-01-22T12:00:00+08:00",
       "status": "正在招标",
       "id": "60f46f2488c9560652"
@@ -76,7 +56,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-17T12:39:12+08:00",
+      "verified_at": "2026-12-18T11:55:22+08:00",
       "closing_at": "2027-02-19T12:00:00+08:00",
       "status": "正在招标",
       "id": "768e60b7fedf55eaae"
@@ -96,50 +76,29 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-17T12:39:12+08:00",
+      "verified_at": "2026-12-18T11:55:22+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "70e882efb9e1c58ea4"
     },
     {
       "department": "机电工程署",
-      "title": "采用机电装备合成法（MiMEP）及建筑信息模拟技术为博爱医院更换水冷式冷水机组及相关设施",
+      "title": "为香港岛多个市政场地更换空调装置工程。",
       "kind": "tender",
-      "reference_no": "1490EM26W",
-      "closing_date": "2026-12-18",
-      "closing_text": "/时间 2026年12月18日（星期五）中午12时递交投标书地点投标者必须在一式两份封密的投标表格信封面注明招标编号、投标项目(但不得有任何记认，使人认出投标者的身分)及「工务投标委员会主席收」。投标者必须把投标书放入香",
+      "reference_no": "1661EM26W",
+      "closing_date": "",
+      "closing_text": "/时间 2027年1月22日（星期五）中午12时。 递交投标书地点投标者必须在一式两份封密的投标表格信封面注明招标编号、投标项目(但不得有任何记认，使人认出投标者的身分)及「工务投标委员会主席收」。投标者必须把投标书放入",
       "forecast_date": "",
-      "publish_date": "2026-11-15",
-      "source_url": "https://www.emsd.gov.hk/tc/tenders_contracts_and_consultancies/tender_notices/tender_notices/index_id_6609.html",
+      "publish_date": "2026-12-10",
+      "source_url": "https://www.emsd.gov.hk/tc/tenders_contracts_and_consultancies/tender_notices/tender_notices/index_id_6620.html",
       "document_url": "",
       "source_ids": [
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-17T12:39:12+08:00",
-      "closing_at": "2026-12-18T12:00:00+08:00",
-      "status": "正在招标",
-      "id": "76ff403001cad20937"
-    },
-    {
-      "department": "机电工程署",
-      "title": "为渠务署各污水处理厂和其外站的电子及控制系统提供为期三年的保养服务。",
-      "kind": "tender",
-      "reference_no": "1610EM26T",
-      "closing_date": "2026-12-18",
-      "closing_text": "/时间 2026年12月18日(星期五)中午12时。 递交投标书地点投标者必须透过电子投标系统（工程合约）递交电子投标书。逾期递交的投标书，概不受理。 除了递交电子投标书外，投标者也可以选择同时以印本形式递交投标书。递交",
-      "forecast_date": "",
-      "publish_date": "2026-10-25",
-      "source_url": "https://www.emsd.gov.hk/tc/tenders_contracts_and_consultancies/tender_notices/tender_notices/index_id_6600.html",
-      "document_url": "",
-      "source_ids": [
-        "emsd_rss"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-17T12:39:12+08:00",
-      "closing_at": "2026-12-18T12:00:00+08:00",
-      "status": "正在招标",
-      "id": "311eb305dd2d39e962"
+      "verified_at": "2026-12-18T11:55:22+08:00",
+      "status": "状态待核实",
+      "id": "7f068a941a6faf97be"
     },
     {
       "department": "机电工程署",
@@ -156,7 +115,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-17T12:39:12+08:00",
+      "verified_at": "2026-12-18T11:55:22+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "15eed51c98f848c812"
@@ -176,7 +135,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-17T12:39:12+08:00",
+      "verified_at": "2026-12-18T11:55:22+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "021c54a905602d9199"
@@ -196,7 +155,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-17T12:39:12+08:00",
+      "verified_at": "2026-12-18T11:55:22+08:00",
       "closing_at": "2026-12-15T09:00:00+08:00",
       "status": "已截标",
       "id": "852edda54570d364f5"
@@ -216,7 +175,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-17T12:39:12+08:00",
+      "verified_at": "2026-12-18T11:55:22+08:00",
       "closing_at": "2027-01-07T12:00:00+08:00",
       "status": "正在招标",
       "id": "ecca2bccc0d3f5772c"
@@ -236,7 +195,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-17T12:39:12+08:00",
+      "verified_at": "2026-12-18T11:55:22+08:00",
       "closing_at": "2027-01-14T12:00:00+08:00",
       "status": "正在招标",
       "id": "2e27dcf97a571ad91d"

@@ -1,4 +1,25 @@
 {
-  "checked_at": "2026-12-17T12:39:12+08:00",
-  "items": []
+  "checked_at": "2026-12-18T11:55:22+08:00",
+  "items": [
+    {
+      "department": "差饷物业估价署",
+      "title": "于《数据中心服务常备承办协议二》下为差饷物业估价署的物业资讯网提供数据中心服务",
+      "kind": "tender",
+      "reference_no": "RV(T)003/20",
+      "closing_date": "2027-01-15",
+      "closing_text": "2027年1月15日正午12时正",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.rvd.gov.hk/tc/tender_notices/index.html",
+      "document_url": "",
+      "source_ids": [
+        "directory_58"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-18T11:55:22+08:00",
+      "closing_at": "2027-01-15T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "d09210d70dfeb8eef4"
+    }
+  ]
 }
