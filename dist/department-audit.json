@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:55:22+08:00",
+  "updated_at": "2026-12-19T11:51:33+08:00",
   "departments": [
     {
       "department": "亚洲国际博览馆",
@@ -342,13 +342,13 @@
         "parsed": 4,
         "empty": 1
       },
-      "open": 9,
+      "open": 8,
       "related_open": 1,
       "related_forecast": 2,
       "scope_counts": {
-        "exclude": 36,
+        "exclude": 37,
         "include": 4,
-        "review": 10
+        "review": 11
       },
       "unresolved_sources": []
     },
@@ -542,7 +542,7 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 13,
+      "open": 12,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -586,7 +586,7 @@
       "source_status": {
         "parsed": 4
       },
-      "open": 6,
+      "open": 5,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -824,7 +824,7 @@
       "source_status": {
         "unparsed": 1
       },
-      "open": 5,
+      "open": 4,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -970,12 +970,12 @@
         "parsed": 3
       },
       "open": 13,
-      "related_open": 8,
+      "related_open": 7,
       "related_forecast": 8,
       "scope_counts": {
-        "exclude": 78,
+        "exclude": 76,
         "include": 22,
-        "review": 28
+        "review": 30
       },
       "unresolved_sources": []
     },
@@ -1318,9 +1318,9 @@
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
-        "parsed": 1
+        "empty": 1
       },
-      "open": 1,
+      "open": 0,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -1423,7 +1423,7 @@
         "parsed": 6,
         "empty": 1
       },
-      "open": 7,
+      "open": 5,
       "related_open": 1,
       "related_forecast": 0,
       "scope_counts": {
@@ -1519,9 +1519,7 @@
     },
     {
       "department": "食物环境卫生署",
-      "issues": [
-        "1项尚未核实截标日期或当前状态"
-      ],
+      "issues": [],
       "tender_sources": 1,
       "forecast_sources": 1,
       "source_status": {

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T11:55:22+08:00",
+  "checked_at": "2026-12-19T11:51:33+08:00",
   "items": [
     {
       "department": "机电工程署",
@@ -16,7 +16,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-18T11:55:22+08:00",
+      "verified_at": "2026-12-19T11:51:33+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "55a6e0388331eb52a7"
@@ -36,7 +36,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-18T11:55:22+08:00",
+      "verified_at": "2026-12-19T11:51:33+08:00",
       "closing_at": "2027-01-22T12:00:00+08:00",
       "status": "正在招标",
       "id": "60f46f2488c9560652"
@@ -56,7 +56,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-18T11:55:22+08:00",
+      "verified_at": "2026-12-19T11:51:33+08:00",
       "closing_at": "2027-02-19T12:00:00+08:00",
       "status": "正在招标",
       "id": "768e60b7fedf55eaae"
@@ -76,7 +76,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-18T11:55:22+08:00",
+      "verified_at": "2026-12-19T11:51:33+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "70e882efb9e1c58ea4"
@@ -96,7 +96,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-18T11:55:22+08:00",
+      "verified_at": "2026-12-19T11:51:33+08:00",
       "status": "状态待核实",
       "id": "7f068a941a6faf97be"
     },
@@ -115,10 +115,50 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-18T11:55:22+08:00",
+      "verified_at": "2026-12-19T11:51:33+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "15eed51c98f848c812"
+    },
+    {
+      "department": "机电工程署",
+      "title": "为位于新界西区各医疗场所的屋宇设备进行安装、更换和改善工程",
+      "kind": "tender",
+      "reference_no": "1808EM26T",
+      "closing_date": "2027-01-29",
+      "closing_text": "/时间 2027 年 1 月 29 日 ( 星期五 ) 中午 12 时递交投标书地点投标者必须透过电子投标系统（工程合约）递交电子投标书。逾期递交的投标书，概不受理。 除了递交电子投标书外，投标者也可以选择同时以印本形式",
+      "forecast_date": "",
+      "publish_date": "2026-12-18",
+      "source_url": "https://www.emsd.gov.hk/tc/tenders_contracts_and_consultancies/tender_notices/tender_notices/index_id_6618.html",
+      "document_url": "",
+      "source_ids": [
+        "emsd_rss"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-19T11:51:33+08:00",
+      "closing_at": "2027-01-29T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "31035f3c0ae01b3b4d"
+    },
+    {
+      "department": "机电工程署",
+      "title": "为赤𫚭角及大屿山多个场地的电机、机械、空调及其他装置提供保养服务，合约为期三年。",
+      "kind": "tender",
+      "reference_no": "1870EM26T",
+      "closing_date": "2027-01-29",
+      "closing_text": "/时间 2027年1月29日星期五中午12时递交投标书地点投标者必须透过电子投标系统（工程合约）递交电子投标书。逾期递交的投标书，概不受理。 除了递交电子投标书外，投标者也可以选择同时以印本形式递交投标书。递交印本形式的",
+      "forecast_date": "",
+      "publish_date": "2026-12-13",
+      "source_url": "https://www.emsd.gov.hk/tc/tenders_contracts_and_consultancies/tender_notices/tender_notices/index_id_6621.html",
+      "document_url": "",
+      "source_ids": [
+        "emsd_rss"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-19T11:51:33+08:00",
+      "closing_at": "2027-01-29T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "739a238e5e8b6314a6"
     },
     {
       "department": "机电工程署",
@@ -135,7 +175,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-18T11:55:22+08:00",
+      "verified_at": "2026-12-19T11:51:33+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "021c54a905602d9199"
@@ -155,7 +195,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-18T11:55:22+08:00",
+      "verified_at": "2026-12-19T11:51:33+08:00",
       "closing_at": "2026-12-15T09:00:00+08:00",
       "status": "已截标",
       "id": "852edda54570d364f5"
@@ -175,7 +215,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-18T11:55:22+08:00",
+      "verified_at": "2026-12-19T11:51:33+08:00",
       "closing_at": "2027-01-07T12:00:00+08:00",
       "status": "正在招标",
       "id": "ecca2bccc0d3f5772c"
@@ -195,7 +235,7 @@
         "emsd_rss"
       ],
       "review_note": "",
-      "verified_at": "2026-12-18T11:55:22+08:00",
+      "verified_at": "2026-12-19T11:51:33+08:00",
       "closing_at": "2027-01-14T12:00:00+08:00",
       "status": "正在招标",
       "id": "2e27dcf97a571ad91d"

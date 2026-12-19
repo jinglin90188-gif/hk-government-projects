@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-18T11:55:22+08:00",
+  "updated_at": "2026-12-19T11:51:33+08:00",
   "stats": {
-    "records": 645,
-    "open": 115,
-    "forecast": 279,
+    "records": 647,
+    "open": 108,
+    "forecast": 277,
     "departments": 83,
     "sources": 125,
     "source_status": {
-      "parsed": 55,
+      "parsed": 54,
       "unparsed": 22,
       "documents": 10,
-      "empty": 35,
+      "empty": 36,
       "partial": 2,
       "failed": 1
     }
@@ -24,47 +24,37 @@
     ],
     "sources_needing_review": 35,
     "core_sources_ok": 3,
-    "checked_at": "2026-12-18T11:55:22+08:00"
+    "checked_at": "2026-12-19T11:51:33+08:00"
   },
   "changes": {
     "baseline": false,
-    "compared_with": "2026-12-17T12:39:12+08:00",
-    "new_count": 22,
-    "updated_count": 7,
-    "unchanged_count": 616,
+    "compared_with": "2026-12-18T11:55:22+08:00",
+    "new_count": 2,
+    "updated_count": 17,
+    "unchanged_count": 628,
     "no_longer_seen_count": 0,
     "new_ids": [
-      "a679f97d04129d81dc",
-      "8cba0152cfabf0c69d",
-      "d3ef45d7727f7047aa",
-      "9d74510984379d981f",
-      "54772adfbaca964595",
-      "2f1383022226a8a6f1",
-      "d09210d70dfeb8eef4",
-      "9c49cfd1992620c37c",
-      "db4b080e3b01ba3f2f",
-      "f882342803f2ce90ba",
-      "660307927fcbceed62",
-      "f43438e6ef988ae1dc",
-      "c2fa2279a1f8357848",
-      "8c17768307f517c43e",
-      "d087e095ded2eb9d43",
-      "79ade78bb12be5ffd5",
-      "8e5633fb4c457d1858",
-      "ff462456f738c630b0",
-      "62b70661382d5ef8b0",
-      "1e836e7c87f526844a",
-      "527f45aeb211877638",
-      "93e7191ffdef762d75"
+      "7eb23c71e9f7d2b700",
+      "83b2d99ba57be0b0a1"
     ],
     "updated_ids": [
-      "e4c77b9b6fb4c4d109",
+      "32c3e1871da7664b89",
+      "717939e8526fe635e1",
       "5dc498fabdd2da7407",
+      "d9eb77821c617e3f0f",
       "76ff403001cad20937",
       "311eb305dd2d39e962",
-      "7f068a941a6faf97be",
-      "68803d5cb7f6b54048",
-      "b845a1569452826bcb"
+      "31035f3c0ae01b3b4d",
+      "739a238e5e8b6314a6",
+      "e57be12d04769cb073",
+      "c7c83dc6e2e612c03f",
+      "b97f0b44c74c419431",
+      "9134834360b79b66b9",
+      "bfcc809601f4928cc4",
+      "00588b815fd4f31df8",
+      "d8342ac11d5598d9de",
+      "fc95f44395759fef52",
+      "832ceda992d3d7f71c"
     ],
     "no_longer_seen_ids": []
   }
