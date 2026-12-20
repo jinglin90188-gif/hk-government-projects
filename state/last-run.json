@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:51:33+08:00",
+  "updated_at": "2026-12-20T11:39:06+08:00",
   "stats": {
     "records": 647,
     "open": 108,
@@ -9,10 +9,10 @@
     "source_status": {
       "parsed": 54,
       "unparsed": 22,
-      "documents": 10,
-      "empty": 36,
-      "partial": 2,
-      "failed": 1
+      "documents": 9,
+      "empty": 35,
+      "failed": 3,
+      "partial": 2
     }
   },
   "health": {
@@ -20,42 +20,21 @@
     "publish_allowed": true,
     "errors": [],
     "warnings": [
-      "35个来源需继续核对；来源明细已列出"
+      "36个来源需继续核对；来源明细已列出"
     ],
-    "sources_needing_review": 35,
+    "sources_needing_review": 36,
     "core_sources_ok": 3,
-    "checked_at": "2026-12-19T11:51:33+08:00"
+    "checked_at": "2026-12-20T11:39:06+08:00"
   },
   "changes": {
     "baseline": false,
-    "compared_with": "2026-12-18T11:55:22+08:00",
-    "new_count": 2,
-    "updated_count": 17,
-    "unchanged_count": 628,
+    "compared_with": "2026-12-19T11:51:33+08:00",
+    "new_count": 0,
+    "updated_count": 0,
+    "unchanged_count": 647,
     "no_longer_seen_count": 0,
-    "new_ids": [
-      "7eb23c71e9f7d2b700",
-      "83b2d99ba57be0b0a1"
-    ],
-    "updated_ids": [
-      "32c3e1871da7664b89",
-      "717939e8526fe635e1",
-      "5dc498fabdd2da7407",
-      "d9eb77821c617e3f0f",
-      "76ff403001cad20937",
-      "311eb305dd2d39e962",
-      "31035f3c0ae01b3b4d",
-      "739a238e5e8b6314a6",
-      "e57be12d04769cb073",
-      "c7c83dc6e2e612c03f",
-      "b97f0b44c74c419431",
-      "9134834360b79b66b9",
-      "bfcc809601f4928cc4",
-      "00588b815fd4f31df8",
-      "d8342ac11d5598d9de",
-      "fc95f44395759fef52",
-      "832ceda992d3d7f71c"
-    ],
+    "new_ids": [],
+    "updated_ids": [],
     "no_longer_seen_ids": []
   }
 }
