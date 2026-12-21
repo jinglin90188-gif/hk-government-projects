@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:39:06+08:00",
+  "updated_at": "2026-12-21T08:32:54+08:00",
   "departments": [
     {
       "department": "亚洲国际博览馆",
@@ -542,11 +542,11 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 12,
+      "open": 13,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
-        "review": 8,
+        "review": 9,
         "exclude": 11
       },
       "unresolved_sources": []

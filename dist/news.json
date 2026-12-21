@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T20:59:26.219082+08:00",
-  "last_attempt_at": "2026-12-20T20:59:26.219082+08:00",
-  "date": "2026-12-20",
+  "updated_at": "2026-12-21T08:33:50.772709+08:00",
+  "last_attempt_at": "2026-12-21T08:33:50.772709+08:00",
+  "date": "2026-12-21",
   "status": "ok",
   "sources": [
     {
@@ -9,7 +9,7 @@
       "name": "香港政府新闻公报",
       "type": "rss",
       "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
-      "checked_at": "2026-12-20T20:59:26.219082+08:00",
+      "checked_at": "2026-12-21T08:33:50.772709+08:00",
       "status": "parsed",
       "count": 100
     },
@@ -18,7 +18,7 @@
       "name": "香港政府新闻网",
       "type": "rss",
       "url": "https://www.news.gov.hk/tc/common/html/topstories.rss.xml",
-      "checked_at": "2026-12-20T20:59:26.219082+08:00",
+      "checked_at": "2026-12-21T08:33:50.772709+08:00",
       "status": "parsed",
       "count": 15
     },
@@ -27,7 +27,7 @@
       "name": "香港电台",
       "type": "rss",
       "url": "https://rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
-      "checked_at": "2026-12-20T20:59:26.219082+08:00",
+      "checked_at": "2026-12-21T08:33:50.772709+08:00",
       "status": "parsed",
       "count": 20
     },
@@ -36,7 +36,7 @@
       "name": "香港机场管理局",
       "type": "airport",
       "url": "https://www.hongkongairport.com/tc/media-centre/press-release/",
-      "checked_at": "2026-12-20T20:59:26.219082+08:00",
+      "checked_at": "2026-12-21T08:33:50.772709+08:00",
       "status": "parsed",
       "count": 325
     },
@@ -45,58 +45,13 @@
       "name": "港铁公司",
       "type": "mtr",
       "url": "https://www.mtr.com.hk/ch/corporate/news/corporate.php",
-      "checked_at": "2026-12-20T20:59:26.219082+08:00",
+      "checked_at": "2026-12-21T08:33:50.772709+08:00",
       "status": "parsed",
       "count": 30
     }
   ],
-  "items": [
-    {
-      "id": "c554204cc6a6eea7ac99",
-      "title": "运输署称汀九桥智慧公路结合AI技术 识别事故需时大减近9成",
-      "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1882216-20261220.htm",
-      "publisher": "香港电台",
-      "source_id": "rthk",
-      "published_at": "2026-12-20T13:26:34+08:00",
-      "excerpt": "运输署表示，汀九桥南行线智慧公路自2024年12月底起启用，至今运作畅顺。智慧公路结合AI技术与高解析度镜头自动侦测交通事故，即时向青马管制区管控人员发出警示，大幅提升应变效率。 署方说，本月12日早上往青衣方向路段发生交通意外，智慧公路随即按部署启动应变计划。截至今年11月底，系统已迅速侦测73宗事故，当中43宗在1",
-      "category": "智慧交通",
-      "first_seen": "2026-12-20T20:59:26.219082+08:00",
-      "new": true,
-      "summary": "运输署表示，汀九桥南行线智慧公路自2024年12月底起启用，至今运作畅顺。 智慧公路结合AI技术与高解析度镜头自动侦测交通事故，即时向青马管制区管控人员发出警示，大幅提升应变效率。",
-      "summary_kind": "excerpt",
-      "summary_note": "正文或AI暂未成功读取，保留原文提要"
-    },
-    {
-      "id": "70c30f40ecd3b1e897a2",
-      "title": "网络攻击 生产力局黎少斌吁企业设轮班制应对长假或周末事故",
-      "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1882207-20261220.htm",
-      "publisher": "香港电台",
-      "source_id": "rthk",
-      "published_at": "2026-12-20T11:39:17+08:00",
-      "excerpt": "政府提出修订《私隐修例》，设立强制个人资料外泄通报机制，建议资料使用者通报指明时限订在48小时，违者可被罚款最高800万元或全年营业额10%。 生产力局总裁黎少斌在一个电台节目表示，企业要考虑在周末或长假期时的应对，建议企业设轮班制度，即时应对一旦发生的事故。 黎少斌认为，要考虑企业与第三方服务提供者之间的沟通，企业亦",
-      "category": "网络与数据安全",
-      "first_seen": "2026-12-20T20:59:26.219082+08:00",
-      "new": true,
-      "summary": "政府提出修订《私隐修例》，设立强制个人资料外泄通报机制，建议资料使用者通报指明时限订在48小时，违者可被罚款最高800万元或全年营业额10%。 生产力局总裁黎少斌在一个电台节目表示，企业要考虑在周末或长假期时的应对，建议企业设轮班制度，即时应对一旦发生的事故。",
-      "summary_kind": "excerpt",
-      "summary_note": "正文或AI暂未成功读取，保留原文提要"
-    },
-    {
-      "id": "9f084f3deb73fea24e1f",
-      "title": "港铁圣诞新年期间加强列车服务 平安夜及除夕通宵载客",
-      "source_url": "https://www.mtr.com.hk/archive/corporate/ch/press_release/PR-26-086-C.pdf",
-      "publisher": "港铁公司",
-      "source_id": "mtr",
-      "published_at": "2026-12-19T00:00:00+08:00",
-      "excerpt": "",
-      "category": "机场与铁路",
-      "first_seen": "2026-12-19T20:54:16.313706+08:00",
-      "new": false,
-      "summary": "暂未提取到可靠正文，请点击原文查看。",
-      "summary_kind": "excerpt"
-    }
-  ],
-  "new_count": 2,
+  "items": [],
+  "new_count": 0,
   "ai_configured": true,
-  "message": ""
+  "message": "近48小时未采集到新的相关消息，未用旧闻凑数。"
 }

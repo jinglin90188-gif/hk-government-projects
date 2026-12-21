@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-21",
+  "last_run_at": "2026-12-21T08:32:54+08:00",
+  "new": [
+    {
+      "department": "康乐及文化事务署",
+      "title": "报价承投在赤柱体育馆提供售卖机以出售即磨咖啡及其他即制饮品的许可证",
+      "kind": "tender",
+      "reference_no": "LC/LS/Q/CVM/S/SSC/2026",
+      "closing_date": "2027-01-12",
+      "closing_text": "2027-01-12",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/TenderDetails.do?ref=LC/LS/Q/CVM/S/SSC/2026",
+      "document_url": "",
+      "source_ids": [
+        "directory_32"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-21T08:32:54+08:00",
+      "status": "正在招标",
+      "id": "57ad62da40c90c726e",
+      "last_seen_at": "2026-12-21T08:32:54+08:00",
+      "first_seen_at": "2026-12-21T08:32:54+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-21T08:32:54+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    }
+  ],
+  "updated": [],
+  "no_longer_seen_ids": [],
+  "note": "未再见到不等于取消或批出；需核实官方公告。"
+}
