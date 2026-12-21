@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-21T08:32:54+08:00",
+  "updated_at": "2026-12-21T11:56:33+08:00",
   "baseline": false,
-  "compared_with": "2026-12-20T11:39:06+08:00",
+  "compared_with": "2026-12-21T08:32:54+08:00",
   "new_count": 1,
   "updated_count": 0,
-  "unchanged_count": 647,
+  "unchanged_count": 648,
   "no_longer_seen_count": 0,
   "new_ids": [
-    "57ad62da40c90c726e"
+    "08b557e09ae6b27e02"
   ],
   "updated_ids": [],
   "no_longer_seen_ids": [],
   "new": [
     {
-      "department": "康乐及文化事务署",
-      "title": "报价承投在赤柱体育馆提供售卖机以出售即磨咖啡及其他即制饮品的许可证",
+      "department": "香港警务处",
+      "title": "为警察会所提供救生员服务",
       "kind": "tender",
-      "reference_no": "LC/LS/Q/CVM/S/SSC/2026",
-      "closing_date": "2027-01-12",
-      "closing_text": "2027-01-12",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
       "forecast_date": "",
       "publish_date": "",
-      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/TenderDetails.do?ref=LC/LS/Q/CVM/S/SSC/2026",
+      "source_url": "https://www.police.gov.hk/ppp_tc/11_useful_info/tenders_2026_45.html",
       "document_url": "",
       "source_ids": [
-        "directory_32"
+        "directory_38"
       ],
-      "review_note": "",
-      "verified_at": "2026-12-21T08:32:54+08:00",
-      "status": "正在招标",
-      "id": "57ad62da40c90c726e",
-      "last_seen_at": "2026-12-21T08:32:54+08:00",
-      "first_seen_at": "2026-12-21T08:32:54+08:00",
+      "review_note": "需从原公告核实截标日期",
+      "verified_at": "2026-12-21T11:56:33+08:00",
+      "status": "状态待核实",
+      "id": "08b557e09ae6b27e02",
+      "last_seen_at": "2026-12-21T11:56:33+08:00",
+      "first_seen_at": "2026-12-21T11:56:33+08:00",
       "change": "new",
-      "last_changed_at": "2026-12-21T08:32:54+08:00",
+      "last_changed_at": "2026-12-21T11:56:33+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],

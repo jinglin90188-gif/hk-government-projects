@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T08:32:54+08:00",
+  "checked_at": "2026-12-21T11:56:33+08:00",
   "items": [
     {
       "department": "香港警务处",
@@ -16,9 +16,28 @@
         "directory_38"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-21T08:32:54+08:00",
+      "verified_at": "2026-12-21T11:56:33+08:00",
       "status": "状态待核实",
       "id": "33a8969786b67c59b7"
+    },
+    {
+      "department": "香港警务处",
+      "title": "为警察会所提供救生员服务",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.police.gov.hk/ppp_tc/11_useful_info/tenders_2026_45.html",
+      "document_url": "",
+      "source_ids": [
+        "directory_38"
+      ],
+      "review_note": "需从原公告核实截标日期",
+      "verified_at": "2026-12-21T11:56:33+08:00",
+      "status": "状态待核实",
+      "id": "08b557e09ae6b27e02"
     },
     {
       "department": "香港警务处",
@@ -35,7 +54,7 @@
         "directory_38"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-21T08:32:54+08:00",
+      "verified_at": "2026-12-21T11:56:33+08:00",
       "status": "状态待核实",
       "id": "8056df59c2be8be25d"
     },
@@ -54,8 +73,17 @@
         "directory_38"
       ],
       "review_note": "",
-      "verified_at": "2026-12-21T08:32:54+08:00",
+      "verified_at": "2026-12-21T11:56:33+08:00",
       "status": "状态待核实",
+      "title_aliases": [
+        "索取投标文件:"
+      ],
+      "closing_at": "",
+      "title_zh": "索取投标文件:",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "notes": "",
       "id": "1e836e7c87f526844a"
     }
   ]
