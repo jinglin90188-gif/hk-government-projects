@@ -1,26 +1,6 @@
 {
-  "checked_at": "2026-12-21T11:56:33+08:00",
+  "checked_at": "2026-12-22T13:32:37+08:00",
   "items": [
-    {
-      "department": "港深创新及科技园",
-      "title": "Commercial Letting Tender to Shop G03 on G/F, Building 11 in Hong Kong-Shenzhen Innovation and Technology Park Tender Number: LO-26-01-02",
-      "kind": "tender",
-      "reference_no": "",
-      "closing_date": "2026-12-14",
-      "closing_text": "By 5:00 pm on 14 December 2026 (Monday)",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hsitp.org/en/tender-notices",
-      "document_url": "https://api.hsitp.org/media/5f2f1mht/invitation-letter-of-tender-lo-26-01-02-shop-g03-b11-legal-16112026.pdf",
-      "source_ids": [
-        "institution_hsitp"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
-      "closing_at": "2026-12-14T05:00:00+08:00",
-      "status": "已截标",
-      "id": "73cd56083f126066d4"
-    },
     {
       "department": "港深创新及科技园",
       "title": "Delivery and Implementation Service of Office Automation for Hong Kong-Shenzhen Innovation and Technology Park Tender Number: FD-03-06-02(374)",
@@ -36,9 +16,9 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
+      "verified_at": "2026-12-22T13:32:37+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
-      "status": "正在招标",
+      "status": "已截标",
       "id": "4c854c77fafcc637bb"
     },
     {
@@ -56,9 +36,9 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
+      "verified_at": "2026-12-22T13:32:37+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
-      "status": "正在招标",
+      "status": "已截标",
       "id": "9b5e33428bf437f901"
     },
     {
@@ -76,7 +56,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
+      "verified_at": "2026-12-22T13:32:37+08:00",
       "closing_at": "2026-12-11T12:00:00+08:00",
       "status": "已截标",
       "id": "354304517d0cda5878"
@@ -96,30 +76,10 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
+      "verified_at": "2026-12-22T13:32:37+08:00",
       "closing_at": "2026-12-22T12:00:00+08:00",
-      "status": "正在招标",
-      "id": "49714b508fdd4ba71d"
-    },
-    {
-      "department": "港深创新及科技园",
-      "title": "港深创新及科技园11号大楼G层G03号铺商业租赁招标文件招标编号: LO-26-01-02",
-      "kind": "tender",
-      "reference_no": "港深创新及科技园11号大楼G层G03号铺商业租赁招标文件招标编号: LO-26-01-02",
-      "closing_date": "2026-12-14",
-      "closing_text": "2026年12月14日 (星期一) 下午5:00前",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hsitp.org/tc/tender-notices",
-      "document_url": "https://api.hsitp.org/media/5f2f1mht/invitation-letter-of-tender-lo-26-01-02-shop-g03-b11-legal-16112026.pdf",
-      "source_ids": [
-        "institution_hsitp"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
-      "closing_at": "2026-12-14T05:00:00+08:00",
       "status": "已截标",
-      "id": "93e4a19c89ab713f69"
+      "id": "49714b508fdd4ba71d"
     },
     {
       "department": "港深创新及科技园",
@@ -136,9 +96,9 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
+      "verified_at": "2026-12-22T13:32:37+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
-      "status": "正在招标",
+      "status": "已截标",
       "id": "ce0afe1dec523d12d5"
     },
     {
@@ -156,9 +116,9 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
+      "verified_at": "2026-12-22T13:32:37+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
-      "status": "正在招标",
+      "status": "已截标",
       "id": "930e64a4623899a2f4"
     },
     {
@@ -176,9 +136,9 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
+      "verified_at": "2026-12-22T13:32:37+08:00",
       "closing_at": "2026-12-22T12:00:00+08:00",
-      "status": "正在招标",
+      "status": "已截标",
       "id": "213c260fc133d0db75"
     },
     {
@@ -196,7 +156,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
+      "verified_at": "2026-12-22T13:32:37+08:00",
       "closing_at": "2026-12-11T12:00:00+08:00",
       "status": "已截标",
       "id": "df7b9620fe2f4ec62c"

@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T11:56:33+08:00",
+  "updated_at": "2026-12-22T13:32:37+08:00",
   "stats": {
-    "records": 649,
-    "open": 109,
-    "forecast": 277,
+    "records": 663,
+    "open": 105,
+    "forecast": 280,
     "departments": 83,
     "sources": 125,
     "source_status": {
@@ -24,19 +24,53 @@
     ],
     "sources_needing_review": 36,
     "core_sources_ok": 3,
-    "checked_at": "2026-12-21T11:56:33+08:00"
+    "checked_at": "2026-12-22T13:32:37+08:00"
   },
   "changes": {
     "baseline": false,
-    "compared_with": "2026-12-21T08:32:54+08:00",
-    "new_count": 1,
-    "updated_count": 0,
-    "unchanged_count": 648,
+    "compared_with": "2026-12-21T11:56:33+08:00",
+    "new_count": 13,
+    "updated_count": 21,
+    "unchanged_count": 629,
     "no_longer_seen_count": 0,
     "new_ids": [
-      "08b557e09ae6b27e02"
+      "835f394e791f569ded",
+      "d66cf0a4ff1f32a26c",
+      "610eeb561fe891a273",
+      "4204e00f11bb77d84a",
+      "5e4bbd42eeb3495c0b",
+      "3d1d292ac2567594cb",
+      "0059771824a437a1db",
+      "02669ddcf724989037",
+      "acd25d434e8d7b3784",
+      "4eee6c6e5c1ef37f01",
+      "220ff68b585cefac76",
+      "b157e22b84c99004d9",
+      "bdad1e02bd7c567776"
     ],
-    "updated_ids": [],
+    "updated_ids": [
+      "4c854c77fafcc637bb",
+      "9b5e33428bf437f901",
+      "49714b508fdd4ba71d",
+      "ce0afe1dec523d12d5",
+      "930e64a4623899a2f4",
+      "213c260fc133d0db75",
+      "9fc06805f17918d5a3",
+      "ad6acc988ae628084e",
+      "553457d8b6c30bb97d",
+      "3b2bd18ca169d3fe41",
+      "9531527a6fa74203df",
+      "9c79b9372404deaa14",
+      "dcffd2a77151a905dd",
+      "381a68066ba9041f24",
+      "c15bb2aca69bb6540f",
+      "fc33f7fb97e0c9da0a",
+      "975eed1f789d39b8e2",
+      "382fb21372144b2934",
+      "105fe5a2fa648fe8e2",
+      "938a399c51275ca0eb",
+      "3930ab52415bf64f46"
+    ],
     "no_longer_seen_ids": []
   }
 }

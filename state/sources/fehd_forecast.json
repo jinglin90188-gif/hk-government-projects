@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-21T11:56:33+08:00",
+  "checked_at": "2026-12-22T13:32:37+08:00",
   "items": [
     {
       "department": "食物环境卫生署",
-      "title": "为东区提供街道洁净及公厕洁净服务",
+      "title": "为东区及南区政府场地提供洁净服务",
       "kind": "forecast",
       "reference_no": "",
       "closing_date": "",
       "closing_text": "",
-      "forecast_date": "2027年6月1日",
+      "forecast_date": "2027年12月1日",
       "publish_date": "",
       "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/forecast1.html",
       "document_url": "",
@@ -16,9 +16,9 @@
         "fehd_forecast"
       ],
       "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
+      "verified_at": "2026-12-22T13:32:37+08:00",
       "status": "招标预报",
-      "id": "9531527a6fa74203df"
+      "id": "d66cf0a4ff1f32a26c"
     },
     {
       "department": "食物环境卫生署",
@@ -35,13 +35,89 @@
         "fehd_forecast"
       ],
       "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
+      "verified_at": "2026-12-22T13:32:37+08:00",
       "status": "招标预报",
       "id": "0ac178b5def3736c40"
     },
     {
       "department": "食物环境卫生署",
-      "title": "为九龙城区提供废物收集服务",
+      "title": "为中西区、湾仔区及离岛区政府场地提供洁净服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2027年12月1日",
+      "publish_date": "",
+      "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/forecast1.html",
+      "document_url": "",
+      "source_ids": [
+        "fehd_forecast"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-22T13:32:37+08:00",
+      "status": "招标预报",
+      "id": "610eeb561fe891a273"
+    },
+    {
+      "department": "食物环境卫生署",
+      "title": "为九龙城区、北区及观塘区提供公厕洁净及相关服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2027年10月1日 (九龙城区及北区) 2027年11月1日 (观塘区)",
+      "publish_date": "",
+      "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/forecast1.html",
+      "document_url": "",
+      "source_ids": [
+        "fehd_forecast"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-22T13:32:37+08:00",
+      "status": "招标预报",
+      "id": "4204e00f11bb77d84a"
+    },
+    {
+      "department": "食物环境卫生署",
+      "title": "为九龙城区提供街道洁净服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2027年10月1日",
+      "publish_date": "",
+      "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/forecast1.html",
+      "document_url": "",
+      "source_ids": [
+        "fehd_forecast"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-22T13:32:37+08:00",
+      "status": "招标预报",
+      "id": "5e4bbd42eeb3495c0b"
+    },
+    {
+      "department": "食物环境卫生署",
+      "title": "为北区、西页区及大埔区政府场地提供洁净服务",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2027年12月1日",
+      "publish_date": "",
+      "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/forecast1.html",
+      "document_url": "",
+      "source_ids": [
+        "fehd_forecast"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-22T13:32:37+08:00",
+      "status": "招标预报",
+      "id": "3d1d292ac2567594cb"
+    },
+    {
+      "department": "食物环境卫生署",
+      "title": "为北区及荃湾区市政大厦及大埔区大埔综合大楼提供保安员服务",
       "kind": "forecast",
       "reference_no": "",
       "closing_date": "",
@@ -54,13 +130,13 @@
         "fehd_forecast"
       ],
       "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
+      "verified_at": "2026-12-22T13:32:37+08:00",
       "status": "招标预报",
-      "id": "cbab823f2ab35f097b"
+      "id": "0059771824a437a1db"
     },
     {
       "department": "食物环境卫生署",
-      "title": "为九龙城区提供街道洁净及公厕洁净服务",
+      "title": "为北区提供街道洁净服务",
       "kind": "forecast",
       "reference_no": "",
       "closing_date": "",
@@ -73,18 +149,18 @@
         "fehd_forecast"
       ],
       "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
+      "verified_at": "2026-12-22T13:32:37+08:00",
       "status": "招标预报",
-      "id": "9c79b9372404deaa14"
+      "id": "02669ddcf724989037"
     },
     {
       "department": "食物环境卫生署",
-      "title": "为全港各区提供清粪及深宵清粪服务",
+      "title": "为南区提供街道洁净服务",
       "kind": "forecast",
       "reference_no": "",
       "closing_date": "",
       "closing_text": "",
-      "forecast_date": "2027年8月1日",
+      "forecast_date": "2027年11月1日",
       "publish_date": "",
       "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/forecast1.html",
       "document_url": "",
@@ -92,18 +168,18 @@
         "fehd_forecast"
       ],
       "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
+      "verified_at": "2026-12-22T13:32:37+08:00",
       "status": "招标预报",
-      "id": "dcffd2a77151a905dd"
+      "id": "acd25d434e8d7b3784"
     },
     {
       "department": "食物环境卫生署",
-      "title": "为北区提供街道洁净及公厕洁净服务",
+      "title": "为屯门区提供街道洁净服务",
       "kind": "forecast",
       "reference_no": "",
       "closing_date": "",
       "closing_text": "",
-      "forecast_date": "2027年10月1日",
+      "forecast_date": "2027年12月1日",
       "publish_date": "",
       "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/forecast1.html",
       "document_url": "",
@@ -111,18 +187,18 @@
         "fehd_forecast"
       ],
       "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
+      "verified_at": "2026-12-22T13:32:37+08:00",
       "status": "招标预报",
-      "id": "381a68066ba9041f24"
+      "id": "4eee6c6e5c1ef37f01"
     },
     {
       "department": "食物环境卫生署",
-      "title": "为南区、油尖区、深水埗区及北区的指定垃圾站以流动垃圾压缩机、太阳能流动垃圾压缩机、自动垃圾收集系统及环保斗提供废物收集服务",
+      "title": "为湾仔区提供街道洁净服务",
       "kind": "forecast",
       "reference_no": "",
       "closing_date": "",
       "closing_text": "",
-      "forecast_date": "2027年8月1日",
+      "forecast_date": "2028年1月1日",
       "publish_date": "",
       "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/forecast1.html",
       "document_url": "",
@@ -130,18 +206,18 @@
         "fehd_forecast"
       ],
       "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
+      "verified_at": "2026-12-22T13:32:37+08:00",
       "status": "招标预报",
-      "id": "c15bb2aca69bb6540f"
+      "id": "220ff68b585cefac76"
     },
     {
       "department": "食物环境卫生署",
-      "title": "为深水埗区提供街道洁净及公厕洁净服务",
+      "title": "为观塘区提供街道洁净服务",
       "kind": "forecast",
       "reference_no": "",
       "closing_date": "",
       "closing_text": "",
-      "forecast_date": "2027年6月1日",
+      "forecast_date": "2027年11月1日",
       "publish_date": "",
       "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/forecast1.html",
       "document_url": "",
@@ -149,47 +225,9 @@
         "fehd_forecast"
       ],
       "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
+      "verified_at": "2026-12-22T13:32:37+08:00",
       "status": "招标预报",
-      "id": "fc33f7fb97e0c9da0a"
-    },
-    {
-      "department": "食物环境卫生署",
-      "title": "为湾仔区骆克道市政大厦及皇后大道东258号部分地方提供保安员服务",
-      "kind": "forecast",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "2027年8月1日",
-      "publish_date": "",
-      "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/forecast1.html",
-      "document_url": "",
-      "source_ids": [
-        "fehd_forecast"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
-      "status": "招标预报",
-      "id": "975eed1f789d39b8e2"
-    },
-    {
-      "department": "食物环境卫生署",
-      "title": "为食物业设计及提供卫生督导员训练课程",
-      "kind": "forecast",
-      "reference_no": "",
-      "closing_date": "",
-      "closing_text": "",
-      "forecast_date": "2027年10月1日",
-      "publish_date": "",
-      "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/forecast1.html",
-      "document_url": "",
-      "source_ids": [
-        "fehd_forecast"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-21T11:56:33+08:00",
-      "status": "招标预报",
-      "id": "382fb21372144b2934"
+      "id": "b157e22b84c99004d9"
     }
   ]
 }
