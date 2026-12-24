@@ -1,26 +1,6 @@
 {
-  "checked_at": "2026-12-23T12:46:28+08:00",
+  "checked_at": "2026-12-24T12:52:15+08:00",
   "items": [
-    {
-      "department": "食物环境卫生署",
-      "title": "为湾仔区骆克道市政大厦及皇后大道东258号部分提供保安员服务",
-      "kind": "tender",
-      "reference_no": "FEHQ 1014/26",
-      "closing_date": "2026-12-30",
-      "closing_text": "2026年12月30日 (日期) 中午12:00 (香港时间) (逾期的投标概不受理)",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/details/FEHQ%201014_26.html",
-      "document_url": "",
-      "source_ids": [
-        "directory_31"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
-      "closing_at": "2026-12-30T12:00:00+08:00",
-      "status": "正在招标",
-      "id": "ff976073ba780ef6db"
-    },
     {
       "department": "食物环境卫生署",
       "title": "为九龙城区提供废物收集服务",
@@ -36,10 +16,30 @@
         "directory_31"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "closing_at": "2027-01-15T12:00:00+08:00",
       "status": "正在招标",
       "id": "9fc06805f17918d5a3"
+    },
+    {
+      "department": "食物环境卫生署",
+      "title": "为食物环境卫生署提供自驾多用途车辆租赁服务",
+      "kind": "tender",
+      "reference_no": "FEHQ 1023/26",
+      "closing_date": "2027-02-05",
+      "closing_text": "2027年2月5日 (日期) 中午12:00 (香港时间) (逾期的投标概不受理)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.fehd.gov.hk/tc_chi/tenders/details/FEHQ%201023_26.html",
+      "document_url": "",
+      "source_ids": [
+        "directory_31"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-24T12:52:15+08:00",
+      "closing_at": "2027-02-05T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "d3edbb3168056ba5c5"
     },
     {
       "department": "食物环境卫生署",
@@ -56,7 +56,7 @@
         "directory_31"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "closing_at": "2027-01-18T12:00:00+08:00",
       "status": "正在招标",
       "id": "395c7dd9c9af666713"
@@ -76,7 +76,7 @@
         "directory_31"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "closing_at": "2027-01-27T12:00:00+08:00",
       "status": "正在招标",
       "id": "233872d80cd7d5c87b"

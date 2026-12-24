@@ -1,6 +1,35 @@
 {
-  "checked_at": "2026-12-23T12:46:28+08:00",
+  "checked_at": "2026-12-24T12:52:15+08:00",
   "items": [
+    {
+      "department": "土木工程拓展署",
+      "title": "Landslip Prevention and Mitigation Programme, New Territories East and New Territories West, Phase 1, Package F - Investigation, Design and Construction; Landslip Prevention and Mitigation Programme, Hong Kong Island and Kowloon, Phase 1, Package B - Investigation, Design and Construction",
+      "kind": "tender",
+      "reference_no": "CE 26/2026 (GE) & CE 27/2026 (GE)",
+      "closing_date": "2027-02-19",
+      "closing_text": "12:00 noon, Friday, 19 Feb 2027",
+      "forecast_date": "",
+      "publish_date": "2026-12-24",
+      "source_url": "https://www.cedd.gov.hk/eng/tender-notices/consultancy-agreements/invitation-for-technical-and-fee-proposals/index-id-1384.html",
+      "document_url": "",
+      "source_ids": [
+        "cedd_consult_proposals"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-24T12:52:15+08:00",
+      "closing_at": "2027-02-19T12:00:00+08:00",
+      "status": "正在招标",
+      "title_aliases": [
+        "Landslip Prevention and Mitigation Programme, New Territories East and New Territories West, Phase 1, Package F - Investigation, Design and Construction; Landslip Prevention and Mitigation Programme, Hong Kong Island and Kowloon, Phase 1, Package B - Investigation, Design and Construction",
+        "长远防治山泥倾泻计划， 新界东及新界西，第一阶段F组 - 勘查研究、设计及建造及长远防治山泥倾泻计划， 香港岛及九龙，第一阶段B组 - 勘查研究、设计及建造"
+      ],
+      "title_zh": "长远防治山泥倾泻计划， 新界东及新界西，第一阶段F组 - 勘查研究、设计及建造及长远防治山泥倾泻计划， 香港岛及九龙，第一阶段B组 - 勘查研究、设计及建造",
+      "eligibility_note": "Consultants in Group 3 under the Service Category of Geotechnical and Slope (GE) maintained by EACSB are invited to submit Technical and Fee Proposals for undertaking the above consultancies. Sole/Lead Consultants Invited: Geotechnical and Slope (GE) – Group 3 AECOM Asia Company Limited Asia Infrastructure Solutions Limited AtkinsRealis Asia Limited Aurecon Hong Kong Limited C M Wong & Associates Limited Fugro (Hong Kong) Limited Halcrow China Limited Ove Arup & Partners Hong Kong Limited",
+      "eligibility_summary": "顾问服务建议书邀请；须核对工程及有关顾问遴选委员会（EACSB）相应服务类别第3组及受邀名单，并非任何公司均可直接投标。",
+      "procurement_type": "consultancy_proposal",
+      "notes": "The scope of these consultancies, which are currently expected to commence in May 2027 , is indicated in the draft Scopes.",
+      "id": "6a34bdf3942bc23fe5"
+    },
     {
       "department": "土木工程拓展署",
       "title": "Management and Operation of Public Works Regional Laboratory (North Lantau) - Design and Construction; Management and Operation of Public Works Regional Laboratory (Kowloon) - Design and Construction",
@@ -16,7 +45,7 @@
         "cedd_consult_proposals"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "closing_at": "2027-01-22T12:00:00+08:00",
       "status": "正在招标",
       "title_aliases": [
@@ -45,7 +74,7 @@
         "cedd_consult_proposals"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "closing_at": "2027-02-12T12:00:00+08:00",
       "status": "正在招标",
       "title_aliases": [
@@ -74,7 +103,7 @@
         "cedd_consult_proposals"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "closing_at": "2027-01-29T12:00:00+08:00",
       "status": "正在招标",
       "title_aliases": [

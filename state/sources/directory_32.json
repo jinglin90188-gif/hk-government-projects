@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T12:46:28+08:00",
+  "checked_at": "2026-12-24T12:52:15+08:00",
   "items": [
     {
       "department": "康乐及文化事务署",
@@ -16,7 +16,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "status": "正在招标",
       "id": "57ad62da40c90c726e"
     },
@@ -35,7 +35,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "status": "正在招标",
       "id": "6624088bb7e9fc110a"
     },
@@ -44,8 +44,8 @@
       "title": "元朗体育馆提供售卖机以出售鲜榨橙汁",
       "kind": "tender",
       "reference_no": "LC/LS/Q/OJVM/YL/YLSC/2026",
-      "closing_date": "2026-12-31",
-      "closing_text": "2026-12-31",
+      "closing_date": "2027-01-04",
+      "closing_text": "2027-01-04",
       "forecast_date": "",
       "publish_date": "",
       "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/TenderDetails.do?ref= LC/LS/Q/OJVM/YL/YLSC/2026 ",
@@ -54,7 +54,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "status": "正在招标",
       "id": "3754c3ce0d0cc7895f"
     },
@@ -73,7 +73,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "status": "正在招标",
       "id": "dc6456e5fcf8d2b2d1"
     },
@@ -92,7 +92,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "status": "正在招标",
       "id": "6dc3bbd210b3c6a6e1"
     },
@@ -111,7 +111,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "status": "正在招标",
       "id": "1e7d6cf39862fa0e1f"
     },
@@ -130,7 +130,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "status": "正在招标",
       "id": "a9046e049981380994"
     },
@@ -149,7 +149,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "status": "正在招标",
       "id": "991273e8e00edc713a"
     },
@@ -168,7 +168,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "status": "正在招标",
       "id": "98be8a08c6cfef33a4"
     },
@@ -187,7 +187,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "status": "正在招标",
       "id": "1bc1b151532c1f8c09"
     },
@@ -206,7 +206,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "status": "正在招标",
       "id": "9c49cfd1992620c37c"
     },
@@ -225,7 +225,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "status": "正在招标",
       "id": "88f0a81170c489be57"
     },
@@ -244,9 +244,28 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "status": "正在招标",
       "id": "db4b080e3b01ba3f2f"
+    },
+    {
+      "department": "康乐及文化事务署",
+      "title": "为康乐及文化事务署供应次氯酸钠溶液",
+      "kind": "tender",
+      "reference_no": "LCT 9009/26(G)",
+      "closing_date": "2027-02-04",
+      "closing_text": "2027-02-04",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/TenderDetails.do?ref=LCT 9009/26(G)",
+      "document_url": "",
+      "source_ids": [
+        "directory_32"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-24T12:52:15+08:00",
+      "status": "正在招标",
+      "id": "53557229d84c41c9c5"
     }
   ]
 }

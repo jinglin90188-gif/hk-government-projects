@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T12:46:28+08:00",
+  "checked_at": "2026-12-24T12:52:15+08:00",
   "items": [
     {
       "department": "港深创新及科技园",
@@ -16,7 +16,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
       "status": "已截标",
       "id": "4c854c77fafcc637bb"
@@ -36,7 +36,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
       "status": "已截标",
       "id": "9b5e33428bf437f901"
@@ -56,10 +56,30 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "closing_at": "2026-12-11T12:00:00+08:00",
       "status": "已截标",
       "id": "354304517d0cda5878"
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "Quantity Surveying Consultancy Services for Land Parcel P5 Development for Hong Kong-Shenzhen Innovation and Technology Park at Lok Ma Chau Loop Park (CA/041)",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "2027-01-11",
+      "closing_text": "12:00 noon (Hong Kong Time) on 11 January 2027 (Mon)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices",
+      "document_url": "https://api.hsitp.org/media/tr4fvrhj/ca041-tender-notice.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-24T12:52:15+08:00",
+      "closing_at": "2027-01-11T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "305dd23db6a935efe2"
     },
     {
       "department": "港深创新及科技园",
@@ -76,10 +96,30 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "closing_at": "2026-12-22T12:00:00+08:00",
       "status": "已截标",
       "id": "49714b508fdd4ba71d"
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "港深创新及科技园P5地块发展项目工料测量顾问服务 (CA/041)",
+      "kind": "tender",
+      "reference_no": "港深创新及科技园P5地块发展项目工料测量顾问服务 (CA/041)",
+      "closing_date": "2027-01-11",
+      "closing_text": "2027年1月11日(星期一) 正午12:00(香港时间)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/tc/tender-notices",
+      "document_url": "https://api.hsitp.org/media/tr4fvrhj/ca041-tender-notice.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-24T12:52:15+08:00",
+      "closing_at": "2027-01-11T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "7a0939da58443743da"
     },
     {
       "department": "港深创新及科技园",
@@ -96,7 +136,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
       "status": "已截标",
       "id": "ce0afe1dec523d12d5"
@@ -116,7 +156,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
       "status": "已截标",
       "id": "930e64a4623899a2f4"
@@ -136,7 +176,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "closing_at": "2026-12-22T12:00:00+08:00",
       "status": "已截标",
       "id": "213c260fc133d0db75"
@@ -156,7 +196,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-23T12:46:28+08:00",
+      "verified_at": "2026-12-24T12:52:15+08:00",
       "closing_at": "2026-12-11T12:00:00+08:00",
       "status": "已截标",
       "id": "df7b9620fe2f4ec62c"

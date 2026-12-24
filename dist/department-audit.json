@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:46:28+08:00",
+  "updated_at": "2026-12-24T12:52:15+08:00",
   "departments": [
     {
       "department": "亚洲国际博览馆",
@@ -342,13 +342,13 @@
         "parsed": 4,
         "empty": 1
       },
-      "open": 8,
+      "open": 10,
       "related_open": 1,
       "related_forecast": 2,
       "scope_counts": {
         "exclude": 37,
         "include": 4,
-        "review": 11
+        "review": 12
       },
       "unresolved_sources": []
     },
@@ -542,11 +542,11 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 13,
+      "open": 14,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
-        "review": 9,
+        "review": 10,
         "exclude": 11
       },
       "unresolved_sources": []
@@ -622,12 +622,12 @@
       "source_status": {
         "unparsed": 1
       },
-      "open": 3,
-      "related_open": 1,
+      "open": 6,
+      "related_open": 3,
       "related_forecast": 0,
       "scope_counts": {
-        "include": 1,
-        "review": 2
+        "include": 3,
+        "review": 3
       },
       "unresolved_sources": [
         {
@@ -824,12 +824,12 @@
       "source_status": {
         "unparsed": 1
       },
-      "open": 4,
+      "open": 5,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
         "exclude": 3,
-        "review": 6
+        "review": 7
       },
       "unresolved_sources": [
         {
@@ -969,13 +969,13 @@
       "source_status": {
         "parsed": 3
       },
-      "open": 13,
+      "open": 14,
       "related_open": 7,
       "related_forecast": 8,
       "scope_counts": {
-        "exclude": 76,
+        "exclude": 75,
         "include": 22,
-        "review": 30
+        "review": 31
       },
       "unresolved_sources": []
     },
@@ -1207,11 +1207,11 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 0,
+      "open": 2,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
-        "review": 22,
+        "review": 24,
         "exclude": 1,
         "include": 1
       },
@@ -1524,12 +1524,12 @@
       "source_status": {
         "parsed": 2
       },
-      "open": 4,
+      "open": 5,
       "related_open": 1,
       "related_forecast": 0,
       "scope_counts": {
         "exclude": 23,
-        "review": 3,
+        "review": 4,
         "include": 1
       },
       "unresolved_sources": []
@@ -1569,7 +1569,7 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 17,
+      "open": 15,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -1694,29 +1694,21 @@
       "department": "香港金融管理局",
       "issues": [
         "未登记独立预报入口，仅能依赖中央采购预报覆盖",
-        "存在连接失败、待解析或部分解析来源",
-        "16项尚未核实截标日期或当前状态"
+        "17项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 2,
       "forecast_sources": 0,
       "source_status": {
-        "unparsed": 1,
-        "parsed": 1
+        "parsed": 2
       },
       "open": 0,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
         "review": 3,
-        "include": 13
+        "include": 14
       },
-      "unresolved_sources": [
-        {
-          "id": "directory_86",
-          "url": "https://www.hkma.gov.hk/chi/about-the-hkma/tender-invitations.shtml",
-          "status": "unparsed"
-        }
-      ]
+      "unresolved_sources": []
     }
   ],
   "note": "逐部门检查已登记来源、解析结果和当前状态；不等于每份招标文件已经人工逐页核实。中央平台不能代替部门来源补齐。"
