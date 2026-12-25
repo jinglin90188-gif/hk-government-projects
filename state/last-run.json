@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:36:16+08:00",
+  "updated_at": "2026-12-25T12:38:17+08:00",
   "stats": {
     "records": 675,
     "open": 114,
@@ -24,19 +24,16 @@
     ],
     "sources_needing_review": 35,
     "core_sources_ok": 3,
-    "checked_at": "2026-12-25T08:36:16+08:00"
+    "checked_at": "2026-12-25T12:38:17+08:00"
   },
   "changes": {
     "baseline": false,
-    "compared_with": "2026-12-24T12:52:15+08:00",
-    "new_count": 2,
+    "compared_with": "2026-12-25T08:36:16+08:00",
+    "new_count": 0,
     "updated_count": 0,
-    "unchanged_count": 673,
+    "unchanged_count": 675,
     "no_longer_seen_count": 0,
-    "new_ids": [
-      "7f82a0219e2f10914d",
-      "f4b440e325ed824656"
-    ],
+    "new_ids": [],
     "updated_ids": [],
     "no_longer_seen_ids": []
   }

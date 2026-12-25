@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T08:36:16+08:00",
+  "checked_at": "2026-12-25T12:38:17+08:00",
   "items": [
     {
       "department": "香港金融管理局",
@@ -16,7 +16,7 @@
         "hkma_api"
       ],
       "review_note": "API未提供截标日，需查公告",
-      "verified_at": "2026-12-25T08:36:16+08:00",
+      "verified_at": "2026-12-25T12:38:17+08:00",
       "status": "状态待核实",
       "id": "93e7191ffdef762d75"
     },
@@ -35,7 +35,7 @@
         "hkma_api"
       ],
       "review_note": "API未提供截标日，需查公告",
-      "verified_at": "2026-12-25T08:36:16+08:00",
+      "verified_at": "2026-12-25T12:38:17+08:00",
       "status": "状态待核实",
       "id": "92daba875dae66a8c9"
     },
@@ -54,7 +54,7 @@
         "hkma_api"
       ],
       "review_note": "API未提供截标日，需查公告",
-      "verified_at": "2026-12-25T08:36:16+08:00",
+      "verified_at": "2026-12-25T12:38:17+08:00",
       "status": "状态待核实",
       "id": "b46fcfb1580fbbf75c"
     }
