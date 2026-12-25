@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T08:37:11.409500+08:00",
-  "last_attempt_at": "2026-12-25T08:37:11.409500+08:00",
+  "updated_at": "2026-12-25T22:28:03.115889+08:00",
+  "last_attempt_at": "2026-12-25T22:28:03.115889+08:00",
   "date": "2026-12-25",
   "status": "ok",
   "sources": [
@@ -9,7 +9,7 @@
       "name": "香港政府新闻公报",
       "type": "rss",
       "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
-      "checked_at": "2026-12-25T08:37:11.409500+08:00",
+      "checked_at": "2026-12-25T22:28:03.115889+08:00",
       "status": "parsed",
       "count": 100
     },
@@ -18,7 +18,7 @@
       "name": "香港政府新闻网",
       "type": "rss",
       "url": "https://www.news.gov.hk/tc/common/html/topstories.rss.xml",
-      "checked_at": "2026-12-25T08:37:11.409500+08:00",
+      "checked_at": "2026-12-25T22:28:03.115889+08:00",
       "status": "parsed",
       "count": 15
     },
@@ -27,7 +27,7 @@
       "name": "香港电台",
       "type": "rss",
       "url": "https://rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
-      "checked_at": "2026-12-25T08:37:11.409500+08:00",
+      "checked_at": "2026-12-25T22:28:03.115889+08:00",
       "status": "parsed",
       "count": 20
     },
@@ -36,7 +36,7 @@
       "name": "香港机场管理局",
       "type": "airport",
       "url": "https://www.hongkongairport.com/tc/media-centre/press-release/",
-      "checked_at": "2026-12-25T08:37:11.409500+08:00",
+      "checked_at": "2026-12-25T22:28:03.115889+08:00",
       "status": "parsed",
       "count": 325
     },
@@ -45,7 +45,7 @@
       "name": "港铁公司",
       "type": "mtr",
       "url": "https://www.mtr.com.hk/ch/corporate/news/corporate.php",
-      "checked_at": "2026-12-25T08:37:11.409500+08:00",
+      "checked_at": "2026-12-25T22:28:03.115889+08:00",
       "status": "parsed",
       "count": 30
     }
@@ -153,6 +153,21 @@
       "first_seen": "2026-12-23T22:35:28.295757+08:00",
       "new": false,
       "summary": "律政司司长林定国资深大律师今日（十二月二十三日）召开AI法律及治理跨部门工作组会议，推进政府在人工智能法律及治理方面的工作； 其辖下新成立的「儿童使用社交媒体」专责小组今日亦召开首次会议，相关政策局及部门高层代表出席会议。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "322fe317f85cbbeb8130",
+      "title": "金泽培：北环线每个站点都是北都发展重要位置",
+      "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1882851-20261225.htm",
+      "publisher": "香港电台",
+      "source_id": "rthk",
+      "published_at": "2026-12-25T19:44:57+08:00",
+      "excerpt": "港铁公司主席金泽培表示，北环线基本上每个站点的位置都是北都发展区内的重要位置，希望站点设计能够配合当区的规划发展。 他又提到，位于北都的洪水桥，除了住宅，亦正发展产业园，港铁希望位于屯马线上的洪水桥站与周边配套能够做到无缝连接的效果。 编辑：庞倩茹",
+      "category": "机场与铁路",
+      "first_seen": "2026-12-25T22:28:03.115889+08:00",
+      "new": true,
+      "summary": "港铁公司主席金泽培表示，北环线基本上每个站点的位置都是北都发展区内的重要位置，希望站点设计能够配合当区的规划发展。 他又提到，位于北都的洪水桥，除了住宅，亦正发展产业园，港铁希望位于屯马线上的洪水桥站与周边配套能够做到无缝连接的效果。",
       "summary_kind": "excerpt",
       "summary_note": "正文或AI暂未成功读取，保留原文提要"
     }
