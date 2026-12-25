@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-25",
+  "last_run_at": "2026-12-25T08:36:16+08:00",
+  "new": [
+    {
+      "department": "水务署",
+      "title": "恐龙坑滤水厂及铜锣坑再造水厂及相关工程 - 勘查研究、设计及建造",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2027 Q3",
+      "publish_date": "",
+      "source_url": "https://www.wsd.gov.hk/tc/tenders-contracts-and-consultancies/consultancies/index.html",
+      "document_url": "https://www.wsd.gov.hk/filemanager/tc/content_1401/Forecast%20of%20Consultancies_WSD%20(2027Q1%20to%202027Q4).pdf",
+      "source_ids": [
+        "directory_101"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-25T08:36:16+08:00",
+      "status": "招标预报",
+      "id": "7f82a0219e2f10914d",
+      "last_seen_at": "2026-12-25T08:36:16+08:00",
+      "first_seen_at": "2026-12-25T08:36:16+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-25T08:36:16+08:00",
+      "company_fit": {
+        "decision": "exclude",
+        "categories": [],
+        "evidence": [],
+        "reason": "预报未明确涉及核心业务，不进入相关清单",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "水务署",
+      "title": "敷设两条跨海输送食水管道 - 勘查研究、设计及建造",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2027 Q1",
+      "publish_date": "",
+      "source_url": "https://www.wsd.gov.hk/tc/tenders-contracts-and-consultancies/consultancies/index.html",
+      "document_url": "https://www.wsd.gov.hk/filemanager/tc/content_1401/Forecast%20of%20Consultancies_WSD%20(2027Q1%20to%202027Q4).pdf",
+      "source_ids": [
+        "directory_101"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-25T08:36:16+08:00",
+      "status": "招标预报",
+      "id": "f4b440e325ed824656",
+      "last_seen_at": "2026-12-25T08:36:16+08:00",
+      "first_seen_at": "2026-12-25T08:36:16+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-25T08:36:16+08:00",
+      "company_fit": {
+        "decision": "exclude",
+        "categories": [],
+        "evidence": [],
+        "reason": "预报未明确涉及核心业务，不进入相关清单",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    }
+  ],
+  "updated": [],
+  "no_longer_seen_ids": [],
+  "note": "未再见到不等于取消或批出；需核实官方公告。"
+}

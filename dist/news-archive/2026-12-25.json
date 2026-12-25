@@ -1,0 +1,163 @@
+{
+  "updated_at": "2026-12-25T08:37:11.409500+08:00",
+  "last_attempt_at": "2026-12-25T08:37:11.409500+08:00",
+  "date": "2026-12-25",
+  "status": "ok",
+  "sources": [
+    {
+      "id": "gov",
+      "name": "香港政府新闻公报",
+      "type": "rss",
+      "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
+      "checked_at": "2026-12-25T08:37:11.409500+08:00",
+      "status": "parsed",
+      "count": 100
+    },
+    {
+      "id": "news_gov",
+      "name": "香港政府新闻网",
+      "type": "rss",
+      "url": "https://www.news.gov.hk/tc/common/html/topstories.rss.xml",
+      "checked_at": "2026-12-25T08:37:11.409500+08:00",
+      "status": "parsed",
+      "count": 15
+    },
+    {
+      "id": "rthk",
+      "name": "香港电台",
+      "type": "rss",
+      "url": "https://rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
+      "checked_at": "2026-12-25T08:37:11.409500+08:00",
+      "status": "parsed",
+      "count": 20
+    },
+    {
+      "id": "airport",
+      "name": "香港机场管理局",
+      "type": "airport",
+      "url": "https://www.hongkongairport.com/tc/media-centre/press-release/",
+      "checked_at": "2026-12-25T08:37:11.409500+08:00",
+      "status": "parsed",
+      "count": 325
+    },
+    {
+      "id": "mtr",
+      "name": "港铁公司",
+      "type": "mtr",
+      "url": "https://www.mtr.com.hk/ch/corporate/news/corporate.php",
+      "checked_at": "2026-12-25T08:37:11.409500+08:00",
+      "status": "parsed",
+      "count": 30
+    }
+  ],
+  "items": [
+    {
+      "id": "fcb2832f3fafaa15757f",
+      "title": "较早前暂时关闭的港铁车站出入口重新开放",
+      "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1882766-20261225.htm",
+      "publisher": "香港电台",
+      "source_id": "rthk",
+      "published_at": "2026-12-25T00:16:33+08:00",
+      "excerpt": "港铁表示，较早前暂时关闭的车站出入口，已经重新开放。 编辑：罗宇光",
+      "category": "机场与铁路",
+      "first_seen": "2026-12-25T08:37:11.409500+08:00",
+      "new": true,
+      "summary": "港铁表示，较早前暂时关闭的车站出入口，已经重新开放。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "ac3bbf0129c491e77396",
+      "title": "金管局节日推出新一轮防骗宣传 多管齐下提醒市民慎防「精准诈骗」",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400558.htm",
+      "publisher": "香港政府新闻公报",
+      "source_id": "gov",
+      "published_at": "2026-12-24T19:45:00+08:00",
+      "excerpt": "下稿代香港金融管理局发出︰ 香港金融管理局（金管局）今日（十二月二十四日）宣布，就节日推出一系列预防「精准诈骗」公众教育信息，涵盖最新社交媒体帖文、即时通讯软件节日贴图及电台宣传声带，提醒市民在欢度佳节之际，仍须时刻保持警觉，慎防骗徒利用外泄的个人资料行骗。 因应自十一月底发生的连串资料外泄事件，金管局随即在社交媒体推",
+      "category": "网络与数据安全",
+      "first_seen": "2026-12-24T22:35:07.575518+08:00",
+      "new": false,
+      "summary": "因应自十一月底发生的连串资料外泄事件，金管局随即在社交媒体推",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "0d409e4504dda681691b",
+      "title": "路政署「十一号干线─青龙大桥及青龙头交汇处」工程招标期延长",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/24/P2026122400227.htm",
+      "publisher": "香港政府新闻公报",
+      "source_id": "gov",
+      "published_at": "2026-12-24T11:00:00+08:00",
+      "excerpt": "路政署今日（十二月二十四日）宣布，为优化工程设计和合约条款，「十一号干线─青龙大桥及青龙头交汇处」工程（合约编号：HY/2026/13）的招标期延长至二○二七年二月十九日（星期五）中午十二时。 该工程合约于二○二六年十一月二十七日招标，原定于二○二七年二月五日中午十二时截标。 招标期延长的安排已于今日刊登宪报。有关招标",
+      "category": "交通与基建",
+      "first_seen": "2026-12-24T22:35:07.575518+08:00",
+      "new": false,
+      "summary": "路政署今日（十二月二十四日）宣布，为优化工程设计和合约条款，「十一号干线─青龙大桥及青龙头交汇处」工程（合约编号：HY/2026/13）的招标期延长至二○二七年二月十九日（星期五）中午十二时。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "7c4a540b1238a9aef542",
+      "title": "骗徒以外泄资料度身订造诈骗剧本 专家吁提高警觉",
+      "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1882747-20261224.htm",
+      "publisher": "香港电台",
+      "source_id": "rthk",
+      "published_at": "2026-12-24T18:52:42+08:00",
+      "excerpt": "本港近期接连有机构或企业资料外泄，香港网络安全事故协调中心主管李子图表示，当市民的身份证号码及订单资料等流出，骗徒就会度身订造「诈骗剧本」。 李子图又表示，圣诞新年期间网购增加，真假讯息混杂下，市民一时「手快」，就很容易「中招」，呼吁市民提高警觉。 编辑：刘景辉",
+      "category": "网络与数据安全",
+      "first_seen": "2026-12-24T22:35:07.575518+08:00",
+      "new": false,
+      "summary": "本港近期接连有机构或企业资料外泄，香港网络安全事故协调中心主管李子图表示，当市民的身份证号码及订单资料等流出，骗徒就会度身订造「诈骗剧本」。 李子图又表示，圣诞新年期间网购增加，真假讯息混杂下，市民一时「手快」，就很容易「中招」，呼吁市民提高警觉。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "9a7ab11757d47d89eb57",
+      "title": "港铁配合人流管制措施 尖东站部分出入口暂时关闭",
+      "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1882748-20261224.htm",
+      "publisher": "香港电台",
+      "source_id": "rthk",
+      "published_at": "2026-12-24T18:47:50+08:00",
+      "excerpt": "港铁表示，为配合警方人潮管制措施，尖东站部分出入口暂时关闭，包括J、L1、L3、L4、L5、L6，呼吁乘客使用其他出入口。 港铁指出，车站出入口安排会不时变动，以配合现场情况及最新人流管理安排。 编辑：任顺熙",
+      "category": "机场与铁路",
+      "first_seen": "2026-12-24T22:35:07.575518+08:00",
+      "new": false,
+      "summary": "港铁表示，为配合警方人潮管制措施，尖东站部分出入口暂时关闭，包括J、L1、L3、L4、L5、L6，呼吁乘客使用其他出入口。 港铁指出，车站出入口安排会不时变动，以配合现场情况及最新人流管理安排。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "6c1e652c501291257a1c",
+      "title": "运输及物流局局长访问广州（附图）",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300437.htm",
+      "publisher": "香港政府新闻公报",
+      "source_id": "gov",
+      "published_at": "2026-12-23T17:26:00+08:00",
+      "excerpt": "​运输及物流局局长陈美宝今日（十二月二十三日）访问广州，与广东省官员会面交流，并考察当地企业。 抵埗后，她先与广东省交通运输厅厅长林飞鸣会晤，就多个议题包括港口发展、跨境陆路货物运输和自动驾驶技术应用等交流。双方积极推动粤港港口协同发展，亦与广东省港航集团和广州港集团代表深入交流。 她说：「《香港第一个五年规划》订明强",
+      "category": "交通与基建",
+      "first_seen": "2026-12-23T22:35:28.295757+08:00",
+      "new": false,
+      "summary": "运输及物流局局长陈美宝今日（十二月二十三日）访问广州，与广东省官员会面交流，并考察当地企业。 抵埗后，她先与广东省交通运输厅厅长林飞鸣会晤，就多个议题包括港口发展、跨境陆路货物运输和自动驾驶技术应用等交流。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "cf0920eb258001ef55cf",
+      "title": "律政司司长召开跨部门会议推进人工智能治理及保护未成年人使用社交媒体工作（附图）",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300223.htm",
+      "publisher": "香港政府新闻公报",
+      "source_id": "gov",
+      "published_at": "2026-12-23T15:18:00+08:00",
+      "excerpt": "律政司司长林定国资深大律师今日（十二月二十三日）召开AI法律及治理跨部门工作组会议，推进政府在人工智能法律及治理方面的工作；其辖下新成立的「儿童使用社交媒体」专责小组今日亦召开首次会议，相关政策局及部门高层代表出席会议。 在会议上，林定国重点说明下一阶段工作，并就工作推展方向作出指导。他强调，政府必须在促进人工智能发展",
+      "category": "城市数字化",
+      "first_seen": "2026-12-23T22:35:28.295757+08:00",
+      "new": false,
+      "summary": "律政司司长林定国资深大律师今日（十二月二十三日）召开AI法律及治理跨部门工作组会议，推进政府在人工智能法律及治理方面的工作； 其辖下新成立的「儿童使用社交媒体」专责小组今日亦召开首次会议，相关政策局及部门高层代表出席会议。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    }
+  ],
+  "new_count": 1,
+  "ai_configured": true,
+  "message": ""
+}

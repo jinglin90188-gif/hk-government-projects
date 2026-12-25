@@ -1,4 +1,43 @@
 {
-  "checked_at": "2026-12-24T12:52:15+08:00",
-  "items": []
+  "checked_at": "2026-12-25T08:36:16+08:00",
+  "items": [
+    {
+      "department": "水务署",
+      "title": "恐龙坑滤水厂及铜锣坑再造水厂及相关工程 - 勘查研究、设计及建造",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2027 Q3",
+      "publish_date": "",
+      "source_url": "https://www.wsd.gov.hk/tc/tenders-contracts-and-consultancies/consultancies/index.html",
+      "document_url": "https://www.wsd.gov.hk/filemanager/tc/content_1401/Forecast%20of%20Consultancies_WSD%20(2027Q1%20to%202027Q4).pdf",
+      "source_ids": [
+        "directory_101"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-25T08:36:16+08:00",
+      "status": "招标预报",
+      "id": "7f82a0219e2f10914d"
+    },
+    {
+      "department": "水务署",
+      "title": "敷设两条跨海输送食水管道 - 勘查研究、设计及建造",
+      "kind": "forecast",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "2027 Q1",
+      "publish_date": "",
+      "source_url": "https://www.wsd.gov.hk/tc/tenders-contracts-and-consultancies/consultancies/index.html",
+      "document_url": "https://www.wsd.gov.hk/filemanager/tc/content_1401/Forecast%20of%20Consultancies_WSD%20(2027Q1%20to%202027Q4).pdf",
+      "source_ids": [
+        "directory_101"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-25T08:36:16+08:00",
+      "status": "招标预报",
+      "id": "f4b440e325ed824656"
+    }
+  ]
 }
