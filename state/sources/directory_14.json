@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T12:38:17+08:00",
+  "checked_at": "2026-12-26T12:35:42+08:00",
   "items": [
     {
       "department": "建筑署",
@@ -16,7 +16,7 @@
         "directory_14"
       ],
       "review_note": "",
-      "verified_at": "2026-12-25T12:38:17+08:00",
+      "verified_at": "2026-12-26T12:35:42+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "48932e69e72d91a746"
@@ -36,7 +36,7 @@
         "directory_14"
       ],
       "review_note": "",
-      "verified_at": "2026-12-25T12:38:17+08:00",
+      "verified_at": "2026-12-26T12:35:42+08:00",
       "closing_at": "2027-01-22T12:00:00+08:00",
       "status": "正在招标",
       "id": "021f4ee1dd0457d92b"
@@ -56,7 +56,7 @@
         "directory_14"
       ],
       "review_note": "",
-      "verified_at": "2026-12-25T12:38:17+08:00",
+      "verified_at": "2026-12-26T12:35:42+08:00",
       "closing_at": "2026-12-18T12:00:00+08:00",
       "status": "已截标",
       "id": "717939e8526fe635e1"
@@ -76,70 +76,10 @@
         "directory_14"
       ],
       "review_note": "",
-      "verified_at": "2026-12-25T12:38:17+08:00",
+      "verified_at": "2026-12-26T12:35:42+08:00",
       "closing_at": "2027-01-15T12:00:00+08:00",
       "status": "正在招标",
       "id": "b47d1d3b02a92b8018"
-    },
-    {
-      "department": "建筑署",
-      "title": "设计及建造沙头角口岸与相关工程",
-      "kind": "tender",
-      "reference_no": "SS R504",
-      "closing_date": "2027-01-08",
-      "closing_text": "2027/01/08 12:00",
-      "forecast_date": "",
-      "publish_date": "2026-10-30",
-      "source_url": "https://www.archsd.gov.hk/tc/tenders-notices/works/tender-notices-published-in-government-gazette/SS-R504.html",
-      "document_url": "",
-      "source_ids": [
-        "directory_14"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-25T12:38:17+08:00",
-      "closing_at": "2027-01-08T12:00:00+08:00",
-      "status": "正在招标",
-      "id": "ce8be5c0a5d4fb5916"
-    },
-    {
-      "department": "建筑署",
-      "title": "新界葵涌医院路3-15号葵涌医院重建治疗/复康花园建造工程",
-      "kind": "tender",
-      "reference_no": "SS R506",
-      "closing_date": "2026-11-27",
-      "closing_text": "2026/11/27 12:00",
-      "forecast_date": "",
-      "publish_date": "2026-11-06",
-      "source_url": "https://www.archsd.gov.hk/tc/tenders-notices/works/tender-notices-published-in-government-gazette/SS R506 ext.html",
-      "document_url": "",
-      "source_ids": [
-        "directory_14"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-25T12:38:17+08:00",
-      "closing_at": "2026-11-27T12:00:00+08:00",
-      "status": "已截标",
-      "id": "8694836490996d95dc"
-    },
-    {
-      "department": "建筑署",
-      "title": "中央采购组装合成建筑组件",
-      "kind": "tender",
-      "reference_no": "SS R507",
-      "closing_date": "2027-01-08",
-      "closing_text": "2027/01/08 12:00",
-      "forecast_date": "",
-      "publish_date": "2026-11-20",
-      "source_url": "https://www.archsd.gov.hk/tc/tenders-notices/works/tender-notices-published-in-government-gazette/SS-R507.html",
-      "document_url": "",
-      "source_ids": [
-        "directory_14"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-25T12:38:17+08:00",
-      "closing_at": "2027-01-08T12:00:00+08:00",
-      "status": "正在招标",
-      "id": "54f241e5cb24a53fbf"
     }
   ]
 }

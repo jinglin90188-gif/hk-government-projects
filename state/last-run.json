@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-25T12:38:17+08:00",
+  "updated_at": "2026-12-26T12:35:42+08:00",
   "stats": {
     "records": 675,
-    "open": 114,
+    "open": 87,
     "forecast": 280,
     "departments": 83,
     "sources": 125,
     "source_status": {
-      "parsed": 56,
+      "parsed": 55,
       "unparsed": 21,
       "documents": 9,
       "empty": 34,
-      "failed": 3,
+      "failed": 4,
       "partial": 2
     }
   },
@@ -20,21 +20,56 @@
     "publish_allowed": true,
     "errors": [],
     "warnings": [
-      "35个来源需继续核对；来源明细已列出"
+      "36个来源需继续核对；来源明细已列出"
     ],
-    "sources_needing_review": 35,
-    "core_sources_ok": 3,
-    "checked_at": "2026-12-25T12:38:17+08:00"
+    "sources_needing_review": 36,
+    "core_sources_ok": 2,
+    "checked_at": "2026-12-26T12:35:42+08:00"
   },
   "changes": {
     "baseline": false,
-    "compared_with": "2026-12-25T08:36:16+08:00",
+    "compared_with": "2026-12-25T12:38:17+08:00",
     "new_count": 0,
-    "updated_count": 0,
-    "unchanged_count": 675,
+    "updated_count": 34,
+    "unchanged_count": 641,
     "no_longer_seen_count": 0,
     "new_ids": [],
-    "updated_ids": [],
+    "updated_ids": [
+      "a679f97d04129d81dc",
+      "5025952d093a597f7f",
+      "8cba0152cfabf0c69d",
+      "9d74510984379d981f",
+      "2f1383022226a8a6f1",
+      "2e1bca5e970de178d0",
+      "db997f6938f235ca7a",
+      "59501da2e91cb592a7",
+      "024c1b92b18a8cafe3",
+      "2d87d19cd7bf613fa6",
+      "20fca947e47e3394bf",
+      "e86d828a70e2d5b9b5",
+      "811c59ebd9b36edc35",
+      "1cedb5f22c6444a7a9",
+      "265b9b02226e2240b6",
+      "2ad091afa39f031654",
+      "f882342803f2ce90ba",
+      "660307927fcbceed62",
+      "43d91130f487368632",
+      "71dfbb31254c8fa8dc",
+      "852edda54570d364f5",
+      "ecca2bccc0d3f5772c",
+      "2e27dcf97a571ad91d",
+      "c2fa2279a1f8357848",
+      "d087e095ded2eb9d43",
+      "8652db6807c0458a4f",
+      "d1d541f1bf92b381ab",
+      "eb518a337a6efa6fed",
+      "c4bbf523304aa26c68",
+      "48639cee9f80e232fa",
+      "ff976073ba780ef6db",
+      "527f45aeb211877638",
+      "12524fc38b3f4784fa",
+      "553457d8b6c30bb97d"
+    ],
     "no_longer_seen_ids": []
   }
 }

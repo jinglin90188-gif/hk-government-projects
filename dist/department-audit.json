@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:38:17+08:00",
+  "updated_at": "2026-12-26T12:35:42+08:00",
   "departments": [
     {
       "department": "亚洲国际博览馆",
@@ -181,11 +181,11 @@
         "parsed": 1
       },
       "open": 1,
-      "related_open": 0,
+      "related_open": 1,
       "related_forecast": 0,
       "scope_counts": {
         "exclude": 2,
-        "review": 1
+        "include": 1
       },
       "unresolved_sources": []
     },
@@ -193,14 +193,14 @@
       "department": "医务卫生局",
       "issues": [
         "未登记独立预报入口，仅能依赖中央采购预报覆盖",
-        "3项尚未核实截标日期或当前状态"
+        "4项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
         "parsed": 1
       },
-      "open": 1,
+      "open": 0,
       "related_open": 0,
       "related_forecast": 1,
       "scope_counts": {
@@ -280,14 +280,14 @@
       "issues": [
         "未登记独立预报入口，仅能依赖中央采购预报覆盖",
         "存在连接失败、待解析或部分解析来源",
-        "5项尚未核实截标日期或当前状态"
+        "6项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
         "partial": 1
       },
-      "open": 1,
+      "open": 0,
       "related_open": 0,
       "related_forecast": 3,
       "scope_counts": {
@@ -475,14 +475,15 @@
     {
       "department": "差饷物业估价署",
       "issues": [
-        "未登记独立预报入口，仅能依赖中央采购预报覆盖"
+        "未登记独立预报入口，仅能依赖中央采购预报覆盖",
+        "1项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
         "parsed": 1
       },
-      "open": 2,
+      "open": 1,
       "related_open": 1,
       "related_forecast": 0,
       "scope_counts": {
@@ -555,14 +556,15 @@
       "department": "廉政公署",
       "issues": [
         "未登记独立预报入口，仅能依赖中央采购预报覆盖",
-        "存在连接失败、待解析或部分解析来源"
+        "存在连接失败、待解析或部分解析来源",
+        "1项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
         "documents": 1
       },
-      "open": 1,
+      "open": 0,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -615,18 +617,20 @@
       "department": "惩教署",
       "issues": [
         "未登记独立预报入口，仅能依赖中央采购预报覆盖",
-        "存在连接失败、待解析或部分解析来源"
+        "存在连接失败、待解析或部分解析来源",
+        "6项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
         "unparsed": 1
       },
-      "open": 6,
-      "related_open": 3,
+      "open": 0,
+      "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
-        "include": 3,
+        "exclude": 1,
+        "include": 2,
         "review": 3
       },
       "unresolved_sources": [
@@ -817,14 +821,15 @@
       "department": "政府物流服务署",
       "issues": [
         "未登记独立预报入口，仅能依赖中央采购预报覆盖",
-        "存在连接失败、待解析或部分解析来源"
+        "存在连接失败、待解析或部分解析来源",
+        "5项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
         "unparsed": 1
       },
-      "open": 5,
+      "open": 0,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -842,15 +847,16 @@
     {
       "department": "政府统计处",
       "issues": [
-        "未登记独立预报入口，仅能依赖中央采购预报覆盖"
+        "未登记独立预报入口，仅能依赖中央采购预报覆盖",
+        "1项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
         "parsed": 1
       },
-      "open": 1,
-      "related_open": 1,
+      "open": 0,
+      "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
         "include": 1
@@ -962,19 +968,19 @@
     {
       "department": "机电工程署",
       "issues": [
-        "1项尚未核实截标日期或当前状态"
+        "2项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 2,
       "forecast_sources": 1,
       "source_status": {
         "parsed": 3
       },
-      "open": 14,
-      "related_open": 7,
+      "open": 13,
+      "related_open": 6,
       "related_forecast": 8,
       "scope_counts": {
-        "exclude": 75,
-        "include": 22,
+        "exclude": 76,
+        "include": 21,
         "review": 31
       },
       "unresolved_sources": []
@@ -997,13 +1003,15 @@
     },
     {
       "department": "民政事务总署",
-      "issues": [],
+      "issues": [
+        "2项尚未核实截标日期或当前状态"
+      ],
       "tender_sources": 1,
       "forecast_sources": 1,
       "source_status": {
         "parsed": 2
       },
-      "open": 3,
+      "open": 1,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -1055,13 +1063,15 @@
     },
     {
       "department": "水务署",
-      "issues": [],
+      "issues": [
+        "2项尚未核实截标日期或当前状态"
+      ],
       "tender_sources": 1,
       "forecast_sources": 2,
       "source_status": {
         "parsed": 3
       },
-      "open": 2,
+      "open": 0,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -1097,15 +1107,16 @@
       "department": "海事处",
       "issues": [
         "未登记独立预报入口，仅能依赖中央采购预报覆盖",
-        "存在连接失败、待解析或部分解析来源"
+        "存在连接失败、待解析或部分解析来源",
+        "1项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
         "unparsed": 1
       },
-      "open": 1,
-      "related_open": 1,
+      "open": 0,
+      "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
         "include": 1,
@@ -1146,14 +1157,15 @@
       "department": "渔农自然护理署",
       "issues": [
         "未登记独立预报入口，仅能依赖中央采购预报覆盖",
-        "存在连接失败、待解析或部分解析来源"
+        "存在连接失败、待解析或部分解析来源",
+        "1项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
         "unparsed": 1
       },
-      "open": 1,
+      "open": 0,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
@@ -1517,13 +1529,15 @@
     },
     {
       "department": "食物环境卫生署",
-      "issues": [],
+      "issues": [
+        "1项尚未核实截标日期或当前状态"
+      ],
       "tender_sources": 1,
       "forecast_sources": 1,
       "source_status": {
         "parsed": 2
       },
-      "open": 5,
+      "open": 4,
       "related_open": 1,
       "related_forecast": 0,
       "scope_counts": {
@@ -1647,14 +1661,14 @@
       "department": "香港警务处",
       "issues": [
         "未登记独立预报入口，仅能依赖中央采购预报覆盖",
-        "2项尚未核实截标日期或当前状态"
+        "5项尚未核实截标日期或当前状态"
       ],
       "tender_sources": 1,
       "forecast_sources": 0,
       "source_status": {
         "parsed": 1
       },
-      "open": 3,
+      "open": 0,
       "related_open": 0,
       "related_forecast": 1,
       "scope_counts": {
