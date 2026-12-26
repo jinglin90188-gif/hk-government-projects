@@ -1,0 +1,88 @@
+{
+  "updated_at": "2026-12-26T21:55:27.816424+08:00",
+  "last_attempt_at": "2026-12-26T21:55:27.816424+08:00",
+  "date": "2026-12-26",
+  "status": "ok",
+  "sources": [
+    {
+      "id": "gov",
+      "name": "香港政府新闻公报",
+      "type": "rss",
+      "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
+      "checked_at": "2026-12-26T21:55:27.816424+08:00",
+      "status": "parsed",
+      "count": 100
+    },
+    {
+      "id": "news_gov",
+      "name": "香港政府新闻网",
+      "type": "rss",
+      "url": "https://www.news.gov.hk/tc/common/html/topstories.rss.xml",
+      "checked_at": "2026-12-26T21:55:27.816424+08:00",
+      "status": "parsed",
+      "count": 15
+    },
+    {
+      "id": "rthk",
+      "name": "香港电台",
+      "type": "rss",
+      "url": "https://rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
+      "checked_at": "2026-12-26T21:55:27.816424+08:00",
+      "status": "parsed",
+      "count": 20
+    },
+    {
+      "id": "airport",
+      "name": "香港机场管理局",
+      "type": "airport",
+      "url": "https://www.hongkongairport.com/tc/media-centre/press-release/",
+      "checked_at": "2026-12-26T21:55:27.816424+08:00",
+      "status": "parsed",
+      "count": 325
+    },
+    {
+      "id": "mtr",
+      "name": "港铁公司",
+      "type": "mtr",
+      "url": "https://www.mtr.com.hk/ch/corporate/news/corporate.php",
+      "checked_at": "2026-12-26T21:55:27.816424+08:00",
+      "status": "parsed",
+      "count": 30
+    }
+  ],
+  "items": [
+    {
+      "id": "4b11131893ebadd0096a",
+      "title": "立法会议员同意修订私隐条例方向",
+      "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1882917-20261226.htm",
+      "publisher": "香港电台",
+      "source_id": "rthk",
+      "published_at": "2026-12-26T19:14:00+08:00",
+      "excerpt": "政府建议修订《个人资料（私隐）条例》，加强规管网络安全。立法会议员邱达根在本台节目表示，如果罚则不够强，部分企业可能心存侥幸，但认为可视乎个案情况，不应对所有发生资料外泄的机构，以划一方式处理。 另一位立法会议员邵家辉认为，商户要在网络安全方面投放资源，以保障客户资料，他同时呼吁商户不应收集过多不必要的个人资料，可以不",
+      "category": "网络与数据安全",
+      "first_seen": "2026-12-26T21:55:27.816424+08:00",
+      "new": true,
+      "summary": "立法会议员邱达根在本台节目表示，如果罚则不够强，部分企业可能心存侥幸，但认为可视乎个案情况，不应对所有发生资料外泄的机构，以划一方式处理。 另一位立法会议员邵家辉认为，商户要在网络安全方面投放资源，以保障客户资料，他同时呼吁商户不应收集过多不必要的个人资料，可以不",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "bf8b5e37bcc47db51569",
+      "title": "当局预期明日下午至傍晚为回港人流高峰 港铁等将加强服务",
+      "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1882911-20261226.htm",
+      "publisher": "香港电台",
+      "source_id": "rthk",
+      "published_at": "2026-12-26T16:09:56+08:00",
+      "excerpt": "明日下午至傍晚预期是回港人流高峰，运输署表示，已督导公共运输营办商加强服务，加快疏导。 港铁会加强来往金钟至罗湖／落马洲站的服务，高铁会加开短途班次，港珠澳大桥金巴、专营巴士口岸B线及跨境巴士会加密班次，应对乘客需求。 运输署呼吁市民及早妥善计划行程，预留充裕交通时间，尽量避免于繁忙时间出行，按需要选择合适口岸过关，并",
+      "category": "机场与铁路",
+      "first_seen": "2026-12-26T21:55:27.816424+08:00",
+      "new": true,
+      "summary": "明日下午至傍晚预期是回港人流高峰，运输署表示，已督导公共运输营办商加强服务，加快疏导。 运输署呼吁市民及早妥善计划行程，预留充裕交通时间，尽量避免于繁忙时间出行，按需要选择合适口岸过关，并",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    }
+  ],
+  "new_count": 2,
+  "ai_configured": true,
+  "message": ""
+}
