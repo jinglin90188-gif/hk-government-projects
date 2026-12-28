@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "last_run_at": "2026-12-28T08:34:02+08:00",
+  "last_run_at": "2026-12-28T12:46:43+08:00",
   "new": [
     {
       "department": "港深创新及科技园",
@@ -57,6 +57,39 @@
       "first_seen_at": "2026-12-28T08:34:02+08:00",
       "change": "new",
       "last_changed_at": "2026-12-28T08:34:02+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "香港机场管理局",
+      "title": "Packaged Food Concession for Double-height Façade Shops, Terminal 2 Concourse",
+      "kind": "tender",
+      "reference_no": "RAD/ 26-038",
+      "closing_date": "2027-02-26",
+      "closing_text": "",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/rad-26-038",
+      "document_url": "",
+      "source_ids": [
+        "institution_airport"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-28T12:46:43+08:00",
+      "procurement_type": "tender",
+      "notes": "",
+      "status": "正在招标",
+      "id": "5995b8d8c60b8e8ff1",
+      "last_seen_at": "2026-12-28T12:46:43+08:00",
+      "first_seen_at": "2026-12-28T12:46:43+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-28T12:46:43+08:00",
       "company_fit": {
         "decision": "review",
         "categories": [],
