@@ -1,26 +1,6 @@
 {
-  "checked_at": "2026-12-27T12:18:08+08:00",
+  "checked_at": "2026-12-28T08:34:02+08:00",
   "items": [
-    {
-      "department": "港深创新及科技园",
-      "title": "Delivery and Implementation Service of Office Automation for Hong Kong-Shenzhen Innovation and Technology Park Tender Number: FD-03-06-02(374)",
-      "kind": "tender",
-      "reference_no": "",
-      "closing_date": "2026-12-21",
-      "closing_text": "12:00 noon on 21 December 2026 (Monday)",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hsitp.org/en/tender-notices",
-      "document_url": "https://api.hsitp.org/media/0exkq45t/fd-03-06-02-374-delivery-and-implementation-service-of-office-automation-for-hsitp.pdf",
-      "source_ids": [
-        "institution_hsitp"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-27T12:18:08+08:00",
-      "closing_at": "2026-12-21T12:00:00+08:00",
-      "status": "已截标",
-      "id": "4c854c77fafcc637bb"
-    },
     {
       "department": "港深创新及科技园",
       "title": "Lead Design Consultancy Services for Land Parcel P5 Development for Hong Kong-Shenzhen Innovation and Technology Park at Lok Ma Chau Loop (CA/040)",
@@ -36,7 +16,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-27T12:18:08+08:00",
+      "verified_at": "2026-12-28T08:34:02+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
       "status": "已截标",
       "id": "9b5e33428bf437f901"
@@ -56,7 +36,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-27T12:18:08+08:00",
+      "verified_at": "2026-12-28T08:34:02+08:00",
       "closing_at": "2026-12-11T12:00:00+08:00",
       "status": "已截标",
       "id": "354304517d0cda5878"
@@ -76,30 +56,30 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-27T12:18:08+08:00",
+      "verified_at": "2026-12-28T08:34:02+08:00",
       "closing_at": "2027-01-11T12:00:00+08:00",
       "status": "正在招标",
       "id": "305dd23db6a935efe2"
     },
     {
       "department": "港深创新及科技园",
-      "title": "Two-Year District Cooling System Maintenance Services for Hong Kong-Shenzhen Innovation and Technology Park Tender Number: FD-03-06-02(276)",
+      "title": "Two-Year Generators Maintenance Services for Hong Kong-Shenzhen Innovation and Technology Park Tender Number: FD-03-06-02(277)",
       "kind": "tender",
       "reference_no": "",
-      "closing_date": "2026-12-22",
-      "closing_text": "12:00 noon on 22 December 2026 (Tuesday)",
+      "closing_date": "2027-01-11",
+      "closing_text": "12:00 noon on 11 January 2027 (Monday)",
       "forecast_date": "",
       "publish_date": "",
       "source_url": "https://www.hsitp.org/en/tender-notices",
-      "document_url": "https://api.hsitp.org/media/35idkb1a/fd-03-06-02-276-invitation-letter-for-eoi.pdf",
+      "document_url": "https://api.hsitp.org/media/krejsxqp/fd-03-06-02-277-invitation-letter-for-eoi.pdf",
       "source_ids": [
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-27T12:18:08+08:00",
-      "closing_at": "2026-12-22T12:00:00+08:00",
-      "status": "已截标",
-      "id": "49714b508fdd4ba71d"
+      "verified_at": "2026-12-28T08:34:02+08:00",
+      "closing_at": "2027-01-11T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "6c8e76629747e731da"
     },
     {
       "department": "港深创新及科技园",
@@ -116,7 +96,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-27T12:18:08+08:00",
+      "verified_at": "2026-12-28T08:34:02+08:00",
       "closing_at": "2027-01-11T12:00:00+08:00",
       "status": "正在招标",
       "id": "7a0939da58443743da"
@@ -136,18 +116,18 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-27T12:18:08+08:00",
+      "verified_at": "2026-12-28T08:34:02+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
       "status": "已截标",
       "id": "ce0afe1dec523d12d5"
     },
     {
       "department": "港深创新及科技园",
-      "title": "港深创新及科技园办公自动化系统交付及实施服务招标编号: FD-03-06-02(374)",
+      "title": "港深创新及科技园发电机两年期维修服务招标编号: FD-03-06-02(277)",
       "kind": "tender",
-      "reference_no": "港深创新及科技园办公自动化系统交付及实施服务招标编号: FD-03-06-02(374)",
-      "closing_date": "2026-12-21",
-      "closing_text": "2026年12月21日(星期一) 中午12:00",
+      "reference_no": "港深创新及科技园发电机两年期维修服务招标编号: FD-03-06-02(277)",
+      "closing_date": "2027-01-11",
+      "closing_text": "2027年1月11日(星期一) 中午12:00",
       "forecast_date": "",
       "publish_date": "",
       "source_url": "https://www.hsitp.org/en/tender-notices/procurement-non-project",
@@ -156,30 +136,10 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-27T12:18:08+08:00",
-      "closing_at": "2026-12-21T12:00:00+08:00",
-      "status": "已截标",
-      "id": "930e64a4623899a2f4"
-    },
-    {
-      "department": "港深创新及科技园",
-      "title": "港深创新及科技园区域供冷系统两年期维修服务招标编号: FD-03-06-02(276)",
-      "kind": "tender",
-      "reference_no": "港深创新及科技园区域供冷系统两年期维修服务招标编号: FD-03-06-02(276)",
-      "closing_date": "2026-12-22",
-      "closing_text": "2026年12月22日(星期二) 中午12:00",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hsitp.org/en/tender-notices/procurement-non-project",
-      "document_url": "",
-      "source_ids": [
-        "institution_hsitp"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-27T12:18:08+08:00",
-      "closing_at": "2026-12-22T12:00:00+08:00",
-      "status": "已截标",
-      "id": "213c260fc133d0db75"
+      "verified_at": "2026-12-28T08:34:02+08:00",
+      "closing_at": "2027-01-11T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "1427cc76ee5981f997"
     },
     {
       "department": "港深创新及科技园",
@@ -196,7 +156,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-27T12:18:08+08:00",
+      "verified_at": "2026-12-28T08:34:02+08:00",
       "closing_at": "2026-12-11T12:00:00+08:00",
       "status": "已截标",
       "id": "df7b9620fe2f4ec62c"

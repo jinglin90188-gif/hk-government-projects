@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-28",
+  "last_run_at": "2026-12-28T08:34:02+08:00",
+  "new": [
+    {
+      "department": "港深创新及科技园",
+      "title": "Two-Year Generators Maintenance Services for Hong Kong-Shenzhen Innovation and Technology Park Tender Number: FD-03-06-02(277)",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "2027-01-11",
+      "closing_text": "12:00 noon on 11 January 2027 (Monday)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices",
+      "document_url": "https://api.hsitp.org/media/krejsxqp/fd-03-06-02-277-invitation-letter-for-eoi.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-28T08:34:02+08:00",
+      "closing_at": "2027-01-11T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "6c8e76629747e731da",
+      "last_seen_at": "2026-12-28T08:34:02+08:00",
+      "first_seen_at": "2026-12-28T08:34:02+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-28T08:34:02+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "港深创新及科技园发电机两年期维修服务招标编号: FD-03-06-02(277)",
+      "kind": "tender",
+      "reference_no": "港深创新及科技园发电机两年期维修服务招标编号: FD-03-06-02(277)",
+      "closing_date": "2027-01-11",
+      "closing_text": "2027年1月11日(星期一) 中午12:00",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices/procurement-non-project",
+      "document_url": "",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-28T08:34:02+08:00",
+      "closing_at": "2027-01-11T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "1427cc76ee5981f997",
+      "last_seen_at": "2026-12-28T08:34:02+08:00",
+      "first_seen_at": "2026-12-28T08:34:02+08:00",
+      "change": "new",
+      "last_changed_at": "2026-12-28T08:34:02+08:00",
+      "company_fit": {
+        "decision": "review",
+        "categories": [],
+        "evidence": [],
+        "reason": "标题不足以确认业务范围，需阅读项目文件；不是判定为无关",
+        "rule_version": "2026-10-26-v2",
+        "eligibility": "仅判断业务相关性；资质、原厂授权及业绩要求须另查招标文件"
+      }
+    }
+  ],
+  "updated": [],
+  "no_longer_seen_ids": [],
+  "note": "未再见到不等于取消或批出；需核实官方公告。"
+}

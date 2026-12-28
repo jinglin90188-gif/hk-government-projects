@@ -1,0 +1,88 @@
+{
+  "updated_at": "2026-12-28T08:35:01.164604+08:00",
+  "last_attempt_at": "2026-12-28T08:35:01.164604+08:00",
+  "date": "2026-12-28",
+  "status": "ok",
+  "sources": [
+    {
+      "id": "gov",
+      "name": "香港政府新闻公报",
+      "type": "rss",
+      "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
+      "checked_at": "2026-12-28T08:35:01.164604+08:00",
+      "status": "parsed",
+      "count": 88
+    },
+    {
+      "id": "news_gov",
+      "name": "香港政府新闻网",
+      "type": "rss",
+      "url": "https://www.news.gov.hk/tc/common/html/topstories.rss.xml",
+      "checked_at": "2026-12-28T08:35:01.164604+08:00",
+      "status": "parsed",
+      "count": 15
+    },
+    {
+      "id": "rthk",
+      "name": "香港电台",
+      "type": "rss",
+      "url": "https://rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
+      "checked_at": "2026-12-28T08:35:01.164604+08:00",
+      "status": "parsed",
+      "count": 20
+    },
+    {
+      "id": "airport",
+      "name": "香港机场管理局",
+      "type": "airport",
+      "url": "https://www.hongkongairport.com/tc/media-centre/press-release/",
+      "checked_at": "2026-12-28T08:35:01.164604+08:00",
+      "status": "parsed",
+      "count": 325
+    },
+    {
+      "id": "mtr",
+      "name": "港铁公司",
+      "type": "mtr",
+      "url": "https://www.mtr.com.hk/ch/corporate/news/corporate.php",
+      "checked_at": "2026-12-28T08:35:01.164604+08:00",
+      "status": "parsed",
+      "count": 30
+    }
+  ],
+  "items": [
+    {
+      "id": "e080aaac21c66825b605",
+      "title": "​AI效能提升组持续推动部门创新应用人工智能",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/27/P2026122600248.htm",
+      "publisher": "香港政府新闻公报",
+      "source_id": "gov",
+      "published_at": "2026-12-27T12:00:00+08:00",
+      "excerpt": "由政务司副司长带领的AI效能提升组（提升组）自二○二五年十月成立以来，积极推动部门创新应用人工智能（AI），至今已促成首批涉及13个部门的30个效能提升项目，涵盖运输牌照、康体设施、食物业牌照、环境衞生、投诉处理，以及环境保护等与市民和企业息息相关的范畴，当中接近20个项目已经推出。 在提升组全力推动下，政府部门以AI",
+      "category": "城市数字化",
+      "first_seen": "2026-12-27T22:09:56.720686+08:00",
+      "new": false,
+      "summary": "由政务司副司长带领的AI效能提升组（提升组）自二○二五年十月成立以来，积极推动部门创新应用人工智能（AI），至今已促成首批涉及13个部门的30个效能提升项目，涵盖运输牌照、康体设施、食物业牌照、环境衞生、投诉处理，以及环境保护等与市民和企业息息相关的范畴，当中接近20个项目已经推出。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "6543b09402ebcfb9e13d",
+      "title": "运输署：港珠澳大桥珠海口岸往香港方向车辆通关广场非常繁忙",
+      "source_url": "https://news.rthk.hk/rthk/ch/component/k2/1882987-20261227.htm",
+      "publisher": "香港电台",
+      "source_id": "rthk",
+      "published_at": "2026-12-27T15:45:58+08:00",
+      "excerpt": "运输署表示，港珠澳大桥珠海口岸往香港方向的车辆通关广场现时非常繁忙，提醒计划驾驶私家车经大桥返港的市民妥善规划行程，预留充裕交通时间，同时在轮候时保持忍让。根据微信公众号，出境港澳方向车龙超过500米，候检时间超过40分钟。 署方表示，市民可于开始行程前透过「港珠澳大桥珠海口岸」或「珠海发布」微信公众号内的「大桥口岸实",
+      "category": "交通与基建",
+      "first_seen": "2026-12-27T22:09:56.720686+08:00",
+      "new": false,
+      "summary": "运输署表示，港珠澳大桥珠海口岸往香港方向的车辆通关广场现时非常繁忙，提醒计划驾驶私家车经大桥返港的市民妥善规划行程，预留充裕交通时间，同时在轮候时保持忍让。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    }
+  ],
+  "new_count": 0,
+  "ai_configured": true,
+  "message": ""
+}
