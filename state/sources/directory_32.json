@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T12:46:43+08:00",
+  "checked_at": "2026-12-29T13:54:35+08:00",
   "items": [
     {
       "department": "康乐及文化事务署",
@@ -16,9 +16,47 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-28T12:46:43+08:00",
+      "verified_at": "2026-12-29T13:54:35+08:00",
       "status": "正在招标",
       "id": "57ad62da40c90c726e"
+    },
+    {
+      "department": "康乐及文化事务署",
+      "title": "报价承投在坑口文曲里公园提供售卖机以出售即磨咖啡及其他即制饮品的许可证",
+      "kind": "tender",
+      "reference_no": "LC/LS/Q/CVM/SK/HHMKLP/2026/02",
+      "closing_date": "2027-01-19",
+      "closing_text": "2027-01-19",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/TenderDetails.do?ref=LC/LS/Q/CVM/SK/HHMKLP/2026/02",
+      "document_url": "",
+      "source_ids": [
+        "directory_32"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-29T13:54:35+08:00",
+      "status": "正在招标",
+      "id": "501c2e97ffff1b5055"
+    },
+    {
+      "department": "康乐及文化事务署",
+      "title": "报价承投经营马鞍山公园小食业务许可证",
+      "kind": "tender",
+      "reference_no": "LC/LS/Q/LRK/ST/MOSP/2026",
+      "closing_date": "2027-01-22",
+      "closing_text": "2027-01-22",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/TenderDetails.do?ref=LC/LS/Q/LRK/ST/MOSP/2026",
+      "document_url": "",
+      "source_ids": [
+        "directory_32"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-29T13:54:35+08:00",
+      "status": "正在招标",
+      "id": "5b99941d5e0ccd4a60"
     },
     {
       "department": "康乐及文化事务署",
@@ -35,7 +73,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-28T12:46:43+08:00",
+      "verified_at": "2026-12-29T13:54:35+08:00",
       "status": "正在招标",
       "id": "6624088bb7e9fc110a"
     },
@@ -54,28 +92,9 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-28T12:46:43+08:00",
+      "verified_at": "2026-12-29T13:54:35+08:00",
       "status": "正在招标",
       "id": "3754c3ce0d0cc7895f"
-    },
-    {
-      "department": "康乐及文化事务署",
-      "title": "招标承投在康乐及文化事务署斧山道游泳池、斧山道运动场、牛池湾公园及蒲岗村道公园经营停车场的特许证",
-      "kind": "tender",
-      "reference_no": "LC/LS/T/CP/WTS/HHRSP-HHRSG-NCWP-PKVRP/2026",
-      "closing_date": "2026-12-29",
-      "closing_text": "2026-12-29",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/TenderDetails.do?ref=LC/LS/T/CP/WTS/HHRSP-HHRSG-NCWP-PKVRP/2026",
-      "document_url": "",
-      "source_ids": [
-        "directory_32"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-28T12:46:43+08:00",
-      "status": "正在招标",
-      "id": "dc6456e5fcf8d2b2d1"
     },
     {
       "department": "康乐及文化事务署",
@@ -92,7 +111,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-28T12:46:43+08:00",
+      "verified_at": "2026-12-29T13:54:35+08:00",
       "status": "正在招标",
       "id": "6dc3bbd210b3c6a6e1"
     },
@@ -111,7 +130,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-28T12:46:43+08:00",
+      "verified_at": "2026-12-29T13:54:35+08:00",
       "status": "正在招标",
       "id": "1e7d6cf39862fa0e1f"
     },
@@ -130,7 +149,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-28T12:46:43+08:00",
+      "verified_at": "2026-12-29T13:54:35+08:00",
       "status": "正在招标",
       "id": "a9046e049981380994"
     },
@@ -149,47 +168,9 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-28T12:46:43+08:00",
+      "verified_at": "2026-12-29T13:54:35+08:00",
       "status": "正在招标",
       "id": "991273e8e00edc713a"
-    },
-    {
-      "department": "康乐及文化事务署",
-      "title": "为康乐及文化事务署辖下的香港公共图书馆提供改装货车的租赁服务",
-      "kind": "tender",
-      "reference_no": "LCT 6005/26(S)",
-      "closing_date": "2026-12-29",
-      "closing_text": "2026-12-29",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/TenderDetails.do?ref=LCT 6005/26(S)",
-      "document_url": "",
-      "source_ids": [
-        "directory_32"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-28T12:46:43+08:00",
-      "status": "正在招标",
-      "id": "98be8a08c6cfef33a4"
-    },
-    {
-      "department": "康乐及文化事务署",
-      "title": "为石塘咀市政大厦提供洁净及辅助服务",
-      "kind": "tender",
-      "reference_no": "LCT 6007/26(S)",
-      "closing_date": "2026-12-29",
-      "closing_text": "2026-12-29",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.lcsd.gov.hk/clpss/tc/webApp/TenderDetails.do?ref=LCT 6007/26(S)",
-      "document_url": "",
-      "source_ids": [
-        "directory_32"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-28T12:46:43+08:00",
-      "status": "正在招标",
-      "id": "1bc1b151532c1f8c09"
     },
     {
       "department": "康乐及文化事务署",
@@ -206,7 +187,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-28T12:46:43+08:00",
+      "verified_at": "2026-12-29T13:54:35+08:00",
       "status": "正在招标",
       "id": "9c49cfd1992620c37c"
     },
@@ -225,7 +206,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-28T12:46:43+08:00",
+      "verified_at": "2026-12-29T13:54:35+08:00",
       "status": "正在招标",
       "id": "88f0a81170c489be57"
     },
@@ -244,7 +225,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-28T12:46:43+08:00",
+      "verified_at": "2026-12-29T13:54:35+08:00",
       "status": "正在招标",
       "id": "db4b080e3b01ba3f2f"
     },
@@ -263,7 +244,7 @@
         "directory_32"
       ],
       "review_note": "",
-      "verified_at": "2026-12-28T12:46:43+08:00",
+      "verified_at": "2026-12-29T13:54:35+08:00",
       "status": "正在招标",
       "id": "53557229d84c41c9c5"
     }

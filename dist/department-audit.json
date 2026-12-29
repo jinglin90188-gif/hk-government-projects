@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:46:43+08:00",
+  "updated_at": "2026-12-29T13:54:35+08:00",
   "departments": [
     {
       "department": "亚洲国际博览馆",
@@ -383,13 +383,13 @@
         "documents": 1,
         "parsed": 1
       },
-      "open": 0,
+      "open": 1,
       "related_open": 0,
       "related_forecast": 1,
       "scope_counts": {
         "include": 2,
         "exclude": 1,
-        "review": 1
+        "review": 2
       },
       "unresolved_sources": [
         {
@@ -542,11 +542,11 @@
       "source_status": {
         "parsed": 1
       },
-      "open": 14,
+      "open": 13,
       "related_open": 0,
       "related_forecast": 0,
       "scope_counts": {
-        "review": 10,
+        "review": 12,
         "exclude": 11
       },
       "unresolved_sources": []
