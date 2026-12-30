@@ -1,6 +1,46 @@
 {
-  "checked_at": "2026-12-29T13:54:35+08:00",
+  "checked_at": "2026-12-30T12:55:28+08:00",
   "items": [
+    {
+      "department": "港深创新及科技园",
+      "title": "Common Utility Enclosure and Basement Enabling Works for Phase 1 Development of Hong Kong-Shenzhen Innovation and Technology Park (WC/022)",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "2027-01-25",
+      "closing_text": "12:00 noon (Hong Kong Time) on 25 January 2027 (Mon)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices",
+      "document_url": "https://api.hsitp.org/media/4eihnhlh/wc022-tender-notice.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-30T12:55:28+08:00",
+      "closing_at": "2027-01-25T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "f16a0093af21db783d"
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "Integration Works for Batch 1 Development of Hong Kong-Shenzhen Innovation and Technology Park at Lok Ma Chau Loop (WC/012)",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "2027-03-01",
+      "closing_text": "12:00 noon (Hong Kong Time) on 1 March 2027 (Mon)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/en/tender-notices",
+      "document_url": "https://api.hsitp.org/media/0njh3ztb/wc012-tender-notice.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-30T12:55:28+08:00",
+      "closing_at": "2027-03-01T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "94bb14f2ff498c9bda"
+    },
     {
       "department": "港深创新及科技园",
       "title": "Lead Design Consultancy Services for Land Parcel P5 Development for Hong Kong-Shenzhen Innovation and Technology Park at Lok Ma Chau Loop (CA/040)",
@@ -16,7 +56,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
       "status": "已截标",
       "id": "9b5e33428bf437f901"
@@ -36,7 +76,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "closing_at": "2026-12-11T12:00:00+08:00",
       "status": "已截标",
       "id": "354304517d0cda5878"
@@ -56,7 +96,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "closing_at": "2027-01-11T12:00:00+08:00",
       "status": "正在招标",
       "id": "305dd23db6a935efe2"
@@ -76,7 +116,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "closing_at": "2027-01-11T12:00:00+08:00",
       "status": "正在招标",
       "id": "6c8e76629747e731da"
@@ -96,7 +136,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "closing_at": "2027-01-11T12:00:00+08:00",
       "status": "正在招标",
       "id": "7a0939da58443743da"
@@ -116,10 +156,30 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "closing_at": "2026-12-21T12:00:00+08:00",
       "status": "已截标",
       "id": "ce0afe1dec523d12d5"
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "港深创新及科技园一期公用设施共同沟及地库前置工程合约 (WC/022)",
+      "kind": "tender",
+      "reference_no": "港深创新及科技园一期公用设施共同沟及地库前置工程合约 (WC/022)",
+      "closing_date": "2027-01-25",
+      "closing_text": "2027年1月25日(星期一) 正午12:00(香港时间)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/tc/tender-notices",
+      "document_url": "https://api.hsitp.org/media/4eihnhlh/wc022-tender-notice.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-30T12:55:28+08:00",
+      "closing_at": "2027-01-25T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "ec1c10f21168e47bcc"
     },
     {
       "department": "港深创新及科技园",
@@ -136,7 +196,7 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "closing_at": "2027-01-11T12:00:00+08:00",
       "status": "正在招标",
       "id": "1427cc76ee5981f997"
@@ -156,10 +216,30 @@
         "institution_hsitp"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "closing_at": "2026-12-11T12:00:00+08:00",
       "status": "已截标",
       "id": "df7b9620fe2f4ec62c"
+    },
+    {
+      "department": "港深创新及科技园",
+      "title": "港深创新及科技园第一批次发展整合工程 (WC/012)",
+      "kind": "tender",
+      "reference_no": "港深创新及科技园第一批次发展整合工程 (WC/012)",
+      "closing_date": "2027-03-01",
+      "closing_text": "2027年3月1日(星期一) 正午12:00(香港时间)",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.hsitp.org/tc/tender-notices",
+      "document_url": "https://api.hsitp.org/media/0njh3ztb/wc012-tender-notice.pdf",
+      "source_ids": [
+        "institution_hsitp"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-30T12:55:28+08:00",
+      "closing_at": "2027-03-01T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "ec637d51746c6ad2a5"
     }
   ]
 }

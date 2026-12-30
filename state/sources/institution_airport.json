@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T13:54:35+08:00",
+  "checked_at": "2026-12-30T12:55:28+08:00",
   "items": [
     {
       "department": "香港机场管理局",
@@ -16,32 +16,11 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "procurement_type": "prequalification",
       "notes": "",
       "status": "资格预审中",
       "id": "b5c08bfdd9ff871650"
-    },
-    {
-      "department": "香港机场管理局",
-      "title": "Design, Build and Operate an Integrated Logistics Service Self-Handling Facility at Hong Kong International Airport",
-      "kind": "rfi",
-      "reference_no": "ALD/O&D/2026/002",
-      "closing_date": "2026-12-30",
-      "closing_text": "",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/RFI_integrated_logistics_service",
-      "document_url": "",
-      "source_ids": [
-        "institution_airport"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
-      "procurement_type": "rfi",
-      "notes": "信息征询不构成合约承诺；索取及回覆条件须查详情原文。",
-      "status": "信息征询中",
-      "id": "3f7e1d9224d3f16a3e"
     },
     {
       "department": "香港机场管理局",
@@ -58,7 +37,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -69,7 +48,7 @@
       "title": "Contract E5003 – Design, Supply and Installation of Digital Displays at Terminal 2 Concourse and Contract ME5003 – Comprehensive Maintenance Services of Digital Displays at Terminal 2 Concourse",
       "kind": "tender",
       "reference_no": "E5003 & ME5003",
-      "closing_date": "2027-01-05",
+      "closing_date": "2027-01-12",
       "closing_text": "",
       "forecast_date": "",
       "publish_date": "",
@@ -79,7 +58,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -100,7 +79,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -121,7 +100,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -129,45 +108,24 @@
     },
     {
       "department": "香港机场管理局",
-      "title": "Tender for Term Contract T27M242 – Maintenance, Improvement and Refurbishment Works for Airport Waterworks",
+      "title": "Tender for Supply and Delivery of Ramp Equipment and Provision of Ramp Equipment Maintenance Services at the Hong Kong International Airport",
       "kind": "tender",
-      "reference_no": "PRO/T574/26/JK",
-      "closing_date": "2026-12-29",
+      "reference_no": "PRO/T684/26/KT",
+      "closing_date": "2027-01-28",
       "closing_text": "",
       "forecast_date": "",
       "publish_date": "",
-      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/PRO_T574_26_JK",
+      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/PRO_T684_26_KT",
       "document_url": "",
       "source_ids": [
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
-      "id": "90348829c5c10c420e"
-    },
-    {
-      "department": "香港机场管理局",
-      "title": "Tender for Provision, Support and Maintenance Services of Autonomous Electric Shuttle Bus and Autonomous Driving System at the Hong Kong International Airport",
-      "kind": "tender",
-      "reference_no": "PRO/T589/26/CS",
-      "closing_date": "2026-12-29",
-      "closing_text": "",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/PRO_T589_26_CS",
-      "document_url": "",
-      "source_ids": [
-        "institution_airport"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
-      "procurement_type": "tender",
-      "notes": "",
-      "status": "正在招标",
-      "id": "bbfb2fdd0c0514d0ed"
+      "id": "9ce95d7a052d766711"
     },
     {
       "department": "香港机场管理局",
@@ -184,7 +142,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -205,7 +163,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "已截标",
@@ -226,7 +184,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -247,7 +205,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -268,7 +226,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -289,7 +247,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -310,32 +268,11 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
       "id": "1824301c73ac4b8ad2"
-    },
-    {
-      "department": "香港机场管理局",
-      "title": "Packaged Food Concession",
-      "kind": "tender",
-      "reference_no": "RAD/ 26-040",
-      "closing_date": "2026-12-29",
-      "closing_text": "",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hongkongairport.com/en/airport-authority/tender-notices/rad-26-040",
-      "document_url": "",
-      "source_ids": [
-        "institution_airport"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
-      "procurement_type": "tender",
-      "notes": "",
-      "status": "正在招标",
-      "id": "4b13f66979598c0964"
     },
     {
       "department": "香港机场管理局",
@@ -352,7 +289,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -373,7 +310,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",
@@ -394,7 +331,7 @@
         "institution_airport"
       ],
       "review_note": "",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "procurement_type": "tender",
       "notes": "",
       "status": "正在招标",

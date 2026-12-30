@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T13:54:35+08:00",
+  "checked_at": "2026-12-30T12:55:28+08:00",
   "items": [
     {
       "department": "市区重建局",
@@ -16,8 +16,17 @@
         "institution_ura"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "status": "状态待核实",
+      "title_aliases": [
+        "Invitation for Expression of Interest (Others)"
+      ],
+      "closing_at": "",
+      "title_zh": "",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "notes": "",
       "id": "6e99c48f79b89838cf"
     },
     {
@@ -35,9 +44,37 @@
         "institution_ura"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "status": "状态待核实",
+      "title_aliases": [
+        "Invitation for Expression of Interest (Property Development)"
+      ],
+      "closing_at": "",
+      "title_zh": "",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "notes": "",
       "id": "d32b9e90e2d3108fba"
+    },
+    {
+      "department": "市区重建局",
+      "title": "为庇利街项目招标承投提供私营安老院舍顾问服务截止日期: 二零二七年一月二十日中午十二时正 (香港时间)",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.ura.org.hk/tc/announcement/other-tender-invitation-notice",
+      "document_url": "",
+      "source_ids": [
+        "institution_ura"
+      ],
+      "review_note": "需从原公告核实截标日期",
+      "verified_at": "2026-12-30T12:55:28+08:00",
+      "status": "状态待核实",
+      "id": "4648976ae17cd03b43"
     },
     {
       "department": "市区重建局",
@@ -54,7 +91,7 @@
         "institution_ura"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-29T13:54:35+08:00",
+      "verified_at": "2026-12-30T12:55:28+08:00",
       "status": "状态待核实",
       "title_aliases": [
         "供应商/承包商/顾问/服务提供者的行为守则"
