@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:00:39+08:00",
+  "updated_at": "2026-12-31T13:04:10+08:00",
   "stats": {
     "records": 693,
     "open": 114,
@@ -9,8 +9,8 @@
     "source_status": {
       "parsed": 56,
       "unparsed": 21,
-      "empty": 33,
       "documents": 10,
+      "empty": 33,
       "failed": 3,
       "partial": 2
     }
@@ -24,11 +24,11 @@
     ],
     "sources_needing_review": 36,
     "core_sources_ok": 3,
-    "checked_at": "2026-12-31T13:00:39+08:00"
+    "checked_at": "2026-12-31T13:04:10+08:00"
   },
   "changes": {
     "baseline": false,
-    "compared_with": "2026-12-31T12:58:57+08:00",
+    "compared_with": "2026-12-31T13:00:39+08:00",
     "new_count": 0,
     "updated_count": 0,
     "unchanged_count": 693,
