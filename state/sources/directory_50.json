@@ -1,4 +1,25 @@
 {
-  "checked_at": "2026-12-30T12:55:28+08:00",
-  "items": []
+  "checked_at": "2026-12-31T12:58:57+08:00",
+  "items": [
+    {
+      "department": "政府新闻处",
+      "title": "政府新闻处 - 招标公告 / 已批准订立的合约公告",
+      "kind": "tender",
+      "reference_no": "ISD/ITMU/202601",
+      "closing_date": "2027-02-10",
+      "closing_text": "2027年2月10日 （星期三） 中午12时正 （香港时间） 递交标书： 如使用纸张式投标，投标者必须在信封面注明招标编号、投标项目（但不得有任何使人认出投标者身份的记认）和「政府物流服务署开标委员会主席收」。投标者必须于香港时间2027年2月10日（星期三）中午12时前，把标书",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.isd.gov.hk/chi/tender_itmu_202601.htm",
+      "document_url": "",
+      "source_ids": [
+        "directory_50"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-31T12:58:57+08:00",
+      "closing_at": "2027-02-10T12:00:00+08:00",
+      "status": "正在招标",
+      "id": "c44ed37790ce1798f1"
+    }
+  ]
 }

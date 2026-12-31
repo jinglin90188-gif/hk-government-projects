@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T12:55:28+08:00",
+  "checked_at": "2026-12-31T12:58:57+08:00",
   "items": [
     {
       "department": "香港金融管理局",
@@ -16,9 +16,28 @@
         "hkma_api"
       ],
       "review_note": "API未提供截标日，需查公告",
-      "verified_at": "2026-12-30T12:55:28+08:00",
+      "verified_at": "2026-12-31T12:58:57+08:00",
       "status": "状态待核实",
       "id": "93e7191ffdef762d75"
+    },
+    {
+      "department": "香港金融管理局",
+      "title": "承投提供UiPath许可证",
+      "kind": "tender",
+      "reference_no": "",
+      "closing_date": "",
+      "closing_text": "",
+      "forecast_date": "",
+      "publish_date": "2026-12-31",
+      "source_url": "https://egazette.gld.gov.hk/pdf?type=cgn&year=2026&volume=30&gno=53&notice_no=8610&extra=0",
+      "document_url": "",
+      "source_ids": [
+        "hkma_api"
+      ],
+      "review_note": "API未提供截标日，需查公告",
+      "verified_at": "2026-12-31T12:58:57+08:00",
+      "status": "状态待核实",
+      "id": "da6b9333bf962fbb3a"
     },
     {
       "department": "香港金融管理局",
@@ -35,7 +54,7 @@
         "hkma_api"
       ],
       "review_note": "API未提供截标日，需查公告",
-      "verified_at": "2026-12-30T12:55:28+08:00",
+      "verified_at": "2026-12-31T12:58:57+08:00",
       "status": "状态待核实",
       "id": "92daba875dae66a8c9"
     },
@@ -54,7 +73,7 @@
         "hkma_api"
       ],
       "review_note": "API未提供截标日，需查公告",
-      "verified_at": "2026-12-30T12:55:28+08:00",
+      "verified_at": "2026-12-31T12:58:57+08:00",
       "status": "状态待核实",
       "id": "b46fcfb1580fbbf75c"
     }

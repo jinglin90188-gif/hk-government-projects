@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T12:55:28+08:00",
+  "checked_at": "2026-12-31T12:58:57+08:00",
   "items": [
     {
       "department": "卫生署",
@@ -16,7 +16,7 @@
         "directory_34"
       ],
       "review_note": "",
-      "verified_at": "2026-12-30T12:55:28+08:00",
+      "verified_at": "2026-12-31T12:58:57+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "title_aliases": [
@@ -44,10 +44,38 @@
         "directory_34"
       ],
       "review_note": "",
-      "verified_at": "2026-12-30T12:55:28+08:00",
+      "verified_at": "2026-12-31T12:58:57+08:00",
       "closing_at": "2027-02-03T12:00:00+08:00",
       "status": "正在招标",
       "id": "8cba0152cfabf0c69d"
+    },
+    {
+      "department": "卫生署",
+      "title": "为卫生署供应儿童牙科综合治疗台及配件",
+      "kind": "tender",
+      "reference_no": "DHDS052025",
+      "closing_date": "2027-02-18",
+      "closing_text": "2027年2月18日中午12时（香港时间）",
+      "forecast_date": "",
+      "publish_date": "",
+      "source_url": "https://www.dh.gov.hk/tc_chi/tender/tender_306.html",
+      "document_url": "",
+      "source_ids": [
+        "directory_34"
+      ],
+      "review_note": "",
+      "verified_at": "2026-12-31T12:58:57+08:00",
+      "closing_at": "2027-02-18T12:00:00+08:00",
+      "status": "正在招标",
+      "title_aliases": [
+        "为卫生署供应儿童牙科综合治疗台及配件"
+      ],
+      "title_zh": "为卫生署供应儿童牙科综合治疗台及配件",
+      "eligibility_note": "",
+      "eligibility_summary": "",
+      "procurement_type": "",
+      "notes": "",
+      "id": "fe2ca3dd0d77e1afcb"
     }
   ]
 }
