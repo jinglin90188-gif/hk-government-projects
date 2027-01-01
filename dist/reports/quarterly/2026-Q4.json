@@ -1,0 +1,165 @@
+{
+  "kind": "quarterly",
+  "period": "2026-Q4",
+  "period_start": "2026-10-01",
+  "period_end_exclusive": "2027-01-01",
+  "included_report_dates": [
+    "2026-12-25",
+    "2026-12-28"
+  ],
+  "coverage_note": "仅汇总已留存且核查日期落在本期的重点项目快照，以及发布日期落在本期的新闻；不代表全市场或完整自然期覆盖。",
+  "distinct_tracked_projects": 3,
+  "projects": [
+    {
+      "department": "惩教署",
+      "reference_no": "PTCSU0112026",
+      "title": "供应端点侦测与回应软件",
+      "snapshots": [
+        {
+          "as_of": "2026-12-25",
+          "reference_no": "PTCSU0112026",
+          "department": "惩教署",
+          "title": "供应端点侦测与回应软件",
+          "status": "正在招标",
+          "closing_at": "2027-02-04T12:00:00+08:00",
+          "facts": "惩教署于2026年12月24日发布招标通知，采用公开招标，香港时间2027年2月4日中午12时截标；公告列明估计数量为1批，采购端点侦测与回应软件，招标受世界贸易组织《政府采购协定》规管，不设电子拍卖。",
+          "relevance": "直接涉及端点安全、威胁侦测、事件响应及安全软件交付，与网络安全及政府信息系统服务方向高度相关。",
+          "boundary": "两页公开通知没有披露终端数量、指定产品或原厂、许可年期、部署模式、系统集成、托管监控、响应服务级别、维护范围、人员或业绩要求；“1批”不能解读为软件套数，也不能推定公司具备原厂授权或投标资格。",
+          "change_note": "周五增量新项目；项目库于12月24日首次收录，并已对照惩教署招标页及正式公告复核。",
+          "source_url": "https://www.csd.gov.hk/english/tender/other_tender.html",
+          "document_url": "https://www.csd.gov.hk/images/doc/tender/Notice_PTCSU0112026_en.pdf"
+        },
+        {
+          "as_of": "2026-12-28",
+          "reference_no": "PTCSU0112026",
+          "department": "惩教署",
+          "title": "供应端点侦测与回应软件",
+          "status": "正在招标",
+          "closing_at": "2027-02-04T12:00:00+08:00",
+          "facts": "惩教署于2026年12月24日发布招标通知，采用公开招标，香港时间2027年2月4日中午12时截标；公告列明估计数量为1批，采购端点侦测与回应软件，招标受世界贸易组织《政府采购协定》规管，不设电子拍卖。",
+          "relevance": "直接涉及端点安全、威胁侦测、事件响应及安全软件交付，与网络安全及政府信息系统服务方向高度相关。",
+          "boundary": "两页公开通知没有披露终端数量、指定产品或原厂、许可年期、部署模式、系统集成、托管监控、响应服务级别、维护范围、人员或业绩要求；“1批”不能解读为软件套数，也不能推定公司具备原厂授权或投标资格。",
+          "change_note": "本周新发，已于12月25日周五增量先行提示；截至12月28日复核仍在招，未发现截标日期或公开范围变化。",
+          "source_url": "https://www.csd.gov.hk/sc_chi/tender/other_tender.html",
+          "document_url": "https://www.csd.gov.hk/images/doc/tender/Notice_PTCSU0112026_en.pdf"
+        }
+      ]
+    },
+    {
+      "department": "香港房屋委员会及房屋署",
+      "reference_no": "官方公告未列编号",
+      "title": "企业流动管理基础设施的移动设备管理客户端软件许可及相关维护服务",
+      "snapshots": [
+        {
+          "as_of": "2026-12-25",
+          "reference_no": "官方公告未列编号",
+          "department": "香港房屋委员会及房屋署",
+          "title": "企业流动管理基础设施的移动设备管理客户端软件许可及相关维护服务",
+          "status": "正在招标",
+          "closing_at": "2027-02-05T10:00:00+08:00",
+          "facts": "房委会招标页显示该项目于2026年12月24日发出，香港时间2027年2月5日上午10时截标；公开列表的编号栏为“-”，项目名称明确为供应移动设备管理客户端软件许可及企业流动管理基础设施的相关维护服务。",
+          "relevance": "直接涉及移动设备管理、终端合规、软件许可和运维，适合从企业移动安全、许可供应及系统维护能力角度评估。",
+          "boundary": "公开通知未列招标编号，也未披露许可数量、指定产品、原厂及经销授权、现有平台、设备类型、服务年期、迁移或集成范围、预算和资格要求；不得自行补编号或推定技术品牌。",
+          "change_note": "周五增量新项目；房委会官方招标页于12月24日发布，项目库截至12月24日快照尚未解析该项。",
+          "source_url": "https://www.housingauthority.gov.hk/en/business-partnerships/tenders/index.html",
+          "document_url": "https://www.housingauthority.gov.hk/en/common/pdf/business-partnerships/tenders/BP_Tender_Notice_24_Dec_2026_03.pdf"
+        },
+        {
+          "as_of": "2026-12-28",
+          "reference_no": "官方公告未列编号",
+          "department": "香港房屋委员会及房屋署",
+          "title": "企业流动管理基础设施的移动设备管理客户端软件许可及相关维护服务",
+          "status": "正在招标",
+          "closing_at": "2027-02-05T10:00:00+08:00",
+          "facts": "房委会招标页显示该项目于2026年12月24日发出，香港时间2027年2月5日上午10时截标；公开列表的编号栏为“-”，项目名称明确为供应移动设备管理客户端软件许可及企业流动管理基础设施的相关维护服务。",
+          "relevance": "直接涉及移动设备管理、终端合规、软件许可和运维，适合从企业移动安全、许可供应及系统维护能力角度评估。",
+          "boundary": "公开通知未列招标编号，也未披露许可数量、指定产品、原厂及经销授权、现有平台、设备类型、服务年期、迁移或集成范围、预算和资格要求；不得自行补编号或推定技术品牌。",
+          "change_note": "本周新发，已于12月25日周五增量先行提示；截至12月28日复核仍在招，未发现截标日期或公开范围变化。",
+          "source_url": "https://www.housingauthority.gov.hk/en/business-partnerships/tenders/index.html",
+          "document_url": "https://www.housingauthority.gov.hk/en/common/pdf/business-partnerships/tenders/BP_Tender_Notice_24_Dec_2026_03.pdf"
+        }
+      ]
+    },
+    {
+      "department": "香港房屋委员会及房屋署",
+      "reference_no": "HAQ20260467",
+      "title": "重建房委会企业信息系统的提取、转换及加载子系统",
+      "snapshots": [
+        {
+          "as_of": "2026-12-25",
+          "reference_no": "HAQ20260467",
+          "department": "香港房屋委员会及房屋署",
+          "title": "重建房委会企业信息系统的提取、转换及加载子系统",
+          "status": "正在招标",
+          "closing_at": "2027-01-15T10:00:00+08:00",
+          "facts": "房委会招标页显示HAQ20260467于2026年12月24日发出，香港时间2027年1月15日上午10时截标；公开名称为重建房委会企业信息系统的提取、转换及加载子系统。",
+          "relevance": "项目标题明确涉及企业数据集成及ETL子系统重建，与数据平台、系统集成、数据迁移和政府数字化方向高度相关，建议优先取得完整文件核查现状与验收范围。",
+          "boundary": "公开通知未披露源目标系统、数据量、ETL工具或许可、接口数量、云或本地部署、迁移策略、并行切换、性能及安全要求、预算与投标资格；不能把“重建”直接等同整套企业信息系统替换。",
+          "change_note": "周五增量新项目；房委会官方招标页于12月24日发布，项目库截至12月24日快照尚未解析该项。",
+          "source_url": "https://www.housingauthority.gov.hk/en/business-partnerships/tenders/index.html",
+          "document_url": "https://www.housingauthority.gov.hk/en/common/pdf/business-partnerships/tenders/BP_Tender_Notice_24_Dec_2026_01.pdf"
+        },
+        {
+          "as_of": "2026-12-28",
+          "reference_no": "HAQ20260467",
+          "department": "香港房屋委员会及房屋署",
+          "title": "重建房委会企业信息系统的提取、转换及加载子系统",
+          "status": "正在招标",
+          "closing_at": "2027-01-15T10:00:00+08:00",
+          "facts": "房委会招标页显示HAQ20260467于2026年12月24日发出，香港时间2027年1月15日上午10时截标；公开名称为重建房委会企业信息系统的提取、转换及加载子系统。",
+          "relevance": "项目标题明确涉及企业数据集成及ETL子系统重建，与数据平台、系统集成、数据迁移和政府数字化方向高度相关，建议优先取得完整文件核查现状与验收范围。",
+          "boundary": "公开通知未披露源目标系统、数据量、ETL工具或许可、接口数量、云或本地部署、迁移策略、并行切换、性能及安全要求、预算与投标资格；不能把“重建”直接等同整套企业信息系统替换。",
+          "change_note": "本周新发，已于12月25日周五增量先行提示；截至12月28日复核仍在招，未发现截标日期或公开范围变化。",
+          "source_url": "https://www.housingauthority.gov.hk/en/business-partnerships/tenders/index.html",
+          "document_url": "https://www.housingauthority.gov.hk/en/common/pdf/business-partnerships/tenders/BP_Tender_Notice_24_Dec_2026_01.pdf"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "运输及物流局与广东交流自动驾驶及低空经济双边沙盒",
+      "published_at": "2026-12-23",
+      "publisher": "香港政府新闻公报／运输及物流局",
+      "facts": "运输及物流局局长访问广州，与广东省交通运输厅就跨境陆路货运及自动驾驶技术应用交流，并到访粤港澳大湾区应用场景创新中心，了解该中心与香港生产力促进局共同推展的低空经济双边沙盒创新合作机制及低空标准衔接；政府重申推动低空经济和自动驾驶无人化、规模化及商业营运。",
+      "analysis": "这显示跨境低空场景、标准衔接及自动驾驶应用仍是政策推进重点，可跟踪后续试点、技术规范和独立采购；本次属于政府交流及考察，不是招标、意向征集或已批项目。",
+      "stage": "政策合作及应用交流 非招标公告",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300437.htm"
+    },
+    {
+      "title": "AI法律及治理跨部门工作组推进政策检视",
+      "published_at": "2026-12-23",
+      "publisher": "香港政府新闻公报／律政司",
+      "facts": "律政司召开AI法律及治理跨部门工作组会议，要求政策局及部门检视各自政策范畴的法律，并设专责小组研究未成年人使用社交媒体及与人工智能互动的风险；相关部门将按工作计划进行研究并与政府外持份者沟通。",
+      "analysis": "未来政府AI项目可能更重视风险治理、责任、未成年人保护及合规证据，可作为方案设计和投标响应的前置要求观察；本次是治理工作安排，不代表采购法律研究、平台或技术服务。",
+      "stage": "政策研究及治理安排 非招标公告",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300223.htm"
+    },
+    {
+      "title": "低空经济“监管沙盒X”非传统航空器项目展示",
+      "published_at": "2026-12-29",
+      "publisher": "香港政府新闻公报／运输及物流局",
+      "facts": "运输及物流局在监管沙盒X项目传媒展示活动介绍低空经济应用，提及无人机运输建筑物料、基建巡检及相关常态化应用。",
+      "analysis": "可作为无人机运输、基础设施巡检及低空安全监管的应用线索；活动本身不是招标、意向征集或已批采购。",
+      "stage": "政策及应用展示 非招标公告",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/29/P2026122900567.htm"
+    },
+    {
+      "title": "除夕及元旦交通安排及实时交通信息服务",
+      "published_at": "2026-12-30",
+      "publisher": "香港政府新闻公报／节庆安排跨部门工作小组",
+      "facts": "政府发布2026年12月31日至2027年1月3日节庆交通安排，运输署提醒市民使用香港出行易及网页查阅陆路口岸连接道路和交通快拍。",
+      "analysis": "反映交通信息发布、实时视频及跨境交通协同的持续运营需求；本次为节庆安排，不是新采购。",
+      "stage": "运营安排 非招标公告",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/30/P2026122900540.htm"
+    }
+  ],
+  "interpretation_rules": [
+    "跟踪项目数不等于本期新增招标数",
+    "意向征集不计作正式招标或已获批项目",
+    "同一项目跨周重复出现只计一项，但保留状态变化",
+    "没有披露的金额保持未知，不能记0或相加",
+    "历史快照不代表当前仍可投标，需另查最新项目库",
+    "月报按自然月，季报按自然季度，年报按自然年，而非固定四周拼接"
+  ]
+}
