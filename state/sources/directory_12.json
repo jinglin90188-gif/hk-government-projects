@@ -1,66 +1,6 @@
 {
-  "checked_at": "2026-12-31T13:04:10+08:00",
+  "checked_at": "2027-01-01T13:21:36+08:00",
   "items": [
-    {
-      "department": "路政署",
-      "title": "路政署定期合约（大埔及北区道路(快速公路及高速道路除外)之管理及维修2027-2032）",
-      "kind": "tender",
-      "reference_no": "04/HY/2026",
-      "closing_date": "2026-11-27",
-      "closing_text": "2026年11月27日星期五中午12时",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hyd.gov.hk/tc/tender_notices/contracts/prequalifications_and_tender_notices/2026/04HY2026.html",
-      "document_url": "",
-      "source_ids": [
-        "directory_12"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
-      "closing_at": "2026-11-27T12:00:00+08:00",
-      "status": "已截标",
-      "id": "2bd27af6fd84225eea"
-    },
-    {
-      "department": "路政署",
-      "title": "路政署定期合约（荃湾及葵青区道路(快速公路及高速道路除外)之管理及维修2027-2032）",
-      "kind": "tender",
-      "reference_no": "05/HY/2026",
-      "closing_date": "2026-12-04",
-      "closing_text": "2026年12月4日星期五中午12时",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hyd.gov.hk/tc/tender_notices/contracts/prequalifications_and_tender_notices/2026/05HY2026.html",
-      "document_url": "",
-      "source_ids": [
-        "directory_12"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
-      "closing_at": "2026-12-04T12:00:00+08:00",
-      "status": "已截标",
-      "id": "c22e42d2e90d692a3e"
-    },
-    {
-      "department": "路政署",
-      "title": "路政署定期合约（荃湾及葵青区（快速公路及高速道路除外）之植物护养，以及香港之园境绿化工程2027-2030）",
-      "kind": "tender",
-      "reference_no": "07/HY/2026",
-      "closing_date": "2026-12-18",
-      "closing_text": "2026年12月18日星期五中午12时",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hyd.gov.hk/tc/tender_notices/contracts/prequalifications_and_tender_notices/2026/07HY2026.html",
-      "document_url": "",
-      "source_ids": [
-        "directory_12"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
-      "closing_at": "2026-12-18T12:00:00+08:00",
-      "status": "已截标",
-      "id": "e57be12d04769cb073"
-    },
     {
       "department": "路政署",
       "title": "九龙及新界东公共照明系统的管理、操作、安装和保养（2027-2031）",
@@ -76,70 +16,10 @@
         "directory_12"
       ],
       "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "closing_at": "2027-01-08T12:00:00+08:00",
       "status": "正在招标",
       "id": "91a0958c10457cd4ff"
-    },
-    {
-      "department": "路政署",
-      "title": "屯门龙富路扩建工程",
-      "kind": "tender",
-      "reference_no": "HY/2025/15",
-      "closing_date": "2026-07-31",
-      "closing_text": "2026年7月31日星期五中午12时",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hyd.gov.hk/tc/tender_notices/contracts/prequalifications_and_tender_notices/2025/HY202515.html",
-      "document_url": "",
-      "source_ids": [
-        "directory_12"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
-      "closing_at": "2026-07-31T12:00:00+08:00",
-      "status": "已截标",
-      "id": "be27a96fcec86c1157"
-    },
-    {
-      "department": "路政署",
-      "title": "为行人天桥、高架行人道及行人隧道加建畅道通行设施 (第十组) - 工地准备工程",
-      "kind": "tender",
-      "reference_no": "HY/2026/06",
-      "closing_date": "2026-10-23",
-      "closing_text": "2026年10月23日星期五中午12时",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hyd.gov.hk/tc/tender_notices/contracts/prequalifications_and_tender_notices/2026/HY202606.html",
-      "document_url": "",
-      "source_ids": [
-        "directory_12"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
-      "closing_at": "2026-10-23T12:00:00+08:00",
-      "status": "已截标",
-      "id": "5a27f7a5b7ee7f35fe"
-    },
-    {
-      "department": "路政署",
-      "title": "西九龙结构照明改善工程",
-      "kind": "tender",
-      "reference_no": "HY/2026/08",
-      "closing_date": "2026-10-23",
-      "closing_text": "2026年10月23日星期五中午12时",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hyd.gov.hk/tc/tender_notices/contracts/prequalifications_and_tender_notices/2026/HY202608.html",
-      "document_url": "",
-      "source_ids": [
-        "directory_12"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
-      "closing_at": "2026-10-23T12:00:00+08:00",
-      "status": "已截标",
-      "id": "5c2d453648da5a1856"
     },
     {
       "department": "路政署",
@@ -156,7 +36,7 @@
         "directory_12"
       ],
       "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "closing_at": "2027-01-29T12:00:00+08:00",
       "status": "正在招标",
       "id": "68803d5cb7f6b54048"
@@ -176,30 +56,10 @@
         "directory_12"
       ],
       "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "closing_at": "2027-02-19T12:00:00+08:00",
       "status": "正在招标",
       "id": "aa0de15c57788bd8e0"
-    },
-    {
-      "department": "路政署",
-      "title": "沙田小沥源路行人斜道及九龙区行人天桥防堕工程",
-      "kind": "tender",
-      "reference_no": "HY/2026/14",
-      "closing_date": "2026-12-18",
-      "closing_text": "2026年12月18日星期五中午12时",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.hyd.gov.hk/tc/tender_notices/contracts/prequalifications_and_tender_notices/2026/HY202614.html",
-      "document_url": "",
-      "source_ids": [
-        "directory_12"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
-      "closing_at": "2026-12-18T12:00:00+08:00",
-      "status": "已截标",
-      "id": "c7c83dc6e2e612c03f"
     },
     {
       "department": "路政署",
@@ -216,7 +76,7 @@
         "directory_12"
       ],
       "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "closing_at": "2027-02-26T12:00:00+08:00",
       "status": "正在招标",
       "id": "8e5633fb4c457d1858"
@@ -236,7 +96,7 @@
         "directory_12"
       ],
       "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "closing_at": "2027-03-12T12:00:00+08:00",
       "status": "正在招标",
       "id": "a5759352b453834c99"

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T13:04:10+08:00",
+  "checked_at": "2027-01-01T13:21:36+08:00",
   "items": [
     {
       "department": "渠务署",
@@ -16,7 +16,7 @@
         "directory_99"
       ],
       "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
       "id": "5db48e1ee3b8bf150d"
     },
@@ -34,9 +34,10 @@
       "source_ids": [
         "directory_99"
       ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "review_note": "原预报时间已过；需核实是否已招标、延期或取消",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
+      "outdated": true,
       "id": "1ec08db0dd87e63aee"
     }
   ]

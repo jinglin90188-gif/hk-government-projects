@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T13:04:10+08:00",
+  "checked_at": "2027-01-01T13:21:36+08:00",
   "items": [
     {
       "department": "渠务署",
@@ -15,9 +15,10 @@
       "source_ids": [
         "directory_98"
       ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "review_note": "原预报时间已过；需核实是否已招标、延期或取消",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
+      "outdated": true,
       "id": "845d6cf236377fb70a"
     },
     {
@@ -34,9 +35,10 @@
       "source_ids": [
         "directory_98"
       ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "review_note": "原预报时间已过；需核实是否已招标、延期或取消",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
+      "outdated": true,
       "id": "5c69334644af47ba0a"
     },
     {
@@ -54,7 +56,7 @@
         "directory_98"
       ],
       "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
       "id": "8ae062b6025e124453"
     },
@@ -73,7 +75,7 @@
         "directory_98"
       ],
       "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
       "id": "892f0abc2e284085dc"
     },
@@ -92,7 +94,7 @@
         "directory_98"
       ],
       "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
       "id": "8d560f78568e34cd4c"
     },
@@ -111,7 +113,7 @@
         "directory_98"
       ],
       "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
       "id": "e942d934f4cddaff44"
     },
@@ -130,7 +132,7 @@
         "directory_98"
       ],
       "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
       "id": "db8eb042ab54dfe07d"
     },
@@ -149,7 +151,7 @@
         "directory_98"
       ],
       "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
       "id": "c6730463c8f71aa91c"
     },
@@ -167,9 +169,10 @@
       "source_ids": [
         "directory_98"
       ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "review_note": "原预报时间已过；需核实是否已招标、延期或取消",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
+      "outdated": true,
       "id": "8c8e5fda0f30bc7894"
     },
     {
@@ -186,9 +189,10 @@
       "source_ids": [
         "directory_98"
       ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "review_note": "原预报时间已过；需核实是否已招标、延期或取消",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
+      "outdated": true,
       "id": "e0b5b170bc8753e0ec"
     },
     {
@@ -205,9 +209,10 @@
       "source_ids": [
         "directory_98"
       ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "review_note": "原预报时间已过；需核实是否已招标、延期或取消",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
+      "outdated": true,
       "id": "c040a2a18c40972a1e"
     },
     {
@@ -224,9 +229,10 @@
       "source_ids": [
         "directory_98"
       ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "review_note": "原预报时间已过；需核实是否已招标、延期或取消",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
+      "outdated": true,
       "id": "3eea31e0b75c0e6715"
     },
     {
@@ -243,9 +249,10 @@
       "source_ids": [
         "directory_98"
       ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "review_note": "原预报时间已过；需核实是否已招标、延期或取消",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
+      "outdated": true,
       "id": "a34e4277f80d45670c"
     },
     {
@@ -262,9 +269,10 @@
       "source_ids": [
         "directory_98"
       ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "review_note": "原预报时间已过；需核实是否已招标、延期或取消",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
+      "outdated": true,
       "id": "95b9ae136fe997835e"
     },
     {
@@ -281,9 +289,10 @@
       "source_ids": [
         "directory_98"
       ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "review_note": "原预报时间已过；需核实是否已招标、延期或取消",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
+      "outdated": true,
       "id": "40fdf6910c6d894fb6"
     },
     {
@@ -300,9 +309,10 @@
       "source_ids": [
         "directory_98"
       ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "review_note": "原预报时间已过；需核实是否已招标、延期或取消",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "招标预报",
+      "outdated": true,
       "id": "4760bb4fdc9cd4045b"
     }
   ]

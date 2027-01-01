@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T13:04:10+08:00",
+  "checked_at": "2027-01-01T13:21:36+08:00",
   "items": [
     {
       "department": "医务卫生局",
@@ -16,7 +16,7 @@
         "directory_69"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "状态待核实",
       "id": "51005f22ef9b5fc188"
     },
@@ -35,29 +35,9 @@
         "directory_69"
       ],
       "review_note": "需从原公告核实截标日期",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "status": "状态待核实",
       "id": "95cb6ffcfe561469fb"
-    },
-    {
-      "department": "医务卫生局",
-      "title": "为医务卫生局「健康心灵先导计划」提供精神健康支援服务",
-      "kind": "tender",
-      "reference_no": "HHB/H/54/18/HMPP/2026",
-      "closing_date": "2026-08-28",
-      "closing_text": "2026年8月28日(星期五)正午12时(香港时间)",
-      "forecast_date": "",
-      "publish_date": "",
-      "source_url": "https://www.healthbureau.gov.hk/cn/tender/260700_hmpp/index.html",
-      "document_url": "",
-      "source_ids": [
-        "directory_69"
-      ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
-      "closing_at": "2026-08-28T12:00:00+08:00",
-      "status": "已截标",
-      "id": "49bd10f4b2cdc5dcf8"
     },
     {
       "department": "医务卫生局",
@@ -74,7 +54,7 @@
         "directory_69"
       ],
       "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "closing_at": "2027-01-08T05:00:00+08:00",
       "status": "正在招标",
       "id": "a709ad8e1f189b73b5"

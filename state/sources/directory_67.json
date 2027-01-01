@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T13:04:10+08:00",
+  "checked_at": "2027-01-01T13:21:36+08:00",
   "items": [
     {
       "department": "教育局",
@@ -16,7 +16,7 @@
         "directory_67"
       ],
       "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "document_verified": true,
       "status": "状态待核实",
       "title_aliases": [
@@ -45,7 +45,7 @@
         "directory_67"
       ],
       "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "document_verified": true,
       "status": "状态待核实",
       "title_aliases": [
@@ -64,8 +64,8 @@
       "title": "为北角循道学校的增加升降机工程建造桩柱地基及准备工程 (合约编号PI SM010)",
       "kind": "tender",
       "reference_no": "PI SM010",
-      "closing_date": "2026-12-31",
-      "closing_text": "及时间 ： 2026年12月31日星期四中午12时递交标书 ： 投标者必须填具一式两份的投标表格，将填妥的投标表格放置信封内密封，并在信封面清楚注明招标编号、投标项目（但不得有任何记认，使人可识别投标",
+      "closing_date": "",
+      "closing_text": "",
       "forecast_date": "",
       "publish_date": "",
       "source_url": "https://www.edb.gov.hk/attachment/tc/public-admin/tender-notices/works/02_EDB_Website_PISM010%20(Chi).pdf",
@@ -73,19 +73,9 @@
       "source_ids": [
         "directory_67"
       ],
-      "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
-      "document_verified": true,
-      "closing_at": "2026-12-31T12:00:00+08:00",
-      "status": "已截标",
-      "title_aliases": [
-        "为北角循道学校的增加升降机工程建造桩柱地基及准备工程 (合约编号PI SM010)"
-      ],
-      "title_zh": "为北角循道学校的增加升降机工程建造桩柱地基及准备工程 (合约编号PI SM010)",
-      "eligibility_note": "",
-      "eligibility_summary": "",
-      "procurement_type": "",
-      "notes": "",
+      "review_note": "需从原公告核实截标日期",
+      "verified_at": "2027-01-01T13:21:36+08:00",
+      "status": "状态待核实",
       "id": "bf1b2e9723ba829fe2"
     },
     {
@@ -103,7 +93,7 @@
         "directory_67"
       ],
       "review_note": "",
-      "verified_at": "2026-12-31T13:04:10+08:00",
+      "verified_at": "2027-01-01T13:21:36+08:00",
       "document_verified": true,
       "closing_at": "2027-01-29T12:00:00+08:00",
       "status": "正在招标",
