@@ -1,0 +1,119 @@
+{
+  "updated_at": "2027-01-02T22:13:09.453497+08:00",
+  "last_attempt_at": "2027-01-02T22:13:09.453497+08:00",
+  "date": "2027-01-02",
+  "status": "partial",
+  "sources": [
+    {
+      "id": "gov",
+      "name": "香港政府新闻公报",
+      "type": "rss",
+      "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
+      "checked_at": "2027-01-02T22:13:09.453497+08:00",
+      "status": "parsed",
+      "count": 100
+    },
+    {
+      "id": "news_gov",
+      "name": "香港政府新闻网",
+      "type": "rss",
+      "url": "https://www.news.gov.hk/tc/common/html/topstories.rss.xml",
+      "checked_at": "2027-01-02T22:13:09.453497+08:00",
+      "status": "parsed",
+      "count": 15
+    },
+    {
+      "id": "rthk",
+      "name": "香港电台",
+      "type": "rss",
+      "url": "https://rthk.hk/rthk/news/rss/c_expressnews_clocal.xml",
+      "checked_at": "2027-01-02T22:13:09.453497+08:00",
+      "status": "parsed",
+      "count": 20
+    },
+    {
+      "id": "airport",
+      "name": "香港机场管理局",
+      "type": "airport",
+      "url": "https://www.hongkongairport.com/tc/media-centre/press-release/",
+      "checked_at": "2027-01-02T22:13:09.453497+08:00",
+      "status": "parsed",
+      "count": 275
+    },
+    {
+      "id": "mtr",
+      "name": "港铁公司",
+      "type": "mtr",
+      "url": "https://www.mtr.com.hk/ch/corporate/news/corporate.php",
+      "checked_at": "2027-01-02T22:13:09.453497+08:00",
+      "status": "failed",
+      "count": 0,
+      "error": "ValueError：公开来源未成功读取或解析"
+    }
+  ],
+  "items": [
+    {
+      "id": "7b42ab38a91e6fe112b5",
+      "title": "警方呼吁市民提防伪冒反诈骗协调中心网站（附图）",
+      "source_url": "https://www.info.gov.hk/gia/general/202701/02/P2027010200069.htm",
+      "publisher": "香港政府新闻公报",
+      "source_id": "gov",
+      "published_at": "2027-01-02T09:00:17+08:00",
+      "excerpt": "警方今日（一月二日）表示，发现一个伪冒警务处反诈骗协调中心的虚假网站，诱骗市民提供个人资料，呼吁市民提高警觉。反诈骗协调中心官方网址为 www.adcc.gov.hk 。 警方指该伪冒反诈骗协调中心网站（hxxps://adcc18222[.]com）并非官方网站，市民切勿点击相关超连结或向该网站提供资料。市民若曾向该",
+      "category": "网络与数据安全",
+      "first_seen": "2027-01-02T22:13:09.453497+08:00",
+      "new": true,
+      "summary": "警方今日（一月二日）表示，发现一个伪冒警务处反诈骗协调中心的虚假网站，诱骗市民提供个人资料，呼吁市民提高警觉。 反诈骗协调中心官方网址为 www.adcc.gov.hk 。 警方指该伪冒反诈骗协调中心网站（hxxps://adcc18222[.]com）并非官方网站，市民切勿点击相关超连结或向该网站提供资料。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "d47f36bc99a72d2f961c",
+      "title": "提仿伪冒反诈骗协调中心网站",
+      "source_url": "https://www.news.gov.hk/chi/2027/01/20270102/20270102_123518_884.html",
+      "publisher": "香港政府新闻网",
+      "source_id": "news_gov",
+      "published_at": "2027-01-02T00:00:00+08:00",
+      "excerpt": "警方发现一个伪冒警务处反诈骗协调中心的虚假网站，诱骗市民提供个人资料，呼吁市民提高警觉。反诈骗协调中心官方网址为 www.adcc.gov.hk 。 警方指，该伪冒反诈骗协调中心网站（hxxps://adcc18222[.]com）并非官方网站，市民切勿点击相关超连结或向该网站提供资料。如曾向假冒网站提交资料，应尽快向",
+      "category": "网络与数据安全",
+      "first_seen": "2027-01-02T22:13:09.453497+08:00",
+      "new": true,
+      "summary": "警方发现一个伪冒警务处反诈骗协调中心的虚假网站，诱骗市民提供个人资料，呼吁市民提高警觉。 反诈骗协调中心官方网址为 www.adcc.gov.hk 。 警方指，该伪冒反诈骗协调中心网站（hxxps://adcc18222[.]com）并非官方网站，市民切勿点击相关超连结或向该网站提供资料。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "a5c285a1e1c00964a2a2",
+      "title": "衞生署继续跟进早前公布的私家医院网络安全事件",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100663.htm",
+      "publisher": "香港政府新闻公报",
+      "source_id": "gov",
+      "published_at": "2026-12-31T22:41:27+08:00",
+      "excerpt": "就香港港安医院—司徒拔道本月初公布一宗网络安全事件，衞生署一直密切跟进及调查，今日（十二月三十一日）接获香港港安医院—司徒拔道以及港安医院—荃湾通报，发现事故影响范围较原先通报远为广泛。衞生署高度关注事件，随即展开调查，亦已要求医院于四星期内向署方提交详细调查报告。 根据香港港安医院—司徒拔道最新提供的资料，院方聘请的",
+      "category": "网络与数据安全",
+      "first_seen": "2026-12-31T23:00:25.215520+08:00",
+      "new": false,
+      "summary": "就香港港安医院—司徒拔道本月初公布一宗网络安全事件，衞生署一直密切跟进及调查，今日（十二月三十一日）接获香港港安医院—司徒拔道以及港安医院—荃湾通报，发现事故影响范围较原先通报远为广泛。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    },
+    {
+      "id": "6bed5b01ba092a617a74",
+      "title": "「香港警察招募App」网络安全事件",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100709.htm",
+      "publisher": "香港政府新闻公报",
+      "source_id": "gov",
+      "published_at": "2026-12-31T22:21:00+08:00",
+      "excerpt": "警务处昨日（十二月三十日）下午发现「香港警察招募App」（HKPF Recruit）有帐户遭未经授权登入，已即时展开调查及采取相应的跟进措施。 初步调查显示，是次事故涉及约540个帐户。警方正逐一联络有关帐户的用家，以核实其帐户的个人资料是否真实，并提醒他们提高警觉，慎防任何可疑电话或讯息。 为审慎起见，警方昨日已即时",
+      "category": "网络与数据安全",
+      "first_seen": "2026-12-31T23:00:25.215520+08:00",
+      "new": false,
+      "summary": "警务处昨日（十二月三十日）下午发现「香港警察招募App」（HKPF Recruit）有帐户遭未经授权登入，已即时展开调查及采取相应的跟进措施。 初步调查显示，是次事故涉及约540个帐户。",
+      "summary_kind": "excerpt",
+      "summary_note": "正文或AI暂未成功读取，保留原文提要"
+    }
+  ],
+  "new_count": 2,
+  "ai_configured": true,
+  "message": ""
+}
