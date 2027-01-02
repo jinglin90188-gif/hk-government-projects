@@ -1,17 +1,17 @@
 {
-  "updated_at": "2027-01-01T13:21:36+08:00",
+  "updated_at": "2027-01-02T12:50:42+08:00",
   "stats": {
     "records": 698,
-    "open": 89,
+    "open": 115,
     "forecast": 213,
     "departments": 83,
     "sources": 125,
     "source_status": {
-      "parsed": 53,
+      "parsed": 54,
       "unparsed": 23,
       "documents": 10,
       "empty": 33,
-      "failed": 4,
+      "failed": 3,
       "partial": 2
     }
   },
@@ -20,26 +20,20 @@
     "publish_allowed": true,
     "errors": [],
     "warnings": [
-      "39个来源需继续核对；来源明细已列出"
+      "38个来源需继续核对；来源明细已列出"
     ],
-    "sources_needing_review": 39,
-    "core_sources_ok": 2,
-    "checked_at": "2027-01-01T13:21:36+08:00"
+    "sources_needing_review": 38,
+    "core_sources_ok": 3,
+    "checked_at": "2027-01-02T12:50:42+08:00"
   },
   "changes": {
     "baseline": false,
-    "compared_with": "2026-12-31T13:04:10+08:00",
-    "new_count": 5,
-    "updated_count": 66,
-    "unchanged_count": 627,
+    "compared_with": "2027-01-01T13:21:36+08:00",
+    "new_count": 0,
+    "updated_count": 33,
+    "unchanged_count": 665,
     "no_longer_seen_count": 0,
-    "new_ids": [
-      "83a7f6060c0e4de6ed",
-      "a6a3fb35720df94c34",
-      "f96b97b64ab587abaa",
-      "0c301eb29ed83cc758",
-      "e2178f120a70b20e01"
-    ],
+    "new_ids": [],
     "updated_ids": [
       "a679f97d04129d81dc",
       "5025952d093a597f7f",
@@ -48,9 +42,6 @@
       "5b6103ee606506115e",
       "2f1383022226a8a6f1",
       "2e1bca5e970de178d0",
-      "8694836490996d95dc",
-      "ce8be5c0a5d4fb5916",
-      "54f241e5cb24a53fbf",
       "db997f6938f235ca7a",
       "59501da2e91cb592a7",
       "024c1b92b18a8cafe3",
@@ -63,12 +54,7 @@
       "2ad091afa39f031654",
       "f882342803f2ce90ba",
       "660307927fcbceed62",
-      "bf1b2e9723ba829fe2",
       "43d91130f487368632",
-      "5dc498fabdd2da7407",
-      "76ff403001cad20937",
-      "8f60c7703321cb90af",
-      "cce868d123e45cdec8",
       "71dfbb31254c8fa8dc",
       "ecca2bccc0d3f5772c",
       "2e27dcf97a571ad91d",
@@ -77,36 +63,11 @@
       "8652db6807c0458a4f",
       "eb518a337a6efa6fed",
       "c4bbf523304aa26c68",
-      "845d6cf236377fb70a",
-      "8c8e5fda0f30bc7894",
-      "e0b5b170bc8753e0ec",
-      "3eea31e0b75c0e6715",
-      "a34e4277f80d45670c",
-      "40fdf6910c6d894fb6",
       "48639cee9f80e232fa",
-      "2bd27af6fd84225eea",
-      "c22e42d2e90d692a3e",
-      "e57be12d04769cb073",
       "d7fe36ae458c0706a1",
-      "b97f0b44c74c419431",
       "527f45aeb211877638",
       "12524fc38b3f4784fa",
-      "553457d8b6c30bb97d",
-      "66ab0ae1496bd75a74",
-      "3d86747a9c24339413",
-      "6ef6299f238ab24958",
-      "467c4c20a81b05d916",
-      "c961dc8e37d6909162",
-      "550acd0e8ac04cd855",
-      "a5f5dad6d6fa008de5",
-      "93613c18a21c33b3b3",
-      "d5a802882c8d5b368d",
-      "66079d59f44d95d0e9",
-      "1e501daf4002111d16",
-      "f2b8de191756d3320b",
-      "ae8e0dcdab1a449350",
-      "92381f4116fcb5cfda",
-      "b5c08bfdd9ff871650"
+      "553457d8b6c30bb97d"
     ],
     "no_longer_seen_ids": []
   }
